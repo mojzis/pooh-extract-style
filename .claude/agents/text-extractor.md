@@ -1,10 +1,7 @@
 ---
 name: text-extractor
-description: Extracts dialogue, character moments, or narrative style from book text. Spawned by llm-text-extractor skill. Works in isolated context.
-tools:
-  - Read
-  - Write
-  - Bash
+description: Extracts dialogue, character moments, or narrative style from book text. Spawned by llm-text-extractor skill.
+tools: Read, Write, Bash, Glob
 model: sonnet
 ---
 

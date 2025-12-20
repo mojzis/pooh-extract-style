@@ -1,10 +1,7 @@
 ---
 name: extraction-qa
 description: Verifies extraction accuracy by sampling 30% and checking character attribution against source text. Use after extraction completes.
-tools:
-  - Read
-  - Write
-  - Bash
+tools: Read, Write, Bash, Glob
 model: sonnet
 ---
 
