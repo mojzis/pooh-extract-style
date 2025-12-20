@@ -42,7 +42,8 @@ def strip_gutenberg_boilerplate(text: str) -> str:
 
 def split_by_chapter(text: str, book_name: str) -> list[tuple[str, str]]:
     """Split by chapter markers."""
-    pattern = r"\n(?=CHAPTER\s+[IVXLC]+\b)"
+    # Handle chapter markers with optional leading whitespace
+    pattern = r"\n(?=\s*CHAPTER\s+[IVXLC]+\b)"
     parts = re.split(pattern, text, flags=re.IGNORECASE)
 
     chunks = []
@@ -51,11 +52,13 @@ def split_by_chapter(text: str, book_name: str) -> list[tuple[str, str]]:
     if parts[0].strip() and len(parts[0].strip()) > 500:
         chunks.append((f"{book_name}_intro", parts[0].strip()))
 
-    for i, part in enumerate(parts[1:], 1):
-        chunk_id = f"{book_name}_ch{i:02d}"
+    chapter_num = 1
+    for part in parts[1:]:
         content = part.strip()
         if content:
+            chunk_id = f"{book_name}_ch{chapter_num:02d}"
             chunks.append((chunk_id, content))
+            chapter_num += 1
 
     return chunks
 
