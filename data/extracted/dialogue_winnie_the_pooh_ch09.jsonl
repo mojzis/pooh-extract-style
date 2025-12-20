@@ -1,0 +1,52 @@
+{"character": "Christopher Robin", "dialogue": "There's a South Pole, and I expect there's an East Pole and a West Pole, though people don't like talking about them.", "context": "Explaining other poles to Pooh", "emotion": "knowledgeable", "characteristic": true}
+{"character": "Pooh", "dialogue": "This is Serious. I must have an Escape.", "context": "Realizing the flood is dangerous", "emotion": "serious, determined", "characteristic": true}
+{"character": "Pooh", "dialogue": "Bother! All that wet for nothing. What's that bit of paper doing?", "context": "After grabbing Piglet's bottle thinking it was honey", "emotion": "disappointed, curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "It's a Missage. And that letter is a 'P,' and so is that, and so is that, and 'P' means 'Pooh,' so it's a very important Missage to me, and I can't read it. I must find Christopher Robin or Owl or Piglet, one of those Clever Readers who can read things, and they will tell me what this missage means. Only I can't swim. Bother!", "context": "Finding the message but unable to read it", "emotion": "excited then frustrated", "characteristic": true}
+{"character": "Pooh", "dialogue": "If a bottle can float, then a jar can float, and if a jar floats, I can sit on the top of it, if it's a very big jar.", "context": "Having an idea for transport", "emotion": "thoughtful, clever", "characteristic": true}
+{"character": "Pooh", "dialogue": "All boats have to have a name, so I shall call mine The Floating Bear.", "context": "Naming his jar-boat", "emotion": "proud", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I say, Owl, isn't this fun? I'm on an island!", "context": "Excited about being on an island", "emotion": "excited", "characteristic": true}
+{"character": "Owl", "dialogue": "The atmospheric conditions have been very unfavourable lately.", "context": "Commenting on the weather", "emotion": "pompous", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "The what?", "context": "Not understanding Owl", "emotion": "confused", "characteristic": true}
+{"character": "Owl", "dialogue": "It has been raining.", "context": "Explaining in simple terms", "emotion": "patient", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Yes. It has.", "context": "Agreeing", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Owl", "dialogue": "The flood-level has reached an unprecedented height.", "context": "Being verbose about the flood", "emotion": "pompous", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "The who?", "context": "Not understanding again", "emotion": "confused", "characteristic": true}
+{"character": "Owl", "dialogue": "There's a lot of water about.", "context": "Simplifying again", "emotion": "patient", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Yes, there is.", "context": "Agreeing", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Owl", "dialogue": "However, the prospects are rapidly becoming more favourable. At any moment----", "context": "About to say more", "emotion": "hopeful, verbose", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Have you seen Pooh?", "context": "Interrupting to ask about Pooh", "emotion": "concerned", "characteristic": true}
+{"character": "Owl", "dialogue": "No. At any moment----", "context": "Trying to continue", "emotion": "interrupted", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I hope he's all right. I've been wondering about him. I expect Piglet's with him. Do you think they're all right, Owl?", "context": "Worried about his friends", "emotion": "worried", "characteristic": true}
+{"character": "Owl", "dialogue": "I expect so. You see, at any moment----", "context": "Still trying to make his point", "emotion": "interrupted again", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Do go and see, Owl. Because Pooh hasn't got very much brain, and he might do something silly, and I do love him so, Owl. Do you see, Owl?", "context": "Asking Owl to check on Pooh", "emotion": "loving, worried", "characteristic": true}
+{"character": "Owl", "dialogue": "That's all right. I'll go. Back directly.", "context": "Agreeing to go", "emotion": "dutiful", "characteristic": true}
+{"character": "Owl", "dialogue": "Pooh isn't there.", "context": "Reporting back", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Not there?", "context": "Alarmed", "emotion": "alarmed", "characteristic": true}
+{"character": "Owl", "dialogue": "Has been there. He's been sitting on a branch of his tree outside his house with nine pots of honey. But he isn't there now.", "context": "Explaining what he found", "emotion": "explanatory", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Oh, Pooh! Where are you?", "context": "Calling out for Pooh", "emotion": "worried, calling", "characteristic": true}
+{"character": "Pooh", "dialogue": "Here I am.", "context": "Appearing behind Christopher Robin", "emotion": "growly, appearing", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Pooh!", "context": "Relieved to see Pooh", "emotion": "relieved, joyful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "How did you get here, Pooh?", "context": "Asking about Pooh's journey", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "On my boat. I had a Very Important Missage sent me in a bottle, and owing to having got some water in my eyes, I couldn't read it, so I brought it to you. On my boat.", "context": "Explaining his arrival", "emotion": "proud", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "But it's from Piglet!", "context": "Reading the message", "emotion": "surprised", "characteristic": true}
+{"character": "Pooh", "dialogue": "Isn't there anything about Pooh in it?", "context": "Hoping he's mentioned", "emotion": "hopeful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, are those 'P's' piglets? I thought they were poohs.", "context": "Realizing his mistake", "emotion": "disappointed, understanding", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "We must rescue him at once! I thought he was with you, Pooh. Owl, could you rescue him on your back?", "context": "Organizing the rescue", "emotion": "urgent", "characteristic": true}
+{"character": "Owl", "dialogue": "I don't think so. It is doubtful if the necessary dorsal muscles----", "context": "Explaining why he can't", "emotion": "doubtful, pompous", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Then would you fly to him at once and say that Rescue is Coming? And Pooh and I will think of a Rescue and come as quick as ever we can. Oh, don't talk, Owl, go on quick!", "context": "Sending Owl ahead", "emotion": "urgent, impatient", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Now then, Pooh, where's your boat?", "context": "Preparing for rescue", "emotion": "businesslike", "characteristic": true}
+{"character": "Pooh", "dialogue": "I ought to say that it isn't just an ordinary sort of boat. Sometimes it's a Boat, and sometimes it's more of an Accident. It all depends.", "context": "Explaining about his boat", "emotion": "honest, humble", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Depends on what?", "context": "Asking for clarification", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "On whether I'm on the top of it or underneath it.", "context": "Explaining the boat's nature", "emotion": "honest", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Oh! Well, where is it?", "context": "Moving on", "emotion": "practical", "characteristic": true}
+{"character": "Pooh", "dialogue": "There!", "context": "Pointing to The Floating Bear", "emotion": "proud", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "But it's too small for two of us.", "context": "Seeing the problem", "emotion": "sad", "characteristic": true}
+{"character": "Pooh", "dialogue": "Three of us with Piglet.", "context": "Pointing out it's even smaller", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "That makes it smaller still. Oh, Pooh Bear, what shall we do?", "context": "Worried about the rescue", "emotion": "worried", "characteristic": true}
+{"character": "Pooh", "dialogue": "We might go in your umbrella.", "context": "Having his clever idea", "emotion": "thoughtful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "?", "context": "Not understanding", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "We might go in your umbrella.", "context": "Repeating the idea", "emotion": "patient", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "? ?", "context": "Still not understanding", "emotion": "very confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "We might go in your umbrella.", "context": "Repeating again", "emotion": "patient", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "!!!!!!", "context": "Understanding dawning", "emotion": "excited realization", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I shall call this boat The Brain of Pooh.", "context": "Naming the umbrella-boat", "emotion": "proud, honoring Pooh", "characteristic": true}

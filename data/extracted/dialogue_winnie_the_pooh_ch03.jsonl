@@ -1,0 +1,37 @@
+{"character": "Christopher Robin", "dialogue": "I've got two names.", "context": "Responding to Piglet's story about his grandfather's name", "emotion": "carelessly proud", "characteristic": true}
+{"character": "Piglet", "dialogue": "Well, there you are, that proves it.", "context": "Using Christopher Robin as evidence for his grandfather story", "emotion": "triumphant", "characteristic": true}
+{"character": "Piglet", "dialogue": "Hallo! What are you doing?", "context": "Seeing Pooh walking in circles", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hunting.", "context": "Answering Piglet's question", "emotion": "mysterious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Hunting what?", "context": "Asking for details", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "Tracking something.", "context": "Being mysterious about his activity", "emotion": "very mysterious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Tracking what?", "context": "Pressing for more information", "emotion": "curious, coming closer", "characteristic": true}
+{"character": "Pooh", "dialogue": "That's just what I ask myself. I ask myself, What?", "context": "Admitting he doesn't know what he's tracking", "emotion": "thoughtful", "characteristic": true}
+{"character": "Piglet", "dialogue": "What do you think you'll answer?", "context": "Asking about Pooh's self-questioning", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "I shall have to wait until I catch up with it.", "context": "Explaining his tracking method", "emotion": "patient, logical", "characteristic": true}
+{"character": "Pooh", "dialogue": "Now, look there. What do you see there?", "context": "Pointing to tracks on the ground", "emotion": "instructive", "characteristic": true}
+{"character": "Piglet", "dialogue": "Tracks. Paw-marks. Oh, Pooh! Do you think it's a--a--a Woozle?", "context": "Identifying tracks and getting excited", "emotion": "excited, slightly scared", "characteristic": true}
+{"character": "Pooh", "dialogue": "It may be. Sometimes it is, and sometimes it isn't. You never can tell with paw-marks.", "context": "Being philosophical about tracks", "emotion": "wise, uncertain", "characteristic": true}
+{"character": "Piglet", "dialogue": "What's the matter?", "context": "Noticing Pooh has stopped", "emotion": "curious, concerned", "characteristic": true}
+{"character": "Pooh", "dialogue": "It's a very funny thing, but there seem to be two animals now. This--whatever-it-was--has been joined by another--whatever-it-is--and the two of them are now proceeding in company. Would you mind coming with me, Piglet, in case they turn out to be Hostile Animals?", "context": "Noticing more tracks and asking for company", "emotion": "puzzled, cautious", "characteristic": true}
+{"character": "Pooh", "dialogue": "You mean, in case it really is two Woozles.", "context": "Clarifying the danger", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Pooh", "dialogue": "Look!", "context": "Spotting more tracks", "emotion": "excited", "characteristic": true}
+{"character": "Piglet", "dialogue": "What?", "context": "Startled by Pooh's exclamation", "emotion": "jumping with fright", "characteristic": true}
+{"character": "Pooh", "dialogue": "The tracks! A third animal has joined the other two!", "context": "Reporting more tracks", "emotion": "excited, alarmed", "characteristic": true}
+{"character": "Piglet", "dialogue": "Pooh! Do you think it is another Woozle?", "context": "Worried about more Woozles", "emotion": "frightened", "characteristic": true}
+{"character": "Pooh", "dialogue": "No, because it makes different marks. It is either Two Woozles and one, as it might be, Wizzle, or Two, as it might be, Wizzles and one, if so it is, Woozle. Let us continue to follow them.", "context": "Analyzing the tracks", "emotion": "analytical, determined", "characteristic": true}
+{"character": "Pooh", "dialogue": "Do you see, Piglet? Look at their tracks! Three, as it were, Woozles, and one, as it was, Wizzle. Another Woozle has joined them!", "context": "Announcing four animals", "emotion": "excited, worried", "characteristic": true}
+{"character": "Piglet", "dialogue": "I think that I have just remembered something. I have just remembered something that I forgot to do yesterday and shan't be able to do to-morrow. So I suppose I really ought to go back and do it now.", "context": "Making an excuse to leave", "emotion": "nervous, wanting to escape", "characteristic": true}
+{"character": "Pooh", "dialogue": "We'll do it this afternoon, and I'll come with you.", "context": "Offering to help Piglet", "emotion": "friendly, helpful", "characteristic": true}
+{"character": "Piglet", "dialogue": "It isn't the sort of thing you can do in the afternoon. It's a very particular morning thing, that has to be done in the morning, and, if possible, between the hours of----What would you say the time was?", "context": "Elaborating his excuse", "emotion": "desperate, inventing", "characteristic": true}
+{"character": "Pooh", "dialogue": "About twelve.", "context": "Telling the time", "emotion": "helpful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Between, as I was saying, the hours of twelve and twelve five. So, really, dear old Pooh, if you'll excuse me----What's that?", "context": "Interrupted by a whistle", "emotion": "nervous, then startled", "characteristic": true}
+{"character": "Pooh", "dialogue": "It's Christopher Robin.", "context": "Identifying the whistler", "emotion": "recognizing", "characteristic": true}
+{"character": "Piglet", "dialogue": "Ah, then you'll be all right. You'll be quite safe with him. Good-bye.", "context": "Using Christopher Robin's arrival as escape opportunity", "emotion": "relieved, fleeing", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Silly old Bear. What were you doing? First you went round the spinney twice by yourself, and then Piglet ran after you and you went round again together, and then you were just going round a fourth time----", "context": "Explaining what he observed", "emotion": "amused, affectionate", "characteristic": true}
+{"character": "Pooh", "dialogue": "Wait a moment.", "context": "Asking Christopher Robin to pause", "emotion": "thinking", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes.", "context": "After fitting his paw into the track", "emotion": "realizing", "characteristic": true}
+{"character": "Pooh", "dialogue": "I see now.", "context": "Understanding dawning", "emotion": "comprehending", "characteristic": true}
+{"character": "Pooh", "dialogue": "I have been Foolish and Deluded, and I am a Bear of No Brain at All.", "context": "Admitting his mistake", "emotion": "humble, embarrassed", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "You're the Best Bear in All the World.", "context": "Comforting Pooh", "emotion": "soothing, loving", "characteristic": true}
+{"character": "Pooh", "dialogue": "Am I?", "context": "Seeking confirmation", "emotion": "hopeful, brightening", "characteristic": true}
+{"character": "Pooh", "dialogue": "Anyhow, it is nearly Luncheon Time.", "context": "Changing subject to food", "emotion": "brightening, hungry", "characteristic": true}

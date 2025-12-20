@@ -1,0 +1,130 @@
+{"character": "Pooh", "dialogue": "Good-morning, Christopher Robin.", "context": "Greeting Christopher Robin", "emotion": "friendly", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Hallo, Pooh Bear. I can't get this boot on.", "context": "Struggling with his boot", "emotion": "frustrated", "characteristic": true}
+{"character": "Pooh", "dialogue": "That's bad.", "context": "Sympathizing", "emotion": "sympathetic", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Do you think you could very kindly lean against me, 'cos I keep pulling so hard that I fall over backwards.", "context": "Asking for help with boot", "emotion": "requesting help", "characteristic": true}
+{"character": "Pooh", "dialogue": "And that's that. What do we do next?", "context": "After helping with the boot", "emotion": "eager", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "We are all going on an Expedition. Thank you, Pooh.", "context": "Announcing the expedition", "emotion": "excited", "characteristic": true}
+{"character": "Pooh", "dialogue": "Going on an Expotition? I don't think I've ever been on one of those. Where are we going to on this Expotition?", "context": "Excited about the expedition", "emotion": "eager, curious", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Expedition, silly old Bear. It's got an 'x' in it.", "context": "Correcting Pooh's pronunciation", "emotion": "affectionate, correcting", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! I know.", "context": "Pretending to understand", "emotion": "pretending to understand", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "We're going to discover the North Pole.", "context": "Explaining the goal", "emotion": "excited", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! What is the North Pole?", "context": "Asking about the North Pole", "emotion": "curious", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "It's just a thing you discover.", "context": "Not quite sure himself", "emotion": "careless, uncertain", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! I see. Are bears any good at discovering it?", "context": "Asking about his role", "emotion": "curious, hopeful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Of course they are. And Rabbit and Kanga and all of you. It's an Expedition. That's what an Expedition means. A long line of everybody. You'd better tell the others to get ready, while I see if my gun's all right. And we must all bring Provisions.", "context": "Explaining the expedition", "emotion": "excited, organizing", "characteristic": true}
+{"character": "Pooh", "dialogue": "Bring what?", "context": "Not understanding 'Provisions'", "emotion": "confused", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Things to eat.", "context": "Explaining Provisions", "emotion": "patient", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! I thought you said Provisions. I'll go and tell them.", "context": "Happy about food", "emotion": "happy", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hallo, Rabbit. Is that you?", "context": "Greeting Rabbit", "emotion": "friendly", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Let's pretend it isn't, and see what happens.", "context": "Being playful/evasive", "emotion": "playful", "characteristic": true}
+{"character": "Pooh", "dialogue": "I've got a message for you.", "context": "Delivering the message", "emotion": "purposeful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "I'll give it to him.", "context": "Playing along", "emotion": "playful", "characteristic": true}
+{"character": "Pooh", "dialogue": "We're all going on an Expotition with Christopher Robin!", "context": "Announcing the expedition", "emotion": "excited", "characteristic": true}
+{"character": "Rabbit", "dialogue": "What is it when we're on it?", "context": "Asking for details", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "A sort of boat, I think.", "context": "Guessing wrongly", "emotion": "uncertain", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Oh! that sort.", "context": "Accepting the explanation", "emotion": "accepting", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes. And we're going to discover a Pole or something. Or was it a Mole? Anyhow we're going to discover it.", "context": "Unsure of the details", "emotion": "confused but enthusiastic", "characteristic": true}
+{"character": "Rabbit", "dialogue": "We are, are we?", "context": "Interested", "emotion": "interested", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes. And we've got to bring Pro--things to eat with us. In case we want to eat them. Now I'm going down to Piglet's. Tell Kanga, will you?", "context": "Delegating and moving on", "emotion": "busy, helpful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! Piglet, we're going on an Expotition, all of us, with things to eat. To discover something.", "context": "Telling Piglet about the expedition", "emotion": "excited", "characteristic": true}
+{"character": "Piglet", "dialogue": "To discover what?", "context": "Asking for details", "emotion": "anxious", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! just something.", "context": "Being vague", "emotion": "vague", "characteristic": true}
+{"character": "Piglet", "dialogue": "Nothing fierce?", "context": "Worried about danger", "emotion": "nervous", "characteristic": true}
+{"character": "Pooh", "dialogue": "Christopher Robin didn't say anything about fierce. He just said it had an 'x'.", "context": "Trying to reassure", "emotion": "helpful", "characteristic": true}
+{"character": "Piglet", "dialogue": "It isn't their necks I mind. It's their teeth. But if Christopher Robin is coming I don't mind anything.", "context": "Expressing worry but trust in Christopher Robin", "emotion": "nervous but trusting", "characteristic": true}
+{"character": "Rabbit", "dialogue": "I didn't ask them. They just came. They always do. They can march at the end, after Eeyore.", "context": "About his friends-and-relations", "emotion": "careless", "characteristic": true}
+{"character": "Eeyore", "dialogue": "What I say is that it's unsettling. I didn't want to come on this Expo--what Pooh said. I only came to oblige. But here I am; and if I am the end of the Expo--what we're talking about--then let me be the end. But if, every time I want to sit down for a little rest, I have to brush away half a dozen of Rabbit's smaller friends-and-relations first, then this isn't an Expo--whatever it is--at all, it's simply a Confused Noise. That's what I say.", "context": "Complaining about being at the end", "emotion": "grumbling, self-pitying", "characteristic": true}
+{"character": "Owl", "dialogue": "I see what Eeyore means. If you ask me----", "context": "Supporting Eeyore", "emotion": "understanding", "characteristic": true}
+{"character": "Eeyore", "dialogue": "I'm not asking anybody. I'm just telling everybody. We can look for the North Pole, or we can play 'Here we go gathering Nuts and May' with the end part of an ant's nest. It's all the same to me.", "context": "Being difficult", "emotion": "bitter, resigned", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Come on!", "context": "Calling the expedition forward", "emotion": "excited, leading", "characteristic": true}
+{"character": "Pooh", "dialogue": "Come on!", "context": "Echoing Christopher Robin", "emotion": "excited", "characteristic": true}
+{"character": "Piglet", "dialogue": "Come on!", "context": "Joining in", "emotion": "excited", "characteristic": true}
+{"character": "Owl", "dialogue": "Come on!", "context": "Joining in", "emotion": "participating", "characteristic": true}
+{"character": "Rabbit", "dialogue": "We're starting. I must go.", "context": "Hurrying to the front", "emotion": "busy, important", "characteristic": true}
+{"character": "Eeyore", "dialogue": "All right. We're going. Only Don't Blame Me.", "context": "Reluctantly following", "emotion": "resigned, warning", "characteristic": true}
+{"character": "Pooh", "dialogue": "This is the first verse.", "context": "About to sing his song", "emotion": "proud", "characteristic": true}
+{"character": "Piglet", "dialogue": "First verse of what?", "context": "Asking about the song", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "My song.", "context": "Explaining", "emotion": "proud", "characteristic": true}
+{"character": "Piglet", "dialogue": "What song?", "context": "Still confused", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "This one.", "context": "Being circular", "emotion": "patient", "characteristic": true}
+{"character": "Piglet", "dialogue": "Which one?", "context": "Still trying to understand", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, if you listen, Piglet, you'll hear it.", "context": "Preparing to sing", "emotion": "patient", "characteristic": true}
+{"character": "Piglet", "dialogue": "How do you know I'm not listening?", "context": "Defending himself", "emotion": "slightly offended", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Hush! We're just coming to a Dangerous Place.", "context": "Warning of danger", "emotion": "serious, cautious", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hush!", "context": "Passing the message", "emotion": "serious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Hush!", "context": "Passing the message", "emotion": "serious", "characteristic": true}
+{"character": "Kanga", "dialogue": "Hush!", "context": "Passing the message while Roo says it too", "emotion": "serious", "characteristic": true}
+{"character": "Owl", "dialogue": "Hush!", "context": "Passing the message", "emotion": "serious", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Hush!", "context": "In a terrible voice to all Rabbit's friends-and-relations", "emotion": "terrible, emphatic", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "It's just the place for an Ambush.", "context": "Explaining the danger", "emotion": "serious", "characteristic": true}
+{"character": "Pooh", "dialogue": "What sort of bush? A gorse-bush?", "context": "Mishearing 'ambush'", "emotion": "whispering, confused", "characteristic": true}
+{"character": "Owl", "dialogue": "My dear Pooh, don't you know what an Ambush is?", "context": "Correcting Pooh", "emotion": "superior", "characteristic": true}
+{"character": "Piglet", "dialogue": "Owl, Pooh's whisper was a perfectly private whisper, and there was no need----", "context": "Defending Pooh", "emotion": "severe, loyal", "characteristic": true}
+{"character": "Owl", "dialogue": "An Ambush is a sort of Surprise.", "context": "Explaining", "emotion": "knowledgeable", "characteristic": true}
+{"character": "Pooh", "dialogue": "So is a gorse-bush sometimes.", "context": "Making a connection", "emotion": "thoughtful", "characteristic": true}
+{"character": "Piglet", "dialogue": "An Ambush, as I was about to explain to Pooh, is a sort of Surprise.", "context": "Repeating what Owl said", "emotion": "pretending to know", "characteristic": true}
+{"character": "Owl", "dialogue": "If people jump out at you suddenly, that's an Ambush.", "context": "Further explaining", "emotion": "instructive", "characteristic": true}
+{"character": "Piglet", "dialogue": "It's an Ambush, Pooh, when people jump at you suddenly.", "context": "Repeating again", "emotion": "helpful", "characteristic": true}
+{"character": "Owl", "dialogue": "We are not talking about gorse-bushes.", "context": "Dismissing Pooh's comparison", "emotion": "crossly", "characteristic": true}
+{"character": "Pooh", "dialogue": "I am.", "context": "Sticking to his point", "emotion": "stubborn, simple", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Halt!", "context": "Stopping the expedition", "emotion": "commanding", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I think that we ought to eat all our Provisions now, so that we shan't have so much to carry.", "context": "Suggesting eating time", "emotion": "practical", "characteristic": true}
+{"character": "Pooh", "dialogue": "Eat all our what?", "context": "Confused about Provisions", "emotion": "confused", "characteristic": true}
+{"character": "Piglet", "dialogue": "All that we've brought.", "context": "Explaining to Pooh", "emotion": "helpful, eating", "characteristic": true}
+{"character": "Pooh", "dialogue": "That's a good idea.", "context": "Agreeing enthusiastically", "emotion": "happy, eating", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Have you all got something?", "context": "Checking everyone has food", "emotion": "caring, mouth full", "characteristic": true}
+{"character": "Eeyore", "dialogue": "All except me. As Usual. I suppose none of you are sitting on a thistle by any chance?", "context": "Looking for food", "emotion": "melancholy, hopeful", "characteristic": true}
+{"character": "Pooh", "dialogue": "I believe I am. Ow! Yes, I was. I thought so.", "context": "Discovering he's on a thistle", "emotion": "surprised, pained", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Thank you, Pooh. If you've quite finished with it.", "context": "Taking the thistle to eat", "emotion": "grateful", "characteristic": true}
+{"character": "Eeyore", "dialogue": "It don't do them any Good, you know, sitting on them. Takes all the Life out of them. Remember that another time, all of you. A little Consideration, a little Thought for Others, makes all the difference.", "context": "Lecturing while eating", "emotion": "moralistic, eating", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I didn't want the others to hear.", "context": "Speaking privately to Rabbit", "emotion": "secretive", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Quite so.", "context": "Looking important", "emotion": "important", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "It's--I wondered--It's only--Rabbit, I suppose you don't know, What does the North Pole look like?", "context": "Admitting he doesn't know", "emotion": "uncertain, embarrassed", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Well, now you're asking me.", "context": "Stalling", "emotion": "stroking whiskers", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I did know once, only I've sort of forgotten.", "context": "Making excuses", "emotion": "careless, embarrassed", "characteristic": true}
+{"character": "Rabbit", "dialogue": "It's a funny thing, but I've sort of forgotten too, although I did know once.", "context": "Also not knowing", "emotion": "pretending", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I suppose it's just a pole stuck in the ground?", "context": "Guessing", "emotion": "hopeful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Sure to be a pole, because of calling it a pole, and if it's a pole, well, I should think it would be sticking in the ground, shouldn't you, because there'd be nowhere else to stick it.", "context": "Reasoning about the Pole", "emotion": "logical", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Yes, that's what I thought.", "context": "Agreeing", "emotion": "relieved", "characteristic": true}
+{"character": "Rabbit", "dialogue": "The only thing is, where is it sticking?", "context": "The key question", "emotion": "puzzled", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "That's what we're looking for.", "context": "Refocusing the mission", "emotion": "determined", "characteristic": true}
+{"character": "Eeyore", "dialogue": "I don't hold with all this washing. This modern Behind-the-ears nonsense. What do you think, Pooh?", "context": "Commenting on Roo washing", "emotion": "grumbling", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, I think----", "context": "About to share his opinion", "emotion": "thoughtful", "characteristic": true}
+{"character": "Eeyore", "dialogue": "So much for washing.", "context": "After Roo falls in the water", "emotion": "sardonic", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Roo's fallen in!", "context": "Raising the alarm", "emotion": "alarmed", "characteristic": true}
+{"character": "Roo", "dialogue": "Look at me swimming!", "context": "Enjoying the water despite the danger", "emotion": "excited, squeaky", "characteristic": true}
+{"character": "Kanga", "dialogue": "Are you all right, Roo dear?", "context": "Worried about Roo", "emotion": "anxious", "characteristic": true}
+{"character": "Roo", "dialogue": "Yes! Look at me sw----", "context": "Still enjoying himself", "emotion": "excited", "characteristic": true}
+{"character": "Kanga", "dialogue": "Are you sure you're all right, Roo dear?", "context": "Continuing to worry", "emotion": "anxious", "characteristic": true}
+{"character": "Roo", "dialogue": "Look at me swimming!", "context": "From whatever pool he's in", "emotion": "excited", "characteristic": true}
+{"character": "Eeyore", "dialogue": "All this washing; but catch on to my tail, little Roo, and you'll be all right.", "context": "Offering his tail for rescue", "emotion": "grumbling but helpful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "All right, Roo, I'm coming.", "context": "Rushing to help", "emotion": "heroic", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Get something across the stream lower down, some of you fellows.", "context": "Organizing the rescue", "emotion": "commanding", "characteristic": true}
+{"character": "Roo", "dialogue": "Did you see me swimming? Pooh, did you see me swimming? That's called swimming, what I was doing. Rabbit, did you see what I was doing? Swimming. Hallo, Piglet! I say, Piglet! What do you think I was doing! Swimming! Christopher Robin, did you see me----", "context": "Excited about swimming after being rescued", "emotion": "excited, proud, squeaky", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Pooh, where did you find that pole?", "context": "Noticing the pole Pooh used", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "I just found it. I thought it ought to be useful. I just picked it up.", "context": "Explaining about the pole", "emotion": "modest", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Pooh, the Expedition is over. You have found the North Pole!", "context": "Declaring Pooh's discovery", "emotion": "solemn, excited", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh!", "context": "Surprised by the discovery", "emotion": "surprised", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Tell Roo to be quick, somebody. My tail's getting cold. I don't want to mention it, but I just mention it. I don't want to complain but there it is. My tail's cold.", "context": "Still with tail in water", "emotion": "complaining", "characteristic": true}
+{"character": "Roo", "dialogue": "Here I am!", "context": "Arriving at Eeyore", "emotion": "excited", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Oh, there you are.", "context": "Acknowledging Roo", "emotion": "relieved", "characteristic": true}
+{"character": "Roo", "dialogue": "Did you see me swimming?", "context": "Still excited about swimming", "emotion": "excited", "characteristic": true}
+{"character": "Eeyore", "dialogue": "As I expected. Lost all feeling. Numbed it. That's what it's done. Numbed it. Well, as long as nobody minds, I suppose it's all right.", "context": "Complaining about his numb tail", "emotion": "self-pitying", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Poor old Eeyore. I'll dry it for you.", "context": "Offering to help", "emotion": "sympathetic", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Thank you, Christopher Robin. You're the only one who seems to understand about tails. They don't think--that's what the matter with some of these others. They've no imagination. A tail isn't a tail to them, it's just a Little Bit Extra at the back.", "context": "Appreciating Christopher Robin", "emotion": "grateful, philosophical", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Never mind, Eeyore. Is that better?", "context": "Rubbing Eeyore's tail dry", "emotion": "caring", "characteristic": true}
+{"character": "Eeyore", "dialogue": "It's feeling more like a tail perhaps. It Belongs again, if you know what I mean.", "context": "Feeling better", "emotion": "relieved", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hullo, Eeyore.", "context": "Greeting Eeyore with the pole", "emotion": "friendly", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Hullo, Pooh. Thank you for asking, but I shall be able to use it again in a day or two.", "context": "Assuming Pooh asked about his tail", "emotion": "gloomy, assuming", "characteristic": true}
+{"character": "Pooh", "dialogue": "Use what?", "context": "Confused", "emotion": "confused", "characteristic": true}
+{"character": "Eeyore", "dialogue": "What we are talking about.", "context": "Still assuming", "emotion": "assuming", "characteristic": true}
+{"character": "Pooh", "dialogue": "I wasn't talking about anything.", "context": "Denying the conversation", "emotion": "puzzled", "characteristic": true}
+{"character": "Eeyore", "dialogue": "My mistake again. I thought you were saying how sorry you were about my tail, being all numb, and could you do anything to help?", "context": "Explaining his assumption", "emotion": "self-pitying", "characteristic": true}
+{"character": "Pooh", "dialogue": "No. That wasn't me. Perhaps it was somebody else.", "context": "Suggesting helpfully", "emotion": "helpful", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Well, thank him for me when you see him.", "context": "Accepting the explanation", "emotion": "resigned", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Pooh's found the North Pole. Isn't that lovely?", "context": "Sharing the good news", "emotion": "proud, happy", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Is that it?", "context": "Looking at the pole", "emotion": "unimpressed", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Yes.", "context": "Confirming", "emotion": "pleased", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Is that what we were looking for?", "context": "Checking", "emotion": "doubtful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes.", "context": "Confirming", "emotion": "proud", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Oh! Well, anyhow--it didn't rain.", "context": "Finding something positive", "emotion": "resigned, finding silver lining", "characteristic": true}

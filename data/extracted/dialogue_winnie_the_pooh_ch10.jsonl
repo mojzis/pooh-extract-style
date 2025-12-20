@@ -1,0 +1,66 @@
+{"character": "Christopher Robin", "dialogue": "I am going to give a party.", "context": "Announcing his plan to Owl", "emotion": "excited", "characteristic": true}
+{"character": "Owl", "dialogue": "You are, are you?", "context": "Acknowledging the plan", "emotion": "interested", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "And it's to be a special sort of party, because it's because of what Pooh did when he did what he did to save Piglet from the flood.", "context": "Explaining the party's purpose", "emotion": "proud", "characteristic": true}
+{"character": "Owl", "dialogue": "Oh, that's what it's for, is it?", "context": "Understanding", "emotion": "acknowledging", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Yes, so will you tell Pooh as quickly as you can, and all the others, because it will be to-morrow.", "context": "Giving instructions", "emotion": "urgent", "characteristic": true}
+{"character": "Owl", "dialogue": "Oh, it will, will it?", "context": "Being helpful", "emotion": "helpful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "So will you go and tell them, Owl?", "context": "Asking Owl to spread the word", "emotion": "requesting", "characteristic": true}
+{"character": "Owl", "dialogue": "Pooh, Christopher Robin is giving a party.", "context": "Telling Pooh about the party", "emotion": "informative", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! Will there be those little cake things with pink sugar icing?", "context": "Asking about food", "emotion": "hopeful, hungry", "characteristic": true}
+{"character": "Owl", "dialogue": "Eeyore, Christopher Robin is giving a party.", "context": "Telling Eeyore about the party", "emotion": "informative", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Very interesting. I suppose they will be sending me down the odd bits which got trodden on. Kind and Thoughtful. Not at all, don't mention it.", "context": "Assuming he won't really be invited", "emotion": "bitter, sarcastic", "characteristic": true}
+{"character": "Owl", "dialogue": "There is an Invitation for you.", "context": "Telling Eeyore he's invited", "emotion": "correcting", "characteristic": true}
+{"character": "Eeyore", "dialogue": "What's that like?", "context": "Not knowing what an invitation is", "emotion": "confused", "characteristic": true}
+{"character": "Owl", "dialogue": "An Invitation!", "context": "Emphasizing", "emotion": "emphatic", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Yes, I heard you. Who dropped it?", "context": "Still not understanding", "emotion": "confused", "characteristic": true}
+{"character": "Owl", "dialogue": "This isn't anything to eat, it's asking you to the party. To-morrow.", "context": "Explaining what an invitation is", "emotion": "patient", "characteristic": true}
+{"character": "Eeyore", "dialogue": "You mean Piglet. The little fellow with the excited ears. That's Piglet. I'll tell him.", "context": "Assuming it's for Piglet", "emotion": "resigned", "characteristic": true}
+{"character": "Owl", "dialogue": "No, no! It's you!", "context": "Correcting Eeyore", "emotion": "fussy", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Are you sure?", "context": "Doubting", "emotion": "doubtful", "characteristic": true}
+{"character": "Owl", "dialogue": "Of course I'm sure. Christopher Robin said 'All of them! Tell all of them.'", "context": "Assuring Eeyore", "emotion": "certain", "characteristic": true}
+{"character": "Eeyore", "dialogue": "All of them, except Eeyore?", "context": "Still doubting", "emotion": "self-pitying", "characteristic": true}
+{"character": "Owl", "dialogue": "All of them.", "context": "Confirming firmly", "emotion": "sulky", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Ah! A mistake, no doubt, but still, I shall come. Only don't blame me if it rains.", "context": "Accepting but with reservations", "emotion": "resigned, warning", "characteristic": true}
+{"character": "Roo", "dialogue": "Hallo, Pooh!", "context": "Greeting Pooh at the party", "emotion": "excited, squeaky", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hallo, Roo!", "context": "Greeting Roo back", "emotion": "friendly", "characteristic": true}
+{"character": "Roo", "dialogue": "Hallo, Piglet!", "context": "Greeting Piglet", "emotion": "excited, squeaky", "characteristic": true}
+{"character": "Roo", "dialogue": "Hallo, Eeyore!", "context": "Greeting Eeyore", "emotion": "excited", "characteristic": true}
+{"character": "Eeyore", "dialogue": "It will rain soon, you see if it doesn't.", "context": "Predicting rain", "emotion": "gloomy", "characteristic": true}
+{"character": "Roo", "dialogue": "Hallo, Owl!", "context": "Greeting Owl", "emotion": "excited", "characteristic": true}
+{"character": "Owl", "dialogue": "Hallo, my little fellow.", "context": "Greeting Roo back", "emotion": "kindly", "characteristic": true}
+{"character": "Kanga", "dialogue": "Drink up your milk first, dear, and talk afterwards.", "context": "Telling Roo to drink", "emotion": "maternal", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "This party is a party because of what someone did, and we all know who it was, and it's his party, because of what he did, and I've got a present for him and here it is. Where is it?", "context": "Making his announcement", "emotion": "excited, then confused", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Friends, including oddments, it is a great pleasure, or perhaps I had better say it has been a pleasure so far, to see you at my party. What I did was nothing. Any of you--except Rabbit and Owl and Kanga--would have done the same. Oh, and Pooh. My remarks do not, of course, apply to Piglet and Roo, because they are too small. Any of you would have done the same. But it just happened to be Me. It was not, I need hardly say, with an idea of getting what Christopher Robin is looking for now--Try under the table--that I did what I did--but because I feel that we should all do what we can to help. I feel that we should all----", "context": "Giving a speech thinking the party is for him", "emotion": "pompous, self-important", "characteristic": true}
+{"character": "Roo", "dialogue": "H--hup!", "context": "Hiccupping accidentally", "emotion": "accidental", "characteristic": true}
+{"character": "Kanga", "dialogue": "Roo, dear!", "context": "Reproaching Roo", "emotion": "reproachful", "characteristic": true}
+{"character": "Roo", "dialogue": "Was it me?", "context": "Surprised at himself", "emotion": "surprised", "characteristic": true}
+{"character": "Piglet", "dialogue": "What's Eeyore talking about?", "context": "Whispering to Pooh", "emotion": "confused, whispering", "characteristic": true}
+{"character": "Pooh", "dialogue": "I don't know.", "context": "Answering Piglet", "emotion": "doleful, confused", "characteristic": true}
+{"character": "Piglet", "dialogue": "I thought this was your party.", "context": "Expressing confusion", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "I thought it was once. But I suppose it isn't.", "context": "Unsure about the party", "emotion": "sad, uncertain", "characteristic": true}
+{"character": "Piglet", "dialogue": "I'd sooner it was yours than Eeyore's.", "context": "Preferring it to be Pooh's party", "emotion": "loyal", "characteristic": true}
+{"character": "Pooh", "dialogue": "So would I.", "context": "Agreeing with Piglet", "emotion": "wistful", "characteristic": true}
+{"character": "Roo", "dialogue": "H--hup!", "context": "Hiccupping again", "emotion": "accidental", "characteristic": true}
+{"character": "Eeyore", "dialogue": "AS--I--WAS--SAYING, as I was saying when I was interrupted by various Loud Sounds, I feel that----", "context": "Trying to continue his speech", "emotion": "loud, stern", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Here it is! Pass it down to silly old Pooh. It's for Pooh.", "context": "Finding the present", "emotion": "excited", "characteristic": true}
+{"character": "Eeyore", "dialogue": "For Pooh?", "context": "Surprised it's for Pooh", "emotion": "surprised", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Of course it is. The best bear in all the world.", "context": "Explaining", "emotion": "loving", "characteristic": true}
+{"character": "Eeyore", "dialogue": "I might have known. After all, one can't complain. I have my friends. Somebody spoke to me only yesterday. And was it last week or the week before that Rabbit bumped into me and said 'Bother!' The Social Round. Always something going on.", "context": "Being self-pitying about not being honored", "emotion": "bitter, self-pitying", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh!", "context": "Seeing his present", "emotion": "pleased, amazed", "characteristic": true}
+{"character": "Pooh", "dialogue": "Thank-you.", "context": "Thanking everyone", "emotion": "growling, grateful", "characteristic": true}
+{"character": "Eeyore", "dialogue": "This writing business. Pencils and what-not. Over-rated, if you ask me. Silly stuff. Nothing in it.", "context": "Dismissing the pencil case", "emotion": "bitter, dismissive", "characteristic": true}
+{"character": "Piglet", "dialogue": "When you wake up in the morning, Pooh, what's the first thing you say to yourself?", "context": "Walking home thoughtfully", "emotion": "thoughtful", "characteristic": true}
+{"character": "Pooh", "dialogue": "What's for breakfast? What do you say, Piglet?", "context": "Answering and asking back", "emotion": "simple, curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "I say, I wonder what's going to happen exciting to-day?", "context": "Sharing his morning thought", "emotion": "hopeful", "characteristic": true}
+{"character": "Pooh", "dialogue": "It's the same thing.", "context": "Seeing the connection", "emotion": "thoughtful, wise", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "And what did happen?", "context": "Asking about the next morning", "emotion": "curious", "characteristic": true}
+{"character": "Narrator", "dialogue": "When?", "context": "Clarifying", "emotion": "questioning", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Next morning.", "context": "Answering", "emotion": "simple", "characteristic": true}
+{"character": "Narrator", "dialogue": "I don't know.", "context": "Admitting ignorance", "emotion": "honest", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Could you think and tell me and Pooh some time?", "context": "Asking for more stories", "emotion": "hopeful", "characteristic": true}
+{"character": "Narrator", "dialogue": "If you wanted it very much.", "context": "Agreeing conditionally", "emotion": "warm", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Pooh does.", "context": "Speaking for Pooh", "emotion": "earnest", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Coming to see me have my bath?", "context": "Inviting the narrator", "emotion": "casual, friendly", "characteristic": true}
+{"character": "Narrator", "dialogue": "I might.", "context": "Considering", "emotion": "noncommittal", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Was Pooh's pencil case any better than mine?", "context": "Asking about the pencil case", "emotion": "curious", "characteristic": true}
+{"character": "Narrator", "dialogue": "It was just the same.", "context": "Reassuring", "emotion": "reassuring", "characteristic": true}

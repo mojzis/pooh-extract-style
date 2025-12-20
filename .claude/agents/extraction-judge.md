@@ -1,9 +1,7 @@
 ---
 name: extraction-judge
 description: Arbitrates disputed extractions. Reviews entries where QA found conflicting evidence. Makes final ruling on character attribution.
-tools:
-  - Read
-  - Write
+tools: Read, Write, Glob
 model: sonnet
 ---
 

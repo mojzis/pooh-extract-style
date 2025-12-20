@@ -1,0 +1,51 @@
+{"character": "Eeyore", "dialogue": "How do you do?", "context": "Greeting Pooh in a gloomy manner", "emotion": "gloomy", "characteristic": true}
+{"character": "Pooh", "dialogue": "And how are you?", "context": "Asking about Eeyore's wellbeing", "emotion": "friendly, concerned", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Not very how. I don't seem to have felt at all how for a long time.", "context": "Describing his perpetual malaise", "emotion": "gloomy, resigned", "characteristic": true}
+{"character": "Pooh", "dialogue": "Dear, dear. I'm sorry about that. Let's have a look at you.", "context": "Offering to examine Eeyore", "emotion": "sympathetic, helpful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Why, what's happened to your tail?", "context": "Noticing Eeyore's missing tail", "emotion": "surprised", "characteristic": true}
+{"character": "Eeyore", "dialogue": "What has happened to it?", "context": "Not aware his tail is missing", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "It isn't there!", "context": "Pointing out the absence", "emotion": "surprised", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Are you sure?", "context": "Doubting Pooh's observation", "emotion": "skeptical", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, either a tail is there or it isn't there. You can't make a mistake about it. And yours isn't there!", "context": "Explaining the logic of missing tails", "emotion": "certain, logical", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Then what is?", "context": "Asking what's in place of his tail", "emotion": "resigned", "characteristic": true}
+{"character": "Pooh", "dialogue": "Nothing.", "context": "Stating the obvious", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Let's have a look.", "context": "Wanting to verify the missing tail", "emotion": "resigned", "characteristic": true}
+{"character": "Eeyore", "dialogue": "I believe you're right.", "context": "After trying to look at where his tail should be", "emotion": "long sad sigh", "characteristic": true}
+{"character": "Pooh", "dialogue": "Of course I'm right.", "context": "Confirming his correctness", "emotion": "certain", "characteristic": true}
+{"character": "Eeyore", "dialogue": "That Accounts for a Good Deal. It Explains Everything. No Wonder.", "context": "Finding meaning in his taillessness", "emotion": "gloomy, philosophical", "characteristic": true}
+{"character": "Pooh", "dialogue": "You must have left it somewhere.", "context": "Suggesting how the tail went missing", "emotion": "helpful, logical", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Somebody must have taken it. How Like Them.", "context": "Assuming someone stole his tail", "emotion": "bitter, resigned", "characteristic": true}
+{"character": "Pooh", "dialogue": "Eeyore, I, Winnie-the-Pooh, will find your tail for you.", "context": "Making a solemn promise to help", "emotion": "solemn, determined", "characteristic": true}
+{"character": "Eeyore", "dialogue": "Thank you, Pooh. You're a real friend. Not like Some.", "context": "Thanking Pooh while still being pessimistic", "emotion": "grateful, bitter", "characteristic": true}
+{"character": "Pooh", "dialogue": "And if anyone knows anything about anything, it's Owl who knows something about something, or my name's not Winnie-the-Pooh. Which it is. So there you are.", "context": "Reasoning about Owl's wisdom", "emotion": "confident, self-affirming", "characteristic": true}
+{"character": "Pooh", "dialogue": "Owl! I require an answer! It's Bear speaking.", "context": "Calling out to Owl at his door", "emotion": "loud, formal", "characteristic": true}
+{"character": "Owl", "dialogue": "Hallo, Pooh. How's things?", "context": "Opening the door and greeting Pooh", "emotion": "friendly", "characteristic": true}
+{"character": "Pooh", "dialogue": "Terrible and Sad, because Eeyore, who is a friend of mine, has lost his tail. And he's Moping about it. So could you very kindly tell me how to find it for him?", "context": "Explaining his quest to Owl", "emotion": "serious, requesting help", "characteristic": true}
+{"character": "Owl", "dialogue": "Well, the customary procedure in such cases is as follows.", "context": "Beginning a verbose explanation", "emotion": "pompous, helpful", "characteristic": true}
+{"character": "Pooh", "dialogue": "What does Crustimoney Proseedcake mean? For I am a Bear of Very Little Brain, and long words Bother me.", "context": "Confused by Owl's big words", "emotion": "confused, humble", "characteristic": true}
+{"character": "Owl", "dialogue": "It means the Thing to Do.", "context": "Simplifying his explanation", "emotion": "patient", "characteristic": true}
+{"character": "Pooh", "dialogue": "As long as it means that, I don't mind.", "context": "Accepting the explanation", "emotion": "humble, relieved", "characteristic": true}
+{"character": "Owl", "dialogue": "The thing to do is as follows. First, Issue a Reward. Then----", "context": "Explaining the plan", "emotion": "instructive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Just a moment. What do we do to this--what you were saying? You sneezed just as you were going to tell me.", "context": "Mishearing 'issue' as a sneeze", "emotion": "confused, polite", "characteristic": true}
+{"character": "Owl", "dialogue": "I didn't sneeze.", "context": "Denying having sneezed", "emotion": "surprised", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes, you did, Owl.", "context": "Insisting Owl sneezed", "emotion": "certain", "characteristic": true}
+{"character": "Owl", "dialogue": "Excuse me, Pooh, I didn't. You can't sneeze without knowing it.", "context": "Defending himself", "emotion": "patient, firm", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, you can't know it without something having been sneezed.", "context": "Trying to apply logic", "emotion": "thoughtful", "characteristic": true}
+{"character": "Owl", "dialogue": "What I said was, 'First Issue a Reward'.", "context": "Repeating himself more clearly", "emotion": "patient, enunciating", "characteristic": true}
+{"character": "Pooh", "dialogue": "You're doing it again.", "context": "Still hearing a sneeze", "emotion": "sad, confused", "characteristic": true}
+{"character": "Owl", "dialogue": "A Reward! We write a notice to say that we will give a large something to anybody who finds Eeyore's tail.", "context": "Explaining the reward concept loudly", "emotion": "very loud, explanatory", "characteristic": true}
+{"character": "Pooh", "dialogue": "I see, I see. Talking about large somethings, I generally have a small something about now--about this time in the morning, just a mouthful of condensed milk or whatnot, with perhaps a lick of honey----", "context": "Thinking about food while Owl talks", "emotion": "dreamy, hungry", "characteristic": true}
+{"character": "Owl", "dialogue": "Well, then, we write out this notice, and we put it up all over the forest.", "context": "Continuing his instructions", "emotion": "instructive", "characteristic": true}
+{"character": "Pooh", "dialogue": "A lick of honey, or--or not, as the case may be.", "context": "Still thinking about food", "emotion": "murmuring, distracted", "characteristic": true}
+{"character": "Owl", "dialogue": "It was he who wrote the ones on my front door for me. Did you see them, Pooh?", "context": "Mentioning Christopher Robin's signs", "emotion": "proud", "characteristic": true}
+{"character": "Pooh", "dialogue": "No, not at all.", "context": "Answering without listening", "emotion": "distracted, automatic", "characteristic": true}
+{"character": "Owl", "dialogue": "Didn't you see them? Come and look at them now.", "context": "Surprised Pooh didn't notice the signs", "emotion": "surprised", "characteristic": true}
+{"character": "Owl", "dialogue": "Handsome bell-rope, isn't it?", "context": "Showing off his bell-rope (Eeyore's tail)", "emotion": "proud", "characteristic": true}
+{"character": "Pooh", "dialogue": "It reminds me of something, but I can't think what. Where did you get it?", "context": "Almost recognizing the tail", "emotion": "thoughtful, puzzled", "characteristic": true}
+{"character": "Owl", "dialogue": "I just came across it in the Forest. It was hanging over a bush, and I thought at first somebody lived there, so I rang it, and nothing happened, and then I rang it again very loudly, and it came off in my hand, and as nobody seemed to want it, I took it home, and----", "context": "Explaining how he found the tail", "emotion": "casual, explanatory", "characteristic": true}
+{"character": "Pooh", "dialogue": "Owl, you made a mistake. Somebody did want it.", "context": "Realizing Owl has Eeyore's tail", "emotion": "solemn", "characteristic": true}
+{"character": "Owl", "dialogue": "Who?", "context": "Asking who wanted it", "emotion": "surprised", "characteristic": true}
+{"character": "Pooh", "dialogue": "Eeyore. My dear friend Eeyore. He was--he was fond of it.", "context": "Explaining who the tail belongs to", "emotion": "earnest", "characteristic": true}
+{"character": "Owl", "dialogue": "Fond of it?", "context": "Not understanding Pooh's meaning", "emotion": "puzzled", "characteristic": true}
+{"character": "Pooh", "dialogue": "Attached to it.", "context": "Making a pun about the tail", "emotion": "sad, punning", "characteristic": true}
+{"character": "Pooh", "dialogue": "Who found the Tail? I, said Pooh, At a quarter to two (Only it was quarter to eleven really), I found the Tail!", "context": "Singing proudly about his success", "emotion": "proud, singing", "characteristic": true}

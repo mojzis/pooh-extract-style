@@ -1,0 +1,65 @@
+{"character": "Pooh", "dialogue": "Aha! If I know anything about anything, that hole means Rabbit, and Rabbit means Company, and Company means Food and Listening-to-Me-Humming and such like.", "context": "Pooh discovers Rabbit's hole while walking", "emotion": "excited, logical", "characteristic": true}
+{"character": "Pooh", "dialogue": "Is anybody at home?", "context": "Calling into Rabbit's hole", "emotion": "hopeful, friendly", "characteristic": true}
+{"character": "Pooh", "dialogue": "What I said was, 'Is anybody at home?'", "context": "Calling more loudly into the hole", "emotion": "louder, persistent", "characteristic": true}
+{"character": "Rabbit", "dialogue": "No! You needn't shout so loud. I heard you quite well the first time.", "context": "Rabbit pretending not to be home", "emotion": "irritated, evasive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Bother! Isn't there anybody here at all?", "context": "Confused by the contradictory answer", "emotion": "frustrated, confused", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Nobody.", "context": "Continuing to pretend no one is home", "emotion": "evasive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hallo, Rabbit, isn't that you?", "context": "Recognizing Rabbit's voice", "emotion": "knowing, friendly", "characteristic": true}
+{"character": "Rabbit", "dialogue": "No.", "context": "Still denying his identity", "emotion": "defensive, caught", "characteristic": true}
+{"character": "Pooh", "dialogue": "But isn't that Rabbit's voice?", "context": "Pressing Rabbit to admit the truth", "emotion": "persistent, curious", "characteristic": true}
+{"character": "Rabbit", "dialogue": "I don't think so. It isn't meant to be.", "context": "Weakly maintaining his pretense", "emotion": "unconvincing, defensive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh!", "context": "Momentarily accepting the denial", "emotion": "puzzled", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, could you very kindly tell me where Rabbit is?", "context": "Politely asking for Rabbit's location", "emotion": "polite, hopeful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "He has gone to see his friend Pooh Bear, who is a great friend of his.", "context": "Rabbit's lie catches him in contradiction", "emotion": "trapped in his lie", "characteristic": false}
+{"character": "Pooh", "dialogue": "But this is Me!", "context": "Realizing the contradiction in Rabbit's story", "emotion": "surprised, earnest", "characteristic": true}
+{"character": "Rabbit", "dialogue": "What sort of Me?", "context": "Trying to continue the pretense", "emotion": "defensive, stalling", "characteristic": true}
+{"character": "Pooh", "dialogue": "Pooh Bear.", "context": "Identifying himself clearly", "emotion": "simple, certain", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Are you sure?", "context": "Still trying to avoid letting Pooh in", "emotion": "doubtful, resigned", "characteristic": true}
+{"character": "Pooh", "dialogue": "Quite, quite sure.", "context": "Firmly confirming his identity", "emotion": "certain, patient", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Oh, well, then, come in.", "context": "Finally giving up the pretense", "emotion": "resigned, defeated", "characteristic": true}
+{"character": "Rabbit", "dialogue": "You were quite right. It is you. Glad to see you.", "context": "Greeting Pooh after letting him in", "emotion": "admitting, hospitable", "characteristic": true}
+{"character": "Pooh", "dialogue": "Who did you think it was?", "context": "Curious about Rabbit's behavior", "emotion": "curious, innocent", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Well, I wasn't sure. You know how it is in the Forest. One can't have anybody coming into one's house. One has to be careful. What about a mouthful of something?", "context": "Explaining his caution and offering food", "emotion": "defensive then hospitable", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Honey or condensed milk with your bread?", "context": "Offering food options", "emotion": "hospitable", "characteristic": true}
+{"character": "Pooh", "dialogue": "Both. But don't bother about the bread, please.", "context": "Ordering both toppings without bread", "emotion": "greedy but polite", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Must you?", "context": "Politely asking if Pooh must leave", "emotion": "polite, perhaps relieved", "characteristic": true}
+{"character": "Pooh", "dialogue": "Well, I could stay a little longer if it--if you----", "context": "Hoping for more food", "emotion": "hopeful, glancing at larder", "characteristic": true}
+{"character": "Rabbit", "dialogue": "As a matter of fact, I was going out myself directly.", "context": "Hinting Pooh should leave", "emotion": "diplomatic", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, well, then, I'll be going on. Good-bye.", "context": "Accepting he should leave", "emotion": "resigned", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Well, good-bye, if you're sure you won't have any more.", "context": "Polite farewell with hint about food being gone", "emotion": "polite", "characteristic": true}
+{"character": "Pooh", "dialogue": "Is there any more?", "context": "Hopefully asking for more food", "emotion": "hopeful, eager", "characteristic": true}
+{"character": "Rabbit", "dialogue": "No, there wasn't.", "context": "Confirming all food is gone", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Pooh", "dialogue": "I thought not. Well, good-bye. I must be going on.", "context": "Accepting there's no more food", "emotion": "resigned, satisfied", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, help! I'd better go back.", "context": "Getting stuck in Rabbit's doorway", "emotion": "alarmed", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, bother! I shall have to go on.", "context": "Realizing he can't go back", "emotion": "frustrated", "characteristic": true}
+{"character": "Pooh", "dialogue": "I can't do either! Oh, help and bother!", "context": "Completely stuck", "emotion": "panicked", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Hallo, are you stuck?", "context": "Finding Pooh stuck in his doorway", "emotion": "inquiring", "characteristic": true}
+{"character": "Pooh", "dialogue": "N-no. Just resting and thinking and humming to myself.", "context": "Trying to save face while stuck", "emotion": "embarrassed, defensive", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Here, give us a paw.", "context": "Offering to help pull Pooh out", "emotion": "helpful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Ow! You're hurting!", "context": "Being pulled by Rabbit", "emotion": "pained", "characteristic": true}
+{"character": "Rabbit", "dialogue": "The fact is, you're stuck.", "context": "Stating the obvious truth", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Pooh", "dialogue": "It all comes of not having front doors big enough.", "context": "Blaming the door for his predicament", "emotion": "defensive, blaming", "characteristic": true}
+{"character": "Rabbit", "dialogue": "It all comes of eating too much. I thought at the time, only I didn't like to say anything, that one of us was eating too much, and I knew it wasn't me.", "context": "Blaming Pooh's eating", "emotion": "stern, I-told-you-so", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Well, well, I shall go and fetch Christopher Robin.", "context": "Deciding to get help", "emotion": "practical, resigned", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Silly old Bear.", "context": "Seeing Pooh stuck", "emotion": "loving, amused", "characteristic": true}
+{"character": "Pooh", "dialogue": "I was just beginning to think that Rabbit might never be able to use his front door again. And I should hate that.", "context": "Expressing concern for Rabbit", "emotion": "sniffing, concerned", "characteristic": true}
+{"character": "Rabbit", "dialogue": "So should I.", "context": "Agreeing about the front door", "emotion": "agreeing, worried", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Use his front door again? Of course he'll use his front door again.", "context": "Reassuring them", "emotion": "confident", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Good.", "context": "Relieved by reassurance", "emotion": "relieved", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "If we can't pull you out, Pooh, we might push you back.", "context": "Considering options", "emotion": "thoughtful", "characteristic": true}
+{"character": "Pooh", "dialogue": "You mean I'd never get out?", "context": "Worried about being pushed back in", "emotion": "worried", "characteristic": true}
+{"character": "Rabbit", "dialogue": "I mean that having got so far, it seems a pity to waste it.", "context": "Pointing out the logic of going forward", "emotion": "practical", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Then there's only one thing to be done. We shall have to wait for you to get thin again.", "context": "Announcing the solution", "emotion": "decisive", "characteristic": true}
+{"character": "Pooh", "dialogue": "How long does getting thin take?", "context": "Anxiously asking about timeline", "emotion": "anxious", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "About a week, I should think.", "context": "Estimating the waiting time", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Pooh", "dialogue": "But I can't stay here for a week!", "context": "Protesting the wait time", "emotion": "distressed", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "You can stay here all right, silly old Bear. It's getting you out which is so difficult.", "context": "Clarifying the situation", "emotion": "patient, amused", "characteristic": true}
+{"character": "Rabbit", "dialogue": "We'll read to you. And I hope it won't snow. And I say, old fellow, you're taking up a good deal of room in my house--do you mind if I use your back legs as a towel-horse? Because, I mean, there they are--doing nothing--and it would be very convenient just to hang the towels on them.", "context": "Making practical use of Pooh's situation", "emotion": "cheerful, practical", "characteristic": true}
+{"character": "Pooh", "dialogue": "A week! What about meals?", "context": "Concerned about food during the wait", "emotion": "gloomy, worried", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I'm afraid no meals, because of getting thin quicker. But we will read to you.", "context": "Explaining no food is allowed", "emotion": "sympathetic but firm", "characteristic": true}
+{"character": "Pooh", "dialogue": "Then would you read a Sustaining Book, such as would help and comfort a Wedged Bear in Great Tightness?", "context": "Requesting comfort reading", "emotion": "plaintive, hopeful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Now!", "context": "Signaling it's time to pull Pooh out", "emotion": "excited, commanding", "characteristic": true}
+{"character": "Pooh", "dialogue": "Ow!", "context": "Being pulled", "emotion": "pained", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh!", "context": "Still being pulled", "emotion": "strained", "characteristic": true}
+{"character": "Pooh", "dialogue": "Pop!", "context": "Coming free like a cork", "emotion": "surprised, relieved", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Silly old Bear!", "context": "Watching Pooh walk away", "emotion": "loving, fond", "characteristic": true}
