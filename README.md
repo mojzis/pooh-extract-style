@@ -1,72 +1,48 @@
-# LLM Text Extractor for Claude Code
+# Pooh Style Extractor
 
-Extract dialogue, character voice, and narrative style from books using Claude Code.
+Extract training data from Winnie-the-Pooh books using Claude Code.
 
-## Installation
-
-Copy the `.claude` folder to your project root:
+## Setup
 
 ```bash
-unzip llm-text-extractor.zip
-cp -r .claude /path/to/your/project/
-```
-
-That's it. Claude Code auto-discovers skills and agents from `.claude/`.
-
-## Structure
-
-```
-your-project/
-├── .claude/
-│   ├── skills/
-│   │   └── llm-text-extractor/
-│   │       ├── SKILL.md          # Auto-invoked by Claude
-│   │       ├── scripts/          # Python utilities
-│   │       └── references/       # Extraction prompts
-│   └── agents/
-│       ├── text-extractor.md     # Extraction worker (isolated context)
-│       ├── extraction-qa.md      # QA sampler (30%)
-│       └── extraction-judge.md   # Dispute resolver
-└── data/                         # Created during extraction
-    ├── raw/
-    ├── chapters/
-    ├── extracted/
-    └── qa/
+unzip pooh-extractor.zip
+cd pooh-extractor
+claude  # Start Claude Code
 ```
 
 ## Usage
 
-### 1. Setup
+Just talk to Claude:
 
-In Claude Code, just say:
+```
+> Download the books and extract all dialogue
+```
 
-> "Download the Winnie the Pooh books and split them into chapters"
+Claude handles the rest — spawning parallel agents, running QA, merging results.
 
-Claude will find and run the setup scripts automatically.
+## Output
 
-### 2. Extract
+```
+data/extracted/
+├── all_dialogue.jsonl     # {"character": "Pooh", "dialogue": "...", ...}
+├── all_characters.jsonl   # {"character": "Eeyore", "passage": "...", ...}
+└── all_narrative.jsonl    # {"passage": "...", "technique": "...", ...}
+```
 
-> "Extract all dialogue from the Pooh chapters"
+## Structure
 
-Claude will:
-- Auto-invoke the `llm-text-extractor` skill
-- Spawn parallel `@text-extractor` agents (4 at a time)
-- Each agent works in isolated context
-- Results written to `data/extracted/`
+```
+.claude/
+├── agents/
+│   ├── text-extractor.md     # Does extraction (self-contained prompts)
+│   ├── extraction-qa.md      # Verifies 30% sample
+│   └── extraction-judge.md   # Resolves disputes
+└── skills/
+    └── llm-text-extractor/
+        ├── SKILL.md          # Orchestrates the workflow
+        └── scripts/          # Python utilities
+```
 
-### 3. QA
+## License
 
-> "Run QA on the extracted dialogue"
-
-This triggers:
-1. Mechanical QA (Python script)
-2. `@extraction-qa` agent samples 30%
-3. `@extraction-judge` resolves disputes
-
-### 4. Merge
-
-> "Merge all extracted files"
-
-## That's It
-
-No manual agent invocation needed. Claude Code reads the skill/agent descriptions and decides when to use them based on what you ask for.
+Public domain source text (A.A. Milne, 1926-1928). Code is yours to use.

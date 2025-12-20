@@ -1,40 +1,44 @@
 ---
 name: llm-text-extractor
-description: Extract dialogue, character voice, and narrative style from books using LLM analysis. Use AUTOMATICALLY when user asks to extract text from literature, prepare fine-tuning data from books, analyze character voice or dialogue patterns, or process Project Gutenberg texts. Outputs structured JSONL.
-allowed-tools: Read, Bash, Glob, Write
+description: Extract dialogue, character voice, and narrative style from books. Use AUTOMATICALLY when asked to extract text from literature, prepare fine-tuning data from books, analyze dialogue or character patterns, or process Project Gutenberg texts.
+allowed-tools: Read, Bash, Write
 ---
 
 # LLM Text Extractor
 
-Extract structured style data from books using LLM analysis.
+Extracts structured data from books using parallel agents.
 
 ## Workflow
 
-### 1. Setup (run once)
+### 1. Setup
 ```bash
 python .claude/skills/llm-text-extractor/scripts/01_download.py
 python .claude/skills/llm-text-extractor/scripts/02_split_chapters.py
 ```
 
 ### 2. Extract
-Tell Claude Code what to extract. It will automatically:
-- Use parallel tasks (4 at a time) for each chunk
-- Delegate to `@text-extractor` agent in isolated contexts
-- Write JSONL to `data/extracted/`
 
-Example prompts:
-- "Extract all dialogue from the Pooh chapters"
-- "Extract character moments from data/chapters/"
-- "Get narrative style examples from winnie_the_pooh"
+Use parallel tasks with `@text-extractor` agent:
 
-### 3. QA (automatic after extraction)
+```
+For each file in data/chapters/:
+  - Spawn @text-extractor with file={path}, type={dialogue|character|narrative}, output=data/extracted/{type}_{name}.jsonl
+  - Run 4 in parallel
+```
+
+### 3. QA
+
+First, mechanical checks:
 ```bash
 python .claude/skills/llm-text-extractor/scripts/04_mechanical_qa.py
 ```
 
-Then: "Verify the extracted dialogue using @extraction-qa"
+Then, use `@extraction-qa` agent on each extracted file:
+```
+@extraction-qa extracted=data/extracted/dialogue_ch01.jsonl source=data/chapters/winnie_the_pooh_ch01.txt
+```
 
-Disputes go to `@extraction-judge` automatically.
+If disputes exist, use `@extraction-judge` to resolve.
 
 ### 4. Merge
 ```bash
@@ -43,29 +47,17 @@ python .claude/skills/llm-text-extractor/scripts/03_merge_outputs.py
 
 ## Extraction Types
 
-| Ask for | Agent uses | Output |
-|---------|-----------|--------|
-| "dialogue" | references/dialogue_prompt.md | character, dialogue, context, emotion |
-| "character moments" | references/character_prompt.md | character, passage, type, reveals |
-| "narrative style" | references/narrative_prompt.md | passage, technique, voice |
+| Type | What it extracts |
+|------|------------------|
+| dialogue | Who said what, with emotion and context |
+| character | Actions, thoughts, habits that reveal personality |
+| narrative | Author's distinctive voice and techniques |
 
-## Directory Structure
+## Outputs
 
 ```
-data/
-├── raw/           # Downloaded books
-├── chapters/      # Split chunks
-├── extracted/     # JSONL outputs
-└── qa/            # QA reports
+data/extracted/
+├── dialogue_*.jsonl      → all_dialogue.jsonl
+├── characters_*.jsonl    → all_characters.jsonl
+└── narrative_*.jsonl     → all_narrative.jsonl
 ```
-
-## Chunk Size
-
-Default splits by chapter. For smaller chunks:
-```bash
-python scripts/02_split_chapters.py --max-words 2000
-```
-
-## Adding Books
-
-Edit `scripts/01_download.py` to add Gutenberg URLs, then update character names in `references/dialogue_prompt.md`.
