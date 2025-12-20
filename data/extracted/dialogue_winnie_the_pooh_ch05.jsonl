@@ -1,0 +1,61 @@
+{"character": "Christopher Robin", "dialogue": "I saw a Heffalump to-day, Piglet.", "context": "Casually mentioning seeing a Heffalump", "emotion": "careless", "characteristic": true}
+{"character": "Piglet", "dialogue": "What was it doing?", "context": "Asking about the Heffalump", "emotion": "curious", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Just lumping along. I don't think it saw me.", "context": "Describing the Heffalump's movement", "emotion": "casual", "characteristic": true}
+{"character": "Piglet", "dialogue": "I saw one once. At least, I think I did. Only perhaps it wasn't.", "context": "Claiming to have seen a Heffalump too", "emotion": "uncertain, wanting to belong", "characteristic": true}
+{"character": "Pooh", "dialogue": "So did I.", "context": "Joining in the conversation without knowing what a Heffalump is", "emotion": "agreeable, uncertain", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "You don't often see them.", "context": "Adding to the mystery of Heffalumps", "emotion": "careless", "characteristic": true}
+{"character": "Piglet", "dialogue": "Not now.", "context": "Agreeing knowledgeably", "emotion": "agreeable", "characteristic": true}
+{"character": "Pooh", "dialogue": "Not at this time of year.", "context": "Adding to explanation despite not knowing", "emotion": "agreeable, pretending knowledge", "characteristic": true}
+{"character": "Pooh", "dialogue": "Piglet, I have decided something.", "context": "At the Six Pine Trees, about to share his plan", "emotion": "very solemn", "characteristic": true}
+{"character": "Piglet", "dialogue": "What have you decided, Pooh?", "context": "Asking about Pooh's decision", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "I have decided to catch a Heffalump.", "context": "Announcing his grand plan", "emotion": "determined, proud", "characteristic": true}
+{"character": "Pooh", "dialogue": "I shall do it by means of a trap. And it must be a Cunning Trap, so you will have to help me, Piglet.", "context": "Explaining his approach", "emotion": "thoughtful, commanding", "characteristic": true}
+{"character": "Piglet", "dialogue": "Pooh, I will.", "context": "Agreeing to help", "emotion": "happy, eager", "characteristic": true}
+{"character": "Piglet", "dialogue": "How shall we do it?", "context": "Asking about the plan", "emotion": "eager", "characteristic": true}
+{"character": "Pooh", "dialogue": "That's just it. How?", "context": "Admitting he doesn't know yet", "emotion": "thoughtful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Why?", "context": "Questioning why the Heffalump would fall in", "emotion": "questioning", "characteristic": true}
+{"character": "Pooh", "dialogue": "Why what?", "context": "Confused by Piglet's question", "emotion": "confused", "characteristic": true}
+{"character": "Piglet", "dialogue": "Why would he fall in?", "context": "Pointing out a flaw in the plan", "emotion": "logical", "characteristic": true}
+{"character": "Pooh", "dialogue": "But then he would see us digging it.", "context": "Seeing a problem with Piglet's suggestion", "emotion": "thoughtful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Not if he was looking at the sky.", "context": "Defending his idea", "emotion": "clever", "characteristic": true}
+{"character": "Pooh", "dialogue": "He would Suspect, if he happened to look down.", "context": "Worrying about the plan", "emotion": "worried", "characteristic": true}
+{"character": "Pooh", "dialogue": "It isn't as easy as I thought. I suppose that's why Heffalumps hardly ever get caught.", "context": "Reflecting on the difficulty", "emotion": "sad, philosophical", "characteristic": true}
+{"character": "Piglet", "dialogue": "That must be it.", "context": "Agreeing with Pooh's assessment", "emotion": "agreeing", "characteristic": true}
+{"character": "Pooh", "dialogue": "Suppose you wanted to catch me, how would you do it?", "context": "Asking Piglet for ideas", "emotion": "creative, hopeful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Well, I should do it like this. I should make a Trap, and I should put a Jar of Honey in the Trap, and you would smell it, and you would go in after it, and----", "context": "Explaining how to catch Pooh", "emotion": "thoughtful", "characteristic": true}
+{"character": "Pooh", "dialogue": "And I would go in after it, only very carefully so as not to hurt myself, and I would get to the Jar of Honey, and I should lick round the edges first of all, pretending that there wasn't any more, you know, and then I should walk away and think about it a little, and then I should come back and start licking in the middle of the jar, and then----", "context": "Getting lost in imagining eating honey", "emotion": "dreamy, excited", "characteristic": true}
+{"character": "Piglet", "dialogue": "Yes, well never mind about that. There you would be, and there I should catch you. Now the first thing to think of is, What do Heffalumps like? I should think acorns, shouldn't you? We'll get a lot of----I say, wake up, Pooh!", "context": "Trying to redirect Pooh's attention", "emotion": "impatient, practical", "characteristic": true}
+{"character": "Piglet", "dialogue": "All right, honey then. I'll dig the pit, while you go and get the honey.", "context": "Agreeing to use honey instead of acorns", "emotion": "satisfied, practical", "characteristic": true}
+{"character": "Pooh", "dialogue": "Very well.", "context": "Agreeing to get the honey", "emotion": "agreeable", "characteristic": true}
+{"character": "Pooh", "dialogue": "But you never can tell. I remember my uncle saying once that he had seen cheese just this colour.", "context": "Examining the honey pot", "emotion": "thoughtful, justifying", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes, it is. No doubt about that. And honey, I should say, right down to the bottom of the jar. Unless, of course, somebody put cheese in at the bottom just for a joke. Perhaps I had better go a little further ... just in case ... in case Heffalumps don't like cheese ... same as me.... Ah!", "context": "Tasting the honey to make sure", "emotion": "thorough, self-justifying", "characteristic": true}
+{"character": "Pooh", "dialogue": "I was right. It is honey, right the way down.", "context": "After eating much of the honey", "emotion": "satisfied", "characteristic": true}
+{"character": "Piglet", "dialogue": "Got it?", "context": "Asking if Pooh brought the honey", "emotion": "hopeful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes, but it isn't quite a full jar.", "context": "Admitting he ate some", "emotion": "embarrassed", "characteristic": true}
+{"character": "Piglet", "dialogue": "No, it isn't! Is that all you've got left?", "context": "Noticing how empty the jar is", "emotion": "disappointed", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes.", "context": "Admitting the truth", "emotion": "honest, sheepish", "characteristic": true}
+{"character": "Piglet", "dialogue": "Well, good night, Pooh. And we meet at six o'clock to-morrow morning by the Pine Trees, and see how many Heffalumps we've got in our Trap.", "context": "Setting up the next morning's meeting", "emotion": "excited, planning", "characteristic": true}
+{"character": "Pooh", "dialogue": "Six o'clock, Piglet. And have you got any string?", "context": "Confirming the time and asking about string", "emotion": "planning", "characteristic": true}
+{"character": "Piglet", "dialogue": "No. Why do you want string?", "context": "Asking about the string", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "To lead them home with.", "context": "Explaining his reasoning", "emotion": "practical", "characteristic": true}
+{"character": "Piglet", "dialogue": "Oh! ... I think Heffalumps come if you whistle.", "context": "Suggesting an alternative", "emotion": "hopeful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Some do and some don't. You never can tell with Heffalumps. Well, good night!", "context": "Being philosophical about Heffalumps", "emotion": "philosophical", "characteristic": true}
+{"character": "Piglet", "dialogue": "Good night!", "context": "Saying goodbye", "emotion": "cheerful", "characteristic": true}
+{"character": "Pooh", "dialogue": "Bother! It all comes of trying to be kind to Heffalumps.", "context": "Realizing he used his honey for the trap", "emotion": "frustrated, self-pitying", "characteristic": true}
+{"character": "Pooh", "dialogue": "Bother! A Heffalump has been eating it!", "context": "Discovering mostly empty honey pot", "emotion": "upset", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, no, I did. I forgot.", "context": "Remembering he ate the honey himself", "emotion": "embarrassed, remembering", "characteristic": true}
+{"character": "Piglet", "dialogue": "Oh, dear, oh, dear, oh, dear!", "context": "Hearing the Heffalump sounds", "emotion": "frightened", "characteristic": true}
+{"character": "Piglet", "dialogue": "Help, help! a Heffalump, a Horrible Heffalump!", "context": "Seeing Pooh with jar on head", "emotion": "terrified", "characteristic": true}
+{"character": "Piglet", "dialogue": "Help, help, a Herrible Hoffalump! Hoff, Hoff, a Hellible Horralump! Holl, Holl, a Hoffable Hellerump!", "context": "Running away in panic", "emotion": "panicked, terrified", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Whatever's the matter, Piglet?", "context": "Meeting the panicked Piglet", "emotion": "concerned", "characteristic": true}
+{"character": "Piglet", "dialogue": "Heff--a Heff--a Heff--a Heffalump.", "context": "Trying to explain while out of breath", "emotion": "breathless, frightened", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Where?", "context": "Asking where the Heffalump is", "emotion": "curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Up there.", "context": "Pointing toward the trap", "emotion": "frightened", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "What did it look like?", "context": "Asking for description", "emotion": "curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Like--like----It had the biggest head you ever saw, Christopher Robin. A great enormous thing, like--like nothing. A huge big--well, like a--I don't know--like an enormous big nothing. Like a jar.", "context": "Describing Pooh with jar on his head", "emotion": "struggling to describe", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Well, I shall go and look at it. Come on.", "context": "Deciding to investigate", "emotion": "brave, curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "I can hear it, can't you?", "context": "As they approach the trap", "emotion": "anxious", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I can hear something.", "context": "Hearing the bumping sounds", "emotion": "curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "There! Isn't it awful?", "context": "Pointing out the sounds", "emotion": "frightened", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Oh, Bear! How I do love you!", "context": "After realizing the Heffalump was Pooh", "emotion": "loving, amused", "characteristic": true}
+{"character": "Pooh", "dialogue": "So do I.", "context": "Responding to Christopher Robin's love", "emotion": "agreeable, loving", "characteristic": true}

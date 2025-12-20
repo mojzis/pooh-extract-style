@@ -1,0 +1,115 @@
+{"character": "Christopher Robin", "dialogue": "In the Usual Way, if you know what I mean, Pooh.", "context": "Explaining how Kanga and Roo arrived", "emotion": "knowing", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! In the Usual Way. Ah!", "context": "Pretending to understand", "emotion": "pretending to understand", "characteristic": true}
+{"character": "Rabbit", "dialogue": "What I don't like about it is this. Here are we--you, Pooh, and you, Piglet, and Me--and suddenly----", "context": "Starting to explain his concern about Kanga", "emotion": "concerned, planning", "characteristic": true}
+{"character": "Pooh", "dialogue": "And Eeyore.", "context": "Adding to the list", "emotion": "helpful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "And Eeyore--and then suddenly----", "context": "Trying to continue", "emotion": "interrupted", "characteristic": true}
+{"character": "Pooh", "dialogue": "And Owl.", "context": "Adding more to the list", "emotion": "helpful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "And Owl--and then all of a sudden----", "context": "Still trying to make his point", "emotion": "frustrated", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, and Eeyore. I was forgetting him.", "context": "Repeating Eeyore", "emotion": "helpful, forgetful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Here--we--are, all--of--us, and then, suddenly, we wake up one morning and, what do we find? We find a Strange Animal among us. An animal of whom we have never even heard before! An animal who carries her family about with her in her pocket! Suppose I carried my family about with me in my pocket, how many pockets should I want?", "context": "Finally making his point about Kanga", "emotion": "emphatic, concerned", "characteristic": true}
+{"character": "Piglet", "dialogue": "Sixteen.", "context": "Guessing the number", "emotion": "trying to be helpful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Seventeen, isn't it? And one more for a handkerchief--that's eighteen. Eighteen pockets in one suit! I haven't time.", "context": "Correcting and expanding", "emotion": "fussy", "characteristic": true}
+{"character": "Pooh", "dialogue": "I make it fifteen.", "context": "After thinking for a long time", "emotion": "thoughtful, confused", "characteristic": true}
+{"character": "Rabbit", "dialogue": "What?", "context": "Confused by Pooh's number", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "Fifteen.", "context": "Repeating his count", "emotion": "certain", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Fifteen what?", "context": "Asking what Pooh means", "emotion": "confused", "characteristic": true}
+{"character": "Pooh", "dialogue": "Your family.", "context": "Explaining what he was counting", "emotion": "helpful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "What about them?", "context": "Not understanding", "emotion": "confused", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Did I?", "context": "When told he was talking about his family", "emotion": "careless", "characteristic": true}
+{"character": "Pooh", "dialogue": "Yes, you said----", "context": "Trying to explain", "emotion": "patient", "characteristic": true}
+{"character": "Piglet", "dialogue": "Never mind, Pooh. The question is, What are we to do about Kanga?", "context": "Getting back on topic", "emotion": "impatient", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, I see.", "context": "Accepting the redirect", "emotion": "accepting", "characteristic": true}
+{"character": "Rabbit", "dialogue": "The best way would be this. The best way would be to steal Baby Roo and hide him, and then when Kanga says, 'Where's Baby Roo?' we say, 'Aha!'", "context": "Presenting his plan", "emotion": "scheming, confident", "characteristic": true}
+{"character": "Pooh", "dialogue": "Aha! Aha! Aha! ... Of course, we could say 'Aha!' even if we hadn't stolen Baby Roo.", "context": "Practicing saying 'Aha!'", "emotion": "thoughtful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Pooh, you haven't any brain.", "context": "Dismissing Pooh's point", "emotion": "kindly but dismissive", "characteristic": true}
+{"character": "Pooh", "dialogue": "I know.", "context": "Accepting the criticism", "emotion": "humble", "characteristic": true}
+{"character": "Rabbit", "dialogue": "We say 'Aha!' so that Kanga knows that we know where Baby Roo is. 'Aha!' means 'We'll tell you where Baby Roo is, if you promise to go away from the Forest and never come back.' Now don't talk while I think.", "context": "Explaining the plan", "emotion": "confident, commanding", "characteristic": true}
+{"character": "Piglet", "dialogue": "There's just one thing. I was talking to Christopher Robin, and he said that a Kanga was Generally Regarded as One of the Fiercer Animals. I am not frightened of Fierce Animals in the ordinary way, but it is well known that, if One of the Fiercer Animals is Deprived of Its Young, it becomes as fierce as Two of the Fiercer Animals. In which case 'Aha!' is perhaps a foolish thing to say.", "context": "Expressing concern about the danger", "emotion": "nervous, logical", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Piglet, you haven't any pluck.", "context": "Criticizing Piglet's courage", "emotion": "dismissive", "characteristic": true}
+{"character": "Piglet", "dialogue": "It is hard to be brave when you're only a Very Small Animal.", "context": "Defending himself", "emotion": "sniffing, dignified", "characteristic": true}
+{"character": "Rabbit", "dialogue": "It is because you are a very small animal that you will be Useful in the adventure before us.", "context": "Revealing Piglet's role", "emotion": "scheming", "characteristic": true}
+{"character": "Pooh", "dialogue": "What about me? I suppose I shan't be useful?", "context": "Worried about being left out", "emotion": "sad, hopeful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Never mind, Pooh. Another time perhaps.", "context": "Comforting Pooh", "emotion": "comforting", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Without Pooh the adventure would be impossible.", "context": "Reassuring Pooh", "emotion": "solemn", "characteristic": true}
+{"character": "Piglet", "dialogue": "Oh!", "context": "Trying not to look disappointed", "emotion": "slightly disappointed", "characteristic": true}
+{"character": "Pooh", "dialogue": "Impossible without Me! That sort of Bear.", "context": "Proud of being essential", "emotion": "proud", "characteristic": true}
+{"character": "Piglet", "dialogue": "And--Afterwards?", "context": "After hearing the plan", "emotion": "husky, worried", "characteristic": true}
+{"character": "Rabbit", "dialogue": "How do you mean?", "context": "Asking for clarification", "emotion": "curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "When Kanga does Discover the Difference?", "context": "Worried about consequences", "emotion": "worried", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Then we all say 'Aha!'", "context": "Explaining the response", "emotion": "confident", "characteristic": true}
+{"character": "Piglet", "dialogue": "All three of us?", "context": "Wanting confirmation", "emotion": "nervous", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Yes.", "context": "Confirming", "emotion": "firm", "characteristic": true}
+{"character": "Piglet", "dialogue": "Oh!", "context": "Relieved but still nervous", "emotion": "relieved", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Why, what's the trouble, Piglet?", "context": "Asking what's wrong", "emotion": "curious", "characteristic": true}
+{"character": "Piglet", "dialogue": "Nothing, as long as we all three say it. As long as we all three say it, I don't mind, but I shouldn't care to say 'Aha!' by myself. It wouldn't sound nearly so well. By the way, you are quite sure about what you said about the winter months?", "context": "Expressing his concerns", "emotion": "nervous, seeking reassurance", "characteristic": true}
+{"character": "Rabbit", "dialogue": "The winter months?", "context": "Not understanding", "emotion": "confused", "characteristic": true}
+{"character": "Piglet", "dialogue": "Yes, only being Fierce in the Winter Months.", "context": "Clarifying his concern", "emotion": "nervous", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Oh, yes, yes, that's all right. Well, Pooh? You see what you have to do?", "context": "Dismissing the concern and asking Pooh", "emotion": "casual, businesslike", "characteristic": true}
+{"character": "Pooh", "dialogue": "No. Not yet. What do I do?", "context": "Admitting he doesn't know his role", "emotion": "confused", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Well, you just have to talk very hard to Kanga so as she doesn't notice anything.", "context": "Explaining Pooh's role", "emotion": "instructive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh! What about?", "context": "Asking for specifics", "emotion": "curious", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Anything you like.", "context": "Leaving it open", "emotion": "casual", "characteristic": true}
+{"character": "Pooh", "dialogue": "You mean like telling her a little bit of poetry or something?", "context": "Suggesting his specialty", "emotion": "hopeful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "That's it. Splendid. Now come along.", "context": "Approving and moving on", "emotion": "pleased", "characteristic": true}
+{"character": "Pooh", "dialogue": "Good afternoon, Kanga.", "context": "Greeting Kanga", "emotion": "friendly", "characteristic": true}
+{"character": "Kanga", "dialogue": "Good afternoon, Pooh.", "context": "Greeting Pooh back", "emotion": "friendly", "characteristic": true}
+{"character": "Roo", "dialogue": "Look at me jumping.", "context": "Showing off his jumping", "emotion": "excited, squeaky", "characteristic": true}
+{"character": "Pooh", "dialogue": "Hallo, Roo, my little fellow!", "context": "Greeting Roo", "emotion": "friendly", "characteristic": true}
+{"character": "Kanga", "dialogue": "We were just going home. Good afternoon, Rabbit. Good afternoon, Piglet.", "context": "Greeting everyone", "emotion": "friendly", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh, Kanga, I don't know if you are interested in Poetry at all?", "context": "Trying to distract Kanga", "emotion": "hopeful", "characteristic": true}
+{"character": "Kanga", "dialogue": "Hardly at all.", "context": "Not interested in poetry", "emotion": "dismissive", "characteristic": true}
+{"character": "Pooh", "dialogue": "Oh!", "context": "Disappointed", "emotion": "disappointed", "characteristic": true}
+{"character": "Kanga", "dialogue": "Roo, dear, just one more jump and then we must go home.", "context": "Getting ready to leave", "emotion": "maternal", "characteristic": true}
+{"character": "Rabbit", "dialogue": "Go on.", "context": "Urging Pooh to continue", "emotion": "whispering, urgent", "characteristic": true}
+{"character": "Pooh", "dialogue": "Talking of Poetry, I made up a little piece as I was coming along. It went like this. Er--now let me see----", "context": "Trying to recite poetry", "emotion": "trying hard", "characteristic": true}
+{"character": "Kanga", "dialogue": "Fancy! Now Roo, dear----", "context": "Not really interested", "emotion": "distracted", "characteristic": true}
+{"character": "Rabbit", "dialogue": "You'll like this piece of poetry.", "context": "Trying to get Kanga's attention", "emotion": "insistent", "characteristic": true}
+{"character": "Piglet", "dialogue": "You'll love it.", "context": "Adding to Rabbit's point", "emotion": "supportive", "characteristic": true}
+{"character": "Rabbit", "dialogue": "You must listen very carefully.", "context": "Emphasizing importance", "emotion": "emphatic", "characteristic": true}
+{"character": "Piglet", "dialogue": "So as not to miss any of it.", "context": "Adding emphasis", "emotion": "supportive", "characteristic": true}
+{"character": "Kanga", "dialogue": "Oh, yes.", "context": "Agreeing but still watching Roo", "emotion": "distracted", "characteristic": true}
+{"character": "Rabbit", "dialogue": "How did it go, Pooh?", "context": "Prompting Pooh", "emotion": "encouraging", "characteristic": true}
+{"character": "Kanga", "dialogue": "Yes, it is, isn't it? Just one more jump, Roo, dear, and then we really must be going.", "context": "Not really listening to the poem", "emotion": "distracted, maternal", "characteristic": true}
+{"character": "Pooh", "dialogue": "Talking of Poetry, have you ever noticed that tree right over there?", "context": "Trying another distraction", "emotion": "quick thinking", "characteristic": true}
+{"character": "Kanga", "dialogue": "Where? Now, Roo----", "context": "Starting to look", "emotion": "curious but distracted", "characteristic": true}
+{"character": "Pooh", "dialogue": "Right over there.", "context": "Pointing behind Kanga", "emotion": "insistent", "characteristic": true}
+{"character": "Kanga", "dialogue": "No. Now jump in, Roo, dear, and we'll go home.", "context": "Not looking, focused on Roo", "emotion": "firm, maternal", "characteristic": true}
+{"character": "Rabbit", "dialogue": "You ought to look at that tree right over there. Shall I lift you in, Roo?", "context": "Trying to get Kanga to look and offering to help", "emotion": "scheming", "characteristic": true}
+{"character": "Pooh", "dialogue": "I can see a bird in it from here. Or is it a fish?", "context": "Making up things to get Kanga's attention", "emotion": "creative", "characteristic": true}
+{"character": "Rabbit", "dialogue": "You ought to see that bird from here. Unless it's a fish.", "context": "Supporting Pooh", "emotion": "helpful", "characteristic": true}
+{"character": "Piglet", "dialogue": "It isn't a fish, it's a bird.", "context": "Joining the distraction", "emotion": "helpful", "characteristic": true}
+{"character": "Rabbit", "dialogue": "So it is.", "context": "Agreeing", "emotion": "agreeable", "characteristic": true}
+{"character": "Pooh", "dialogue": "Is it a starling or a blackbird?", "context": "Continuing the distraction", "emotion": "curious", "characteristic": true}
+{"character": "Rabbit", "dialogue": "That's the whole question. Is it a blackbird or a starling?", "context": "Playing along", "emotion": "theatrical", "characteristic": true}
+{"character": "Rabbit", "dialogue": "In you go, Roo!", "context": "When Kanga turns to look", "emotion": "loud, urgent", "characteristic": true}
+{"character": "Kanga", "dialogue": "Why, where's Rabbit? Are you all right, Roo, dear?", "context": "After turning back", "emotion": "confused, maternal", "characteristic": true}
+{"character": "Pooh", "dialogue": "Rabbit had to go away. I think he thought of something he had to go and see about suddenly.", "context": "Covering for Rabbit", "emotion": "vague", "characteristic": true}
+{"character": "Kanga", "dialogue": "And Piglet?", "context": "Asking about Piglet", "emotion": "curious", "characteristic": true}
+{"character": "Pooh", "dialogue": "I think Piglet thought of something at the same time. Suddenly.", "context": "Still covering", "emotion": "vague, unconvincing", "characteristic": true}
+{"character": "Kanga", "dialogue": "Well, we must be getting home. Good-bye, Pooh.", "context": "Leaving with Piglet in her pocket", "emotion": "friendly", "characteristic": true}
+{"character": "Piglet", "dialogue": "Aha!", "context": "Trying to say the code word", "emotion": "frightened, weak", "characteristic": true}
+{"character": "Kanga", "dialogue": "Bath first.", "context": "Announcing bath time for 'Roo'", "emotion": "cheerful", "characteristic": true}
+{"character": "Piglet", "dialogue": "Aha!", "context": "Trying the code word again", "emotion": "anxious", "characteristic": true}
+{"character": "Kanga", "dialogue": "I am not at all sure that it wouldn't be a good idea to have a cold bath this evening. Would you like that, Roo, dear?", "context": "Pretending not to know it's Piglet", "emotion": "thoughtful, mischievous", "characteristic": true}
+{"character": "Piglet", "dialogue": "Kanga, I see that the time has come to spleak painly.", "context": "Trying to reveal himself", "emotion": "brave, nervous", "characteristic": true}
+{"character": "Kanga", "dialogue": "Funny little Roo.", "context": "Pretending Piglet is Roo", "emotion": "maternal, amused", "characteristic": true}
+{"character": "Piglet", "dialogue": "I am not Roo. I am Piglet!", "context": "Declaring his identity", "emotion": "loud, insistent", "characteristic": true}
+{"character": "Kanga", "dialogue": "Yes, dear, yes. And imitating Piglet's voice too! So clever of him. What will he be doing next?", "context": "Pretending not to believe him", "emotion": "soothingly amused", "characteristic": true}
+{"character": "Piglet", "dialogue": "Can't you see? Haven't you got eyes? Look at me!", "context": "Shouting in frustration", "emotion": "shouting, frustrated", "characteristic": true}
+{"character": "Kanga", "dialogue": "I am looking, Roo, dear. And you know what I told you yesterday about making faces. If you go on making faces like Piglet's, you will grow up to look like Piglet--and then think how sorry you will be. Now then, into the bath, and don't let me have to speak to you about it again.", "context": "Still pretending", "emotion": "severe, maternal", "characteristic": true}
+{"character": "Piglet", "dialogue": "Ow! Let me out! I'm Piglet!", "context": "Being bathed against his will", "emotion": "crying out, desperate", "characteristic": true}
+{"character": "Kanga", "dialogue": "Don't open the mouth, dear, or the soap goes in. There! What did I tell you?", "context": "Continuing to bathe Piglet", "emotion": "matter-of-fact", "characteristic": true}
+{"character": "Piglet", "dialogue": "You--you--you did it on purpose.", "context": "After getting soap in mouth", "emotion": "spluttering, accusing", "characteristic": true}
+{"character": "Kanga", "dialogue": "That's right, dear, don't say anything.", "context": "Continuing the bath", "emotion": "calm", "characteristic": true}
+{"character": "Kanga", "dialogue": "Now, there's your medicine, and then bed.", "context": "After the bath", "emotion": "maternal, firm", "characteristic": true}
+{"character": "Piglet", "dialogue": "W-w-what medicine?", "context": "Frightened of medicine", "emotion": "stammering, frightened", "characteristic": true}
+{"character": "Kanga", "dialogue": "To make you grow big and strong, dear. You don't want to grow up small and weak like Piglet, do you? Well, then!", "context": "Teasing Piglet", "emotion": "cheerful, mischievous", "characteristic": true}
+{"character": "Kanga", "dialogue": "Come in.", "context": "When Christopher Robin knocks", "emotion": "welcoming", "characteristic": true}
+{"character": "Piglet", "dialogue": "Christopher Robin, Christopher Robin! Tell Kanga who I am! She keeps saying I'm Roo. I'm not Roo, am I?", "context": "Pleading for help", "emotion": "desperate, crying", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "You can't be Roo, because I've just seen Roo playing in Rabbit's house.", "context": "Pointing out Piglet can't be Roo", "emotion": "logical", "characteristic": true}
+{"character": "Kanga", "dialogue": "Well! Fancy that! Fancy my making a mistake like that.", "context": "Pretending to be surprised", "emotion": "pretending surprise", "characteristic": true}
+{"character": "Piglet", "dialogue": "There you are! I told you so. I'm Piglet.", "context": "Vindicated", "emotion": "relieved, triumphant", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Oh, you're not Piglet. I know Piglet well, and he's quite a different colour.", "context": "Joining in the joke", "emotion": "teasing", "characteristic": true}
+{"character": "Kanga", "dialogue": "I knew it wasn't Piglet. I wonder who it can be.", "context": "Still pretending", "emotion": "wondering", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "Perhaps it's some relation of Pooh's. What about a nephew or an uncle or something?", "context": "Playing along", "emotion": "playful", "characteristic": true}
+{"character": "Christopher Robin", "dialogue": "I shall call it Pootel. Henry Pootel for short.", "context": "Naming 'the strange creature'", "emotion": "amused", "characteristic": true}
