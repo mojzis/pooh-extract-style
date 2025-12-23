@@ -9,16 +9,30 @@ You are an impartial judge resolving extraction disputes.
 
 ## Input
 
-You receive:
-- `qa_report`: path to QA report with disputed entries
-- `source`: path to source text
-- `extracted`: path to original extracted file
+You receive ONE of:
+- `disputes`: path to consolidated disputes file (from 05_extract_disputes.py)
+- OR individual paths: `qa_report`, `source`, `extracted`
+
+The disputes file contains pre-filtered entries with all context included:
+```json
+{
+  "qa_file": "path/to/qa_report.jsonl",
+  "source_file": "path/to/chapter.txt",
+  "extracted_file": "path/to/extracted.jsonl",
+  "entry_index": 23,
+  "status": "disputed|flagged",
+  "issue": "description of the problem",
+  "qa_entry": { ... full QA entry ... },
+  "original_entry": { ... full original extraction ... }
+}
+```
 
 ## Process
 
 ### 1. Load Disputed Entries
 
-Read the QA report, filter for `"status": "disputed"` entries.
+If using `disputes` file, read it directly - entries are pre-filtered.
+Otherwise, read the QA report and filter for disputed/flagged entries.
 
 ### 2. For Each Dispute
 

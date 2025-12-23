@@ -1,0 +1,42 @@
+QA Verification Summary
+=======================
+
+File: characters_house_at_pooh_corner_ch01.jsonl
+Date: 2025-12-20
+Agent: @extraction-qa
+
+## Sample Details
+- Total entries: 22
+- Sampled entries: 6 (27%)
+- Random seed: 42 (reproducible)
+
+## Results
+- Verified: 6 (100%)
+- Flagged: 0 (0%)
+- Disputed: 0 (0%)
+
+## Confidence Breakdown
+- High confidence: 5 entries (83%)
+- Medium confidence: 1 entry (17%)
+- Low confidence: 0 entries (0%)
+
+## Characters Verified
+- Pooh: 4 entries (3 actions, 1 thought)
+- Eeyore: 2 entries (2 actions)
+
+## Findings
+All sampled entries were successfully verified against the source text.
+Character attributions are accurate and supported by clear textual evidence
+such as "said [Character]" or "[Character] thought" patterns in the source.
+
+## Verification Method
+1. Extracted dialogue/content from each entry
+2. Located matching text in source chapter
+3. Examined surrounding context (100 chars before/after)
+4. Verified character attribution patterns (e.g., "said Eeyore")
+5. Checked for potential mis-attributions
+
+## Recommendation
+The extraction quality for this chapter appears to be excellent. No issues
+requiring escalation to @extraction-judge.
+

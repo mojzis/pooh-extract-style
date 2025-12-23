@@ -1,0 +1,57 @@
+QA Verification Summary: characters_house_at_pooh_corner_ch07.jsonl
+==================================================================
+
+Source: data/chapters/house_at_pooh_corner_ch07.txt
+Extracted: data/extracted/characters_house_at_pooh_corner_ch07.jsonl
+QA Results: data/qa/qa_characters_house_at_pooh_corner_ch07.jsonl
+
+Sampling Strategy
+-----------------
+Total entries: 17
+Sampled: 5 entries (30%)
+Sampled indices: [0, 3, 4, 11, 16]
+
+Results
+-------
+Verified: 5 (100%)
+Flagged: 0 (0%)
+Disputed: 0 (0%)
+
+Confidence Distribution
+-----------------------
+High confidence: 4
+Medium confidence: 1
+Low confidence: 0
+
+Verified Entries Detail
+-----------------------
+
+Entry 0: Pooh (action) - HIGH CONFIDENCE
+"He got into a comfortable position for not listening to Rabbit..."
+Found in source with clear attribution pattern
+
+Entry 3: Rabbit (thought) - HIGH CONFIDENCE
+"'We take Tigger for a long explore, somewhere where he's never been..."
+Found in source with clear attribution pattern
+
+Entry 4: Piglet (thought) - HIGH CONFIDENCE
+"Piglet felt very glad about this, and he saw at once that what they were going..."
+Found in source with clear attribution pattern
+
+Entry 11: Roo (action) - HIGH CONFIDENCE
+"Roo went into a corner, and practised jumping out at himself..."
+Found in source with clear attribution pattern
+
+Entry 16: Rabbit (action) - MEDIUM CONFIDENCE
+"And at last a very Small and Sorry Rabbit heard Tigger..."
+Found in source context, attribution less explicit but clearly about Rabbit
+
+Conclusion
+----------
+All sampled character moments were successfully verified against the source text.
+Character attributions are accurate and well-supported by the source material.
+No entries require escalation to @extraction-judge.
+
+Quality Assessment: EXCELLENT
+The extraction quality for this chapter is very high, with all sampled entries
+showing accurate character attribution and faithful representation of the source text.

@@ -1,0 +1,82 @@
+QA VERIFICATION SUMMARY
+=======================
+File: characters_house_at_pooh_corner_ch10.jsonl
+Date: 2025-12-20
+Sampled: 6/23 entries (30%)
+
+RESULTS
+-------
+Verified: 6/6 (100%)
+Flagged: 0
+Disputed: 0
+
+SAMPLE DETAILS
+--------------
+
+Entry 0 - Rabbit (action)
+  Status: VERIFIED (high confidence)
+  Passage: "One day when he felt that he couldn't wait any longer, Rabbit brained out a Notice."
+  Note: Rabbit is explicitly named as subject of action
+  Match: phrase match in source
+
+Entry 3 - Eeyore (action)
+  Status: VERIFIED (high confidence)
+  Passage: "He coughed in an important way, and began again."
+  Note: Eeyore is subject - pronoun 'He' follows Eeyore's speech
+  Match: phrase match in source
+
+Entry 7 - Christopher Robin (action)
+  Status: VERIFIED (high confidence)
+  Passage: "Christopher Robin had finished reading POEM, and was looking up to say, 'Thank you,' only Pooh was left."
+  Note: Christopher Robin is explicitly named as subject
+  Match: phrase match in source
+
+Entry 8 - Christopher Robin (action)
+  Status: VERIFIED (high confidence)
+  Passage: "It's a comforting sort of thing to have, said Christopher Robin, folding up the paper, and putting it in his pocket."
+  Note: Direct dialogue attribution: 'said Christopher Robin'
+  Match: phrase match in source
+
+Entry 18 - Pooh (thought)
+  Status: VERIFIED (high confidence)
+  Passage: "So, perhaps, he said sadly to himself, Christopher Robin won't tell me any more, and he wondered if being a Faithful Knight meant..."
+  Note: Pronoun 'he' refers to Pooh (paragraph subject, thinking to himself)
+  Match: phrase match in source
+
+Entry 20 - Pooh (action)
+  Status: VERIFIED (high confidence)
+  Passage: "I promise, he said."
+  Note: Pooh speaking - 'I promise, he said' in dialogue with Christopher Robin
+  Match: quote-normalized match in source
+
+VERIFICATION METHODOLOGY
+------------------------
+1. Sampled 30% of entries randomly (seed=42)
+2. Located each passage in source text using multiple strategies:
+   - Exact text match
+   - Quote-normalized match (handles formatting differences)
+   - Key phrase matching (5-10 word sequences)
+   - Start-of-passage matching
+3. Verified character attribution by:
+   - Checking explicit character names in passage
+   - Analyzing pronoun antecedents in context
+   - Reviewing dialogue attribution markers ("said X", "X said")
+   - Examining paragraph subject continuity
+
+FINDINGS
+--------
+All sampled character moments are correctly attributed. The extraction 
+accurately identifies:
+- Actions with explicit character names as subjects
+- Actions where pronouns follow clear antecedents
+- Dialogue with proper attribution markers
+- Internal thoughts tied to the paragraph's focal character
+
+No disputed or flagged entries found. All entries passed verification
+with high confidence.
+
+CONCLUSION
+----------
+The character moment extraction for chapter 10 demonstrates high accuracy.
+Based on this 30% sample, the full extraction appears reliable and suitable
+for training data.

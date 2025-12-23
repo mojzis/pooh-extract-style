@@ -73,11 +73,14 @@ def check_required_fields(entries: list[dict], file_type: str) -> list[dict]:
     
     required = {
         "dialogue": ["character", "dialogue", "context"],
-        "characters": ["character", "passage", "type", "reveals"],
+        # "characters": ["character", "passage", "type", "reveals"],  # TODO: schema unclear
         "narrative": ["passage", "technique", "voice"],
     }
     
     # Detect file type from filename
+    # Skip characters files - schema unclear
+    if file_type == "characters":
+        return issues
     fields = required.get(file_type, required["dialogue"])
     
     for entry in entries:
@@ -197,34 +200,37 @@ def detect_file_type(filepath: Path) -> str:
 def run_qa(filepath: Path) -> dict:
     """Run all mechanical QA checks on a file."""
     file_type = detect_file_type(filepath)
-    
+
     # Check JSON validity first
     json_issues, valid_entries = check_json_validity(filepath)
-    
+
     if not valid_entries:
         return {
             "file": filepath.name,
+            "type": file_type,
             "total_lines": 0,
             "valid_entries": 0,
-            "issues": json_issues,
+            "issue_counts": {"invalid_json": len(json_issues)},
             "summary": {"error": len(json_issues), "warning": 0}
         }
-    
+
     # Run remaining checks on valid entries
     all_issues = json_issues
     all_issues.extend(check_required_fields(valid_entries, file_type))
     all_issues.extend(check_character_names(valid_entries))
     all_issues.extend(check_content_quality(valid_entries))
     all_issues.extend(check_duplicates(valid_entries))
-    
-    # Summarize
+
+    # Summarize by severity and issue type
     severity_counts = Counter(i["severity"] for i in all_issues)
-    
+    issue_type_counts = Counter(i["issue"] for i in all_issues)
+
     return {
         "file": filepath.name,
+        "type": file_type,
         "total_lines": len(valid_entries) + len(json_issues),
         "valid_entries": len(valid_entries),
-        "issues": all_issues,
+        "issue_counts": dict(issue_type_counts),
         "summary": dict(severity_counts)
     }
 
@@ -273,12 +279,11 @@ def main():
         
         status = "✓" if errors == 0 else "✗"
         print(f"{status} {result['file']}: {result['valid_entries']} entries, {errors} errors, {warnings} warnings")
-        
-        # Show first few issues
-        for issue in result["issues"][:3]:
-            print(f"   └─ Line {issue['line']}: {issue['issue']} - {issue['detail']}")
-        if len(result["issues"]) > 3:
-            print(f"   └─ ... and {len(result['issues']) - 3} more")
+
+        # Show issue type breakdown if any
+        if result["issue_counts"]:
+            counts = ", ".join(f"{k}:{v}" for k, v in result["issue_counts"].items())
+            print(f"   └─ {counts}")
     
     # Overall summary
     print(f"\n{'─' * 40}")

@@ -1,0 +1,799 @@
+[
+  {
+    "file": "characters_house_at_pooh_corner_ch01.jsonl",
+    "type": "characters",
+    "total_lines": 65,
+    "valid_entries": 22,
+    "issue_counts": {
+      "too_short": 22,
+      "duplicate": 21
+    },
+    "summary": {
+      "warning": 43
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch02.jsonl",
+    "type": "characters",
+    "total_lines": 86,
+    "valid_entries": 29,
+    "issue_counts": {
+      "too_short": 29,
+      "duplicate": 28
+    },
+    "summary": {
+      "warning": 57
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch03.jsonl",
+    "type": "characters",
+    "total_lines": 101,
+    "valid_entries": 34,
+    "issue_counts": {
+      "too_short": 34,
+      "duplicate": 33
+    },
+    "summary": {
+      "warning": 67
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch04.jsonl",
+    "type": "characters",
+    "total_lines": 38,
+    "valid_entries": 13,
+    "issue_counts": {
+      "too_short": 13,
+      "duplicate": 12
+    },
+    "summary": {
+      "warning": 25
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch05.jsonl",
+    "type": "characters",
+    "total_lines": 44,
+    "valid_entries": 15,
+    "issue_counts": {
+      "too_short": 15,
+      "duplicate": 14
+    },
+    "summary": {
+      "warning": 29
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch06.jsonl",
+    "type": "characters",
+    "total_lines": 41,
+    "valid_entries": 14,
+    "issue_counts": {
+      "too_short": 14,
+      "duplicate": 13
+    },
+    "summary": {
+      "warning": 27
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch07.jsonl",
+    "type": "characters",
+    "total_lines": 50,
+    "valid_entries": 17,
+    "issue_counts": {
+      "too_short": 17,
+      "duplicate": 16
+    },
+    "summary": {
+      "warning": 33
+    }
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch08.jsonl",
+    "type": "characters",
+    "total_lines": 18,
+    "valid_entries": 18,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch09.jsonl",
+    "type": "characters",
+    "total_lines": 21,
+    "valid_entries": 21,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "characters_house_at_pooh_corner_ch10.jsonl",
+    "type": "characters",
+    "total_lines": 23,
+    "valid_entries": 23,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "characters_house_at_pooh_corner_intro.jsonl",
+    "type": "characters",
+    "total_lines": 8,
+    "valid_entries": 3,
+    "issue_counts": {
+      "too_short": 3,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 5
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch01.jsonl",
+    "type": "characters",
+    "total_lines": 35,
+    "valid_entries": 12,
+    "issue_counts": {
+      "too_short": 12,
+      "duplicate": 11
+    },
+    "summary": {
+      "warning": 23
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch02.jsonl",
+    "type": "characters",
+    "total_lines": 59,
+    "valid_entries": 20,
+    "issue_counts": {
+      "too_short": 20,
+      "duplicate": 19
+    },
+    "summary": {
+      "warning": 39
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch03.jsonl",
+    "type": "characters",
+    "total_lines": 41,
+    "valid_entries": 14,
+    "issue_counts": {
+      "too_short": 14,
+      "duplicate": 13
+    },
+    "summary": {
+      "warning": 27
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch04.jsonl",
+    "type": "characters",
+    "total_lines": 47,
+    "valid_entries": 16,
+    "issue_counts": {
+      "too_short": 16,
+      "duplicate": 15
+    },
+    "summary": {
+      "warning": 31
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch05.jsonl",
+    "type": "characters",
+    "total_lines": 86,
+    "valid_entries": 29,
+    "issue_counts": {
+      "too_short": 29,
+      "duplicate": 28
+    },
+    "summary": {
+      "warning": 57
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch06.jsonl",
+    "type": "characters",
+    "total_lines": 92,
+    "valid_entries": 31,
+    "issue_counts": {
+      "too_short": 31,
+      "duplicate": 30
+    },
+    "summary": {
+      "warning": 61
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch07.jsonl",
+    "type": "characters",
+    "total_lines": 98,
+    "valid_entries": 33,
+    "issue_counts": {
+      "too_short": 33,
+      "duplicate": 32
+    },
+    "summary": {
+      "warning": 65
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch08.jsonl",
+    "type": "characters",
+    "total_lines": 141,
+    "valid_entries": 47,
+    "issue_counts": {
+      "unknown_character": 1,
+      "too_short": 47,
+      "duplicate": 46
+    },
+    "summary": {
+      "warning": 94
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch09.jsonl",
+    "type": "characters",
+    "total_lines": 146,
+    "valid_entries": 49,
+    "issue_counts": {
+      "too_short": 49,
+      "duplicate": 48
+    },
+    "summary": {
+      "warning": 97
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_ch10.jsonl",
+    "type": "characters",
+    "total_lines": 113,
+    "valid_entries": 38,
+    "issue_counts": {
+      "too_short": 38,
+      "duplicate": 37
+    },
+    "summary": {
+      "warning": 75
+    }
+  },
+  {
+    "file": "characters_winnie_the_pooh_intro.jsonl",
+    "type": "characters",
+    "total_lines": 14,
+    "valid_entries": 5,
+    "issue_counts": {
+      "too_short": 5,
+      "duplicate": 4
+    },
+    "summary": {
+      "warning": 9
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch01.jsonl",
+    "type": "dialogue",
+    "total_lines": 111,
+    "valid_entries": 100,
+    "issue_counts": {
+      "placeholder_text": 5,
+      "too_short": 2,
+      "duplicate": 4
+    },
+    "summary": {
+      "warning": 11
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch02.jsonl",
+    "type": "dialogue",
+    "total_lines": 135,
+    "valid_entries": 118,
+    "issue_counts": {
+      "too_short": 7,
+      "duplicate": 10
+    },
+    "summary": {
+      "warning": 17
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch03.jsonl",
+    "type": "dialogue",
+    "total_lines": 117,
+    "valid_entries": 101,
+    "issue_counts": {
+      "unknown_character": 8,
+      "too_short": 2,
+      "duplicate": 6
+    },
+    "summary": {
+      "warning": 16
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch04.jsonl",
+    "type": "dialogue",
+    "total_lines": 116,
+    "valid_entries": 109,
+    "issue_counts": {
+      "placeholder_text": 1,
+      "too_short": 4,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 7
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch05.jsonl",
+    "type": "dialogue",
+    "total_lines": 116,
+    "valid_entries": 108,
+    "issue_counts": {
+      "too_short": 4,
+      "duplicate": 4
+    },
+    "summary": {
+      "warning": 8
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch06.jsonl",
+    "type": "dialogue",
+    "total_lines": 99,
+    "valid_entries": 95,
+    "issue_counts": {
+      "too_short": 3,
+      "duplicate": 1
+    },
+    "summary": {
+      "warning": 4
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch07.jsonl",
+    "type": "dialogue",
+    "total_lines": 116,
+    "valid_entries": 108,
+    "issue_counts": {
+      "too_short": 3,
+      "placeholder_text": 3,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 8
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch08.jsonl",
+    "type": "dialogue",
+    "total_lines": 92,
+    "valid_entries": 86,
+    "issue_counts": {
+      "too_short": 2,
+      "duplicate": 4
+    },
+    "summary": {
+      "warning": 6
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch09.jsonl",
+    "type": "dialogue",
+    "total_lines": 71,
+    "valid_entries": 69,
+    "issue_counts": {
+      "too_short": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_ch10.jsonl",
+    "type": "dialogue",
+    "total_lines": 75,
+    "valid_entries": 69,
+    "issue_counts": {
+      "unknown_character": 2,
+      "too_short": 2,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 6
+    }
+  },
+  {
+    "file": "dialogue_house_at_pooh_corner_intro.jsonl",
+    "type": "dialogue",
+    "total_lines": 6,
+    "valid_entries": 5,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch01.jsonl",
+    "type": "dialogue",
+    "total_lines": 107,
+    "valid_entries": 96,
+    "issue_counts": {
+      "too_short": 6,
+      "placeholder_text": 1,
+      "duplicate": 4
+    },
+    "summary": {
+      "warning": 11
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch02.jsonl",
+    "type": "dialogue",
+    "total_lines": 72,
+    "valid_entries": 65,
+    "issue_counts": {
+      "too_short": 6,
+      "duplicate": 1
+    },
+    "summary": {
+      "warning": 7
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch03.jsonl",
+    "type": "dialogue",
+    "total_lines": 38,
+    "valid_entries": 37,
+    "issue_counts": {
+      "too_short": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch04.jsonl",
+    "type": "dialogue",
+    "total_lines": 52,
+    "valid_entries": 51,
+    "issue_counts": {
+      "too_short": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch05.jsonl",
+    "type": "dialogue",
+    "total_lines": 65,
+    "valid_entries": 61,
+    "issue_counts": {
+      "too_short": 2,
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 4
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch06.jsonl",
+    "type": "dialogue",
+    "total_lines": 146,
+    "valid_entries": 129,
+    "issue_counts": {
+      "too_short": 5,
+      "placeholder_text": 3,
+      "duplicate": 9
+    },
+    "summary": {
+      "warning": 17
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch07.jsonl",
+    "type": "dialogue",
+    "total_lines": 125,
+    "valid_entries": 115,
+    "issue_counts": {
+      "placeholder_text": 1,
+      "too_short": 6,
+      "duplicate": 3
+    },
+    "summary": {
+      "warning": 10
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch08.jsonl",
+    "type": "dialogue",
+    "total_lines": 142,
+    "valid_entries": 130,
+    "issue_counts": {
+      "too_short": 3,
+      "duplicate": 9
+    },
+    "summary": {
+      "warning": 12
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch09.jsonl",
+    "type": "dialogue",
+    "total_lines": 56,
+    "valid_entries": 52,
+    "issue_counts": {
+      "too_short": 2,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 4
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_ch10.jsonl",
+    "type": "dialogue",
+    "total_lines": 69,
+    "valid_entries": 66,
+    "issue_counts": {
+      "too_short": 1,
+      "duplicate": 2
+    },
+    "summary": {
+      "warning": 3
+    }
+  },
+  {
+    "file": "dialogue_winnie_the_pooh_intro.jsonl",
+    "type": "dialogue",
+    "total_lines": 6,
+    "valid_entries": 5,
+    "issue_counts": {
+      "unknown_character": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch01.jsonl",
+    "type": "narrative",
+    "total_lines": 26,
+    "valid_entries": 22,
+    "issue_counts": {
+      "placeholder_text": 4
+    },
+    "summary": {
+      "warning": 4
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch02.jsonl",
+    "type": "narrative",
+    "total_lines": 26,
+    "valid_entries": 25,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch03.jsonl",
+    "type": "narrative",
+    "total_lines": 34,
+    "valid_entries": 34,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch04.jsonl",
+    "type": "narrative",
+    "total_lines": 14,
+    "valid_entries": 12,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch05.jsonl",
+    "type": "narrative",
+    "total_lines": 11,
+    "valid_entries": 11,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch06.jsonl",
+    "type": "narrative",
+    "total_lines": 15,
+    "valid_entries": 15,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch07.jsonl",
+    "type": "narrative",
+    "total_lines": 28,
+    "valid_entries": 26,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch08.jsonl",
+    "type": "narrative",
+    "total_lines": 19,
+    "valid_entries": 19,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch09.jsonl",
+    "type": "narrative",
+    "total_lines": 26,
+    "valid_entries": 24,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_ch10.jsonl",
+    "type": "narrative",
+    "total_lines": 15,
+    "valid_entries": 15,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_house_at_pooh_corner_intro.jsonl",
+    "type": "narrative",
+    "total_lines": 10,
+    "valid_entries": 7,
+    "issue_counts": {
+      "placeholder_text": 3
+    },
+    "summary": {
+      "warning": 3
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch01.jsonl",
+    "type": "narrative",
+    "total_lines": 17,
+    "valid_entries": 16,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch02.jsonl",
+    "type": "narrative",
+    "total_lines": 17,
+    "valid_entries": 14,
+    "issue_counts": {
+      "placeholder_text": 3
+    },
+    "summary": {
+      "warning": 3
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch03.jsonl",
+    "type": "narrative",
+    "total_lines": 22,
+    "valid_entries": 20,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch04.jsonl",
+    "type": "narrative",
+    "total_lines": 13,
+    "valid_entries": 13,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch05.jsonl",
+    "type": "narrative",
+    "total_lines": 35,
+    "valid_entries": 31,
+    "issue_counts": {
+      "placeholder_text": 4
+    },
+    "summary": {
+      "warning": 4
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch06.jsonl",
+    "type": "narrative",
+    "total_lines": 20,
+    "valid_entries": 18,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch07.jsonl",
+    "type": "narrative",
+    "total_lines": 31,
+    "valid_entries": 29,
+    "issue_counts": {
+      "placeholder_text": 2
+    },
+    "summary": {
+      "warning": 2
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch08.jsonl",
+    "type": "narrative",
+    "total_lines": 10,
+    "valid_entries": 10,
+    "issue_counts": {},
+    "summary": {}
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch09.jsonl",
+    "type": "narrative",
+    "total_lines": 14,
+    "valid_entries": 13,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_ch10.jsonl",
+    "type": "narrative",
+    "total_lines": 22,
+    "valid_entries": 21,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  },
+  {
+    "file": "narrative_winnie_the_pooh_intro.jsonl",
+    "type": "narrative",
+    "total_lines": 10,
+    "valid_entries": 9,
+    "issue_counts": {
+      "placeholder_text": 1
+    },
+    "summary": {
+      "warning": 1
+    }
+  }
+]

@@ -1,0 +1,81 @@
+QA VERIFICATION REPORT
+======================
+File: characters_winnie_the_pooh_ch05.jsonl
+Source: winnie_the_pooh_ch05.txt
+Date: 2025-12-20
+
+SAMPLING
+--------
+Total Entries: 29
+Sample Size: 8 entries (30%)
+Sample Method: Random selection with seed=42
+
+RESULTS
+-------
+Verified: 8 (100%)
+Flagged: 0 (0%)
+Disputed: 0 (0%)
+
+VERIFICATION DETAILS
+--------------------
+
+Entry 0 - Pooh (thought) ✓ VERIFIED
+  Extracted: "Wondered what a Heffalump was like"
+  Source (line 18): "So did I," said Pooh, wondering what a Heffalump was like.
+  Attribution: Clear - "said Pooh, wondering"
+
+Entry 3 - Pooh (action) ✓ VERIFIED
+  Extracted: "Nodded his head several times as he announced his decision..."
+  Source (line 45): Pooh nodded his head several times as he said this...
+  Attribution: Clear - "Pooh nodded"
+
+Entry 4 - Pooh (action) ✓ VERIFIED
+  Extracted: "Rubbed his nose again when he hadn't thought of something"
+  Source (line 75): Pooh rubbed his nose again, and said that he hadn't thought of that.
+  Attribution: Clear - "Pooh rubbed"
+
+Entry 7 - Pooh (action) ✓ VERIFIED
+  Extracted: "Went into a happy dream about eating honey..."
+  Source (line 115-120): "And I would go in after it," said Pooh excitedly...
+  Attribution: Clear - "said Pooh excitedly" + direct speech describing the dream
+
+Entry 8 - Pooh (action) ✓ VERIFIED
+  Extracted: "Woke up with a start when Piglet said 'wake up, Pooh!'"
+  Source (line 127): Pooh, who had gone into a happy dream, woke up with a start...
+  Attribution: Clear - "Pooh, who had...woke up"
+
+Entry 20 - Piglet (thought) ✓ VERIFIED
+  Extracted: "The word which was really jiggeting about in his brain was 'Heffalumps'"
+  Source (line 238): ...the word which was really jiggeting about in his brain was "Heffalumps."
+  Attribution: Clear - Direct quote with "his brain" in Piglet's context
+
+Entry 23 - Piglet (thought) ✓ VERIFIED
+  Extracted: "Had a Clever Idea to go peek at the trap first..."
+  Source (line 265): And then he had a Clever Idea. He would go up very quietly...
+  Attribution: Clear - "he had a Clever Idea" in Piglet's paragraph
+
+Entry 25 - Piglet (action) ✓ VERIFIED
+  Extracted: "Wanted to run away but felt he must see what a Heffalump was like..."
+  Source (line 276): And he wanted to run away. But somehow...he felt that he must just see...
+  Attribution: Clear - Multiple "he" references in Piglet's action sequence
+
+CONFIDENCE LEVELS
+-----------------
+High: 8 (100%)
+Medium: 0 (0%)
+Low: 0 (0%)
+
+NOTES
+-----
+- All sampled character moments were accurately attributed to the correct character
+- The extraction captures character thoughts and actions with appropriate paraphrasing
+- Source text confirms character attribution through clear narrative markers
+- No disputed entries requiring escalation to @extraction-judge
+
+CONCLUSION
+----------
+The character extraction from Chapter 5 demonstrates high accuracy in attribution.
+All 8 sampled entries (30% of total) were verified against the source text with
+high confidence. Character moments are appropriately identified and attributed.
+
+QA Status: PASS ✓

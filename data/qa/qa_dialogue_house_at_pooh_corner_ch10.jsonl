@@ -1,0 +1,20 @@
+{"entry_index": 1, "status": "verified", "character": "Early", "dialogue": "Well, Late?", "confidence": "medium", "issue": "Character in context but no explicit attribution verb"}
+{"entry_index": 2, "status": "verified", "character": "Eeyore", "dialogue": "Well, this is a surprise. Am I asked too?", "confidence": "high"}
+{"entry_index": 3, "status": "flagged", "character": "Rabbit", "dialogue": "Don't mind Eeyore. I told him all about it this mo", "confidence": "low", "issue": "Most words found (9/9) but exact phrase not matched"}
+{"entry_index": 5, "status": "flagged", "character": "Eeyore", "dialogue": "That's Me. Grand.", "confidence": "low", "issue": "Most words found (3/3) but exact phrase not matched"}
+{"entry_index": 6, "status": "verified", "character": "Rabbit", "dialogue": "I have asked him to Propose a Rissolution.", "confidence": "high"}
+{"entry_index": 13, "status": "flagged", "character": "Eeyore", "dialogue": "Thank you. Unexpected and gratifying, if a little ", "confidence": "low", "issue": "Most words found (8/8) but exact phrase not matched"}
+{"entry_index": 14, "status": "verified", "character": "Pooh", "dialogue": "It's much better than mine,", "confidence": "high"}
+{"entry_index": 17, "status": "flagged", "character": "Christopher Robin", "dialogue": "Hallo, everybody--Hallo, Pooh.", "confidence": "low", "issue": "Most words found (4/4) but exact phrase not matched"}
+{"entry_index": 27, "status": "flagged", "character": "Christopher Robin", "dialogue": "I like that too, but what I like doing best is Not", "confidence": "low", "issue": "Most words found (9/9) but exact phrase not matched"}
+{"entry_index": 28, "status": "verified", "character": "Pooh", "dialogue": "How do you do Nothing?", "confidence": "high"}
+{"entry_index": 31, "status": "verified", "character": "Christopher Robin", "dialogue": "This is a nothing sort of thing that we're doing n", "confidence": "high"}
+{"entry_index": 34, "status": "verified", "character": "Pooh", "dialogue": "Oh!", "confidence": "high"}
+{"entry_index": 35, "status": "verified", "character": "Pooh", "dialogue": "Is it a very Grand thing to be an Afternoon, what ", "confidence": "high"}
+{"entry_index": 37, "status": "verified", "character": "Pooh", "dialogue": "On a horse,", "confidence": "high"}
+{"entry_index": 43, "status": "verified", "character": "Christopher Robin", "dialogue": "Rise, Sir Pooh de Bear, most faithful of all my Kn", "confidence": "high"}
+{"entry_index": 47, "status": "verified", "character": "Christopher Robin", "dialogue": "I'm not going to do Nothing any more.", "confidence": "medium", "issue": "Character in context but no explicit attribution verb"}
+{"entry_index": 56, "status": "verified", "character": "Pooh", "dialogue": "That's good,", "confidence": "high"}
+{"entry_index": 57, "status": "verified", "character": "Christopher Robin", "dialogue": "Pooh, promise you won't forget about me, ever. Not", "confidence": "high"}
+{"entry_index": 62, "status": "verified", "character": "Christopher Robin", "dialogue": "if I--if I'm not quite----", "confidence": "high"}
+{"entry_index": 68, "status": "verified", "character": "Christopher Robin", "dialogue": "Anywhere,", "confidence": "high"}

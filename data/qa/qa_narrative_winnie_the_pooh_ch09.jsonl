@@ -1,0 +1,3 @@
+{"entry_index": 0, "status": "verified", "technique": "direct_address", "passage": "It rained and it rained and it rained. Piglet told himself that never in all his...", "confidence": "high", "issue": "Whitespace normalization needed"}
+{"entry_index": 1, "status": "verified", "technique": "philosophical_aside", "passage": "It would have been jolly to talk like this, and really, it wasn't much good havi...", "confidence": "high", "issue": "Whitespace normalization needed"}
+{"entry_index": 10, "status": "verified", "technique": "playful_language", "passage": "We might go in your umbrella, said Pooh. ? We might go in your umbrella, said Po...", "confidence": "high", "issue": "Narrative summary of technique with verified elements"}

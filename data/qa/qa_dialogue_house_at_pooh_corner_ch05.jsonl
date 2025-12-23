@@ -1,0 +1,32 @@
+{"entry_index": 3, "status": "verified", "character": "Rabbit", "dialogue": "Ah, there you are", "confidence": "low", "issue": "No explicit attribution, trusting extraction"}
+{"entry_index": 4, "status": "flagged", "character": "Rabbit", "dialogue": "Hallo! I say! It's Rabbit!", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 11, "status": "verified", "character": "Rabbit", "dialogue": "Read that.", "confidence": "low", "issue": "Context suggests Owl, but unclear"}
+{"entry_index": 13, "status": "flagged", "character": "Owl", "dialogue": "Yes, I see what you mean. Undoubtedly.", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 14, "status": "verified", "character": "Rabbit", "dialogue": "Well?", "confidence": "low", "issue": "No explicit attribution, trusting extraction"}
+{"entry_index": 17, "status": "verified", "character": "Owl", "dialogue": "For that very reason", "confidence": "high"}
+{"entry_index": 25, "status": "verified", "character": "Owl", "dialogue": "Exactly", "confidence": "high"}
+{"entry_index": 27, "status": "verified", "character": "Rabbit", "dialogue": "It was just the same as that one really.", "confidence": "medium", "issue": "Implicit attribution from context"}
+{"entry_index": 28, "status": "verified", "character": "Owl", "dialogue": "The exact words, please", "confidence": "medium", "issue": "Implicit attribution from context"}
+{"entry_index": 29, "status": "verified", "character": "Rabbit", "dialogue": "It just said, 'Gon out. Backson.' Same as this, on...", "confidence": "medium", "issue": "Implicit attribution from context"}
+{"entry_index": 31, "status": "verified", "character": "Rabbit", "dialogue": "Yes, but where's Christopher Robin? That's the poi...", "confidence": "high"}
+{"entry_index": 35, "status": "flagged", "character": "Owl", "dialogue": "At least, it's really more of a----", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 53, "status": "verified", "character": "Pooh", "dialogue": "What sort of thing?", "confidence": "medium", "issue": "Implicit attribution from context"}
+{"entry_index": 54, "status": "verified", "character": "Rabbit", "dialogue": "Well, can you tell me anything you've seen him do ...", "confidence": "low", "issue": "Context suggests Pooh, but unclear"}
+{"entry_index": 57, "status": "flagged", "character": "Pooh", "dialogue": "Well, at eleven o'clock--at eleven o'clock--well, ...", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 64, "status": "verified", "character": "Rabbit", "dialogue": "What?", "confidence": "high"}
+{"entry_index": 69, "status": "flagged", "character": "Pooh", "dialogue": "No. I do try", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 71, "status": "flagged", "character": "Eeyore", "dialogue": "Tomorrow. Or the next day.", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 75, "status": "disputed", "character": "Eeyore", "dialogue": "Do you know what this is?", "confidence": "low", "issue": "Source attributes to 'Piglet'", "suggested_character": "Piglet"}
+{"entry_index": 77, "status": "disputed", "character": "Eeyore", "dialogue": "It's an A.", "confidence": "low", "issue": "Source attributes to 'Piglet'", "suggested_character": "Piglet"}
+{"entry_index": 81, "status": "verified", "character": "Eeyore", "dialogue": "Christopher Robin said it was an A, and an A it is...", "confidence": "low", "issue": "Context suggests Piglet, but unclear"}
+{"entry_index": 86, "status": "verified", "character": "Eeyore", "dialogue": "I'm telling you. People come and go in this Forest...", "confidence": "low", "issue": "Context suggests Pooh, but unclear"}
+{"entry_index": 90, "status": "verified", "character": "Eeyore", "dialogue": "What's this that I'm looking at?", "confidence": "high"}
+{"entry_index": 93, "status": "verified", "character": "Eeyore", "dialogue": "I will now answer your question", "confidence": "low", "issue": "Context suggests Rabbit, but unclear"}
+{"entry_index": 94, "status": "verified", "character": "Rabbit", "dialogue": "Thank you", "confidence": "high"}
+{"entry_index": 95, "status": "verified", "character": "Eeyore", "dialogue": "What does Christopher Robin do in the mornings? He...", "confidence": "low", "issue": "Context suggests Rabbit, but unclear"}
+{"entry_index": 96, "status": "flagged", "character": "Rabbit", "dialogue": "An A, but not a very good one. Well, I must get ba...", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 99, "status": "verified", "character": "Eeyore", "dialogue": "Did you tell him?", "confidence": "low", "issue": "Context suggests Rabbit, but unclear"}
+{"entry_index": 101, "status": "flagged", "character": "Eeyore", "dialogue": "He knew? You mean this A thing is a thing Rabbit k...", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 103, "status": "flagged", "character": "Eeyore", "dialogue": "Clever! Education! What is Learning?", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 104, "status": "flagged", "character": "Eeyore", "dialogue": "A thing Rabbit knows! Ha!", "confidence": "low", "issue": "Dialogue text not found in source"}
+{"entry_index": 105, "status": "verified", "character": "Piglet", "dialogue": "I think----", "confidence": "high"}

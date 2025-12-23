@@ -1,0 +1,34 @@
+{"entry_index": 0, "status": "verified", "character": "Christopher Robin", "dialogue": "In the Usual Way, if you know what I mean, Pooh.", "confidence": "high"}
+{"entry_index": 3, "status": "disputed", "character": "Pooh", "dialogue": "And Eeyore.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 4, "status": "verified", "character": "Rabbit", "dialogue": "And Eeyore--and then suddenly----", "confidence": "medium"}
+{"entry_index": 11, "status": "verified", "character": "Pooh", "dialogue": "I make it fifteen.", "confidence": "medium"}
+{"entry_index": 13, "status": "verified", "character": "Pooh", "dialogue": "Fifteen.", "confidence": "medium"}
+{"entry_index": 14, "status": "verified", "character": "Rabbit", "dialogue": "Fifteen what?", "confidence": "high"}
+{"entry_index": 17, "status": "verified", "character": "Rabbit", "dialogue": "Did I?", "confidence": "high"}
+{"entry_index": 25, "status": "verified", "character": "Rabbit", "dialogue": "We say 'Aha!' so that Kanga knows that we know whe...", "confidence": "high"}
+{"entry_index": 27, "status": "disputed", "character": "Rabbit", "dialogue": "Piglet, you haven't any pluck.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 28, "status": "verified", "character": "Piglet", "dialogue": "It is hard to be brave when you're only a Very Sma...", "confidence": "high"}
+{"entry_index": 29, "status": "verified", "character": "Rabbit", "dialogue": "It is because you are a very small animal that you...", "confidence": "medium"}
+{"entry_index": 31, "status": "disputed", "character": "Piglet", "dialogue": "Never mind, Pooh. Another time perhaps.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 35, "status": "verified", "character": "Piglet", "dialogue": "And--Afterwards?", "confidence": "medium"}
+{"entry_index": 53, "status": "verified", "character": "Pooh", "dialogue": "Good afternoon, Kanga.", "confidence": "medium"}
+{"entry_index": 54, "status": "verified", "character": "Kanga", "dialogue": "Good afternoon, Pooh.", "confidence": "medium"}
+{"entry_index": 57, "status": "verified", "character": "Kanga", "dialogue": "We were just going home. Good afternoon, Rabbit. G...", "confidence": "high"}
+{"entry_index": 64, "status": "disputed", "character": "Kanga", "dialogue": "Fancy! Now Roo, dear----", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 69, "status": "disputed", "character": "Kanga", "dialogue": "Oh, yes.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 71, "status": "verified", "character": "Kanga", "dialogue": "Yes, it is, isn't it? Just one more jump, Roo, dea...", "confidence": "high"}
+{"entry_index": 75, "status": "disputed", "character": "Kanga", "dialogue": "No. Now jump in, Roo, dear, and we'll go home.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 77, "status": "verified", "character": "Pooh", "dialogue": "I can see a bird in it from here. Or is it a fish?", "confidence": "high"}
+{"entry_index": 81, "status": "verified", "character": "Pooh", "dialogue": "Is it a starling or a blackbird?", "confidence": "high"}
+{"entry_index": 83, "status": "verified", "character": "Rabbit", "dialogue": "In you go, Roo!", "confidence": "high"}
+{"entry_index": 86, "status": "verified", "character": "Kanga", "dialogue": "And Piglet?", "confidence": "medium"}
+{"entry_index": 94, "status": "disputed", "character": "Kanga", "dialogue": "Funny little Roo.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 97, "status": "disputed", "character": "Piglet", "dialogue": "Can't you see? Haven't you got eyes? Look at me!", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 100, "status": "verified", "character": "Kanga", "dialogue": "Don't open the mouth, dear, or the soap goes in. T...", "confidence": "high"}
+{"entry_index": 101, "status": "verified", "character": "Piglet", "dialogue": "You--you--you did it on purpose.", "confidence": "high"}
+{"entry_index": 102, "status": "verified", "character": "Kanga", "dialogue": "That's right, dear, don't say anything.", "confidence": "high"}
+{"entry_index": 106, "status": "disputed", "character": "Kanga", "dialogue": "Come in.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 108, "status": "disputed", "character": "Christopher Robin", "dialogue": "You can't be Roo, because I've just seen Roo playi...", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 110, "status": "disputed", "character": "Piglet", "dialogue": "There you are! I told you so. I'm Piglet.", "confidence": "low", "issue": "Dialogue not found in source"}
+{"entry_index": 111, "status": "verified", "character": "Christopher Robin", "dialogue": "Oh, you're not Piglet. I know Piglet well, and he'...", "confidence": "medium"}
+{"entry_index": 112, "status": "verified", "character": "Kanga", "dialogue": "I knew it wasn't Piglet. I wonder who it can be.", "confidence": "high"}

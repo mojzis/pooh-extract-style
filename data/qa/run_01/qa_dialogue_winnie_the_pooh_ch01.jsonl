@@ -1,0 +1,28 @@
+{"entry_index": 11, "status": "flagged", "character": "Narrator", "dialogue": "I'll try.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 13, "status": "verified", "character": "Narrator", "dialogue": "It means he had the name over the door in gold let...", "confidence": "high"}
+{"entry_index": 19, "status": "flagged", "character": "Pooh", "dialogue": "And the only reason for making honey is so as I ca...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 22, "status": "flagged", "character": "Pooh", "dialogue": "You see, what I meant to do----", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 28, "status": "flagged", "character": "Christopher Robin", "dialogue": "Good morning, Winnie-ther-Pooh.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 29, "status": "disputed", "character": "Pooh", "dialogue": "I wonder if you've got such a thing as a balloon a...", "confidence": "high", "issue": "Text attributes to 'Christopher Robin' (as 'you')", "suggested_character": "Christopher Robin"}
+{"entry_index": 31, "status": "disputed", "character": "Pooh", "dialogue": "Yes, I just said to myself coming along: 'I wonder...", "confidence": "high", "issue": "Text attributes to 'Christopher Robin' (as 'you')", "suggested_character": "Christopher Robin"}
+{"entry_index": 35, "status": "flagged", "character": "Pooh", "dialogue": "I do.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 39, "status": "flagged", "character": "Pooh", "dialogue": "They might or they might not. You never can tell w...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 45, "status": "flagged", "character": "Pooh", "dialogue": "Not--not like a small black cloud in a blue sky?", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 47, "status": "verified", "character": "Pooh", "dialogue": "Ah, well, perhaps from up here it looks different....", "confidence": "high"}
+{"entry_index": 48, "status": "verified", "character": "Pooh", "dialogue": "Christopher Robin!", "confidence": "high"}
+{"entry_index": 52, "status": "flagged", "character": "Pooh", "dialogue": "I don't know. But something tells me that they're ...", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 53, "status": "flagged", "character": "Christopher Robin", "dialogue": "Perhaps they think that you're after their honey.", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 56, "status": "flagged", "character": "Christopher Robin", "dialogue": "Yes?", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 57, "status": "flagged", "character": "Pooh", "dialogue": "Have you an umbrella in your house?", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 58, "status": "flagged", "character": "Christopher Robin", "dialogue": "I think so.", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 59, "status": "flagged", "character": "Pooh", "dialogue": "I wish you would bring it out here, and walk up an...", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 65, "status": "flagged", "character": "Pooh", "dialogue": "Christopher--ow!--Robin.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 66, "status": "flagged", "character": "Christopher Robin", "dialogue": "Yes?", "confidence": "medium", "issue": "No clear attribution found in nearby context"}
+{"entry_index": 67, "status": "verified", "character": "Pooh", "dialogue": "I have just been thinking, and I have come to a ve...", "confidence": "high"}
+{"entry_index": 71, "status": "verified", "character": "Pooh", "dialogue": "Yes. So I think I shall come down.", "confidence": "high"}
+{"entry_index": 73, "status": "verified", "character": "Pooh", "dialogue": "Christopher Robin, you must shoot the balloon with...", "confidence": "high"}
+{"entry_index": 75, "status": "flagged", "character": "Pooh", "dialogue": "But if you don't, I shall have to let go, and that...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 82, "status": "verified", "character": "Christopher Robin", "dialogue": "About Pooh and Me?", "confidence": "high"}
+{"entry_index": 83, "status": "verified", "character": "Narrator", "dialogue": "And Piglet and Rabbit and all of you. Don't you re...", "confidence": "medium"}
+{"entry_index": 90, "status": "flagged", "character": "Christopher Robin", "dialogue": "I do remember, only Pooh doesn't very well, so tha...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 91, "status": "flagged", "character": "Narrator", "dialogue": "That's just how I feel.", "confidence": "low", "issue": "Dialogue not found in source text"}

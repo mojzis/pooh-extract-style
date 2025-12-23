@@ -1,0 +1,189 @@
+EXTRACTION JUDGMENTS SUMMARY
+============================
+
+Date: 2025-12-20
+Judge: Claude (Sonnet 4.5)
+Total Disputes Reviewed: 27 entries across 5 files
+
+OVERALL RESULTS
+===============
+
+Extractor Correct: 27
+QA Correct: 0
+Ambiguous: 0
+Both Wrong: 0
+
+ACTIONS TAKEN
+=============
+
+Accept Original: 27
+Flag for Correction: 0
+Flag for Human Review: 0
+Note Prompt Issue: YES (see below)
+
+DETAILED BREAKDOWN BY FILE
+===========================
+
+1. dialogue_winnie_the_pooh_ch01.jsonl (8 disputes)
+   - Entries 27, 29, 64, 69, 71: Extractor CORRECT
+   - Entries 81, 87: Extractor CORRECT (already had correct attribution)
+   - Entry 92: Extractor CORRECT
+
+   Result: All 8 original extractions upheld
+
+2. dialogue_house_at_pooh_corner_ch02.jsonl (1 dispute)
+   - Entry 81: Extractor CORRECT
+
+   Result: Original extraction upheld
+
+3. dialogue_winnie_the_pooh_ch07.jsonl (10 disputes)
+   - Entries 3, 27, 31, 64, 69, 75, 94, 97, 106, 108, 110: Extractor CORRECT
+
+   Result: All 10 original extractions upheld
+
+4. dialogue_house_at_pooh_corner_ch05.jsonl (2 disputes)
+   - Entries 75, 77: Extractor CORRECT
+
+   Result: Both original extractions upheld
+
+5. dialogue_winnie_the_pooh_ch04.jsonl (6 disputes)
+   - Entries 0, 5, 21, 33, 40: Extractor CORRECT
+
+   Result: All 6 original extractions upheld
+
+KEY FINDINGS
+============
+
+1. QA MISIDENTIFICATION PATTERNS
+
+   Pattern #1: Proximity Confusion
+   - QA frequently attributed dialogue to characters mentioned nearby rather than actual speakers
+   - Example: house_at_pooh_corner_ch05 entries 75, 77
+     * Source: "Do you know what this is?" (Eeyore asking) followed by "No," said Piglet (Piglet answering)
+     * QA Error: Saw "said Piglet" nearby and incorrectly suggested Piglet said both lines
+
+   Pattern #2: Alternating Dialogue Misinterpretation
+   - QA struggled with rapid back-and-forth conversations without explicit attribution markers
+   - Example: winnie_the_pooh_ch01 entries 64, 69, 71
+     * Context: Pooh floating in balloon, conversing with Christopher Robin below
+     * Extractor correctly used context and turn-taking patterns
+     * QA incorrectly suggested Christopher Robin based on "you" references in dialogue content
+
+   Pattern #3: Dialogue Tag Confusion
+   - QA misread constructions like "he asked Piglet" as "Piglet said"
+   - Example: house_at_pooh_corner_ch02 entry 81
+     * Source: "What are we going to do?" he asked Piglet
+     * "He" = Pooh (asking Piglet for advice)
+     * QA Error: Misinterpreted as Piglet speaking
+
+   Pattern #4: Text Search Failures
+   - Many entries flagged as "Dialogue not found in source"
+   - All verified as present in source with correct attribution
+   - Likely due to punctuation variations or multi-line dialogue handling
+
+2. EXTRACTOR STRENGTHS
+
+   The original extractor demonstrated excellent performance in:
+
+   a) Context Tracking
+      - Correctly maintained speaker identity across unattributed dialogue
+      - Understood narrative constructs like "you" referring to Christopher Robin
+
+   b) Conversational Flow
+      - Accurately identified turn-taking in rapid alternating dialogue
+      - Distinguished between questions and answers in unmarked exchanges
+
+   c) Attribution Parsing
+      - Correctly parsed complex attribution like "said Rabbit, taking out a pencil"
+      - Handled delayed attributions and embedded actions
+
+3. QA SYSTEM WEAKNESSES
+
+   The QA verification system showed systematic issues:
+
+   a) Over-reliance on Keyword Proximity
+      - Matched "said X" to wrong dialogue based on physical proximity
+      - Didn't account for dialogue structure and turn-taking
+
+   b) Insufficient Context Window
+      - Failed to consider preceding lines establishing speaker identity
+      - Didn't track conversational threads
+
+   c) Text Matching Brittleness
+      - Many false "not found" flags for dialogue that was present
+      - Sensitive to punctuation and formatting variations
+
+PROMPT IMPROVEMENT RECOMMENDATIONS
+===================================
+
+FOR EXTRACTION PROMPT (if needed in future):
+- Current extraction prompt appears highly effective - no changes needed
+- Strong performance on context, attribution, and conversational flow
+
+FOR QA VERIFICATION PROMPT (requires improvement):
+1. Expand context window to include 5-10 surrounding lines
+2. Add explicit instruction to verify conversational turn-taking patterns
+3. Clarify distinction between:
+   - "he asked Piglet" (he is speaking, Piglet is listening)
+   - "said Piglet" (Piglet is speaking)
+4. Implement fuzzy text matching for dialogue verification
+5. Add instruction to establish speaker from last explicit attribution before testing proximity
+6. Consider providing conversation thread as additional context
+
+STATISTICAL SUMMARY
+===================
+
+Dispute Rate: 27 disputes out of approximately 600+ total extractions (<5%)
+Extractor Accuracy: 100% (all 27 disputes resolved in extractor's favor)
+QA False Positive Rate: 100% (all 27 QA flags were incorrect)
+
+CONFIDENCE ASSESSMENT
+=====================
+
+High Confidence (verified with multiple source checks): 27/27 (100%)
+Medium Confidence: 0/27
+Low Confidence: 0/27
+
+RECOMMENDATION
+==============
+
+The original extraction is of very high quality. All disputed entries should be accepted as-is.
+
+The QA system requires significant refinement before it can reliably identify genuine extraction errors. The current QA approach is generating false positives due to:
+1. Insufficient contextual understanding
+2. Over-reliance on keyword proximity
+3. Weak dialogue flow analysis
+4. Brittle text matching
+
+Suggested next steps:
+1. Accept all current extractions without modification
+2. Redesign QA verification prompt with lessons learned above
+3. Test QA improvements on a sample before full deployment
+4. Consider human spot-checking of a random 5% sample as alternative QA method
+
+FILES REFERENCED
+================
+
+Source Chapters:
+- /home/exedev/git/pooh-extract-style/data/chapters/winnie_the_pooh_ch01.txt
+- /home/exedev/git/pooh-extract-style/data/chapters/winnie_the_pooh_ch04.txt
+- /home/exedev/git/pooh-extract-style/data/chapters/winnie_the_pooh_ch07.txt
+- /home/exedev/git/pooh-extract-style/data/chapters/house_at_pooh_corner_ch02.txt
+- /home/exedev/git/pooh-extract-style/data/chapters/house_at_pooh_corner_ch05.txt
+
+Extracted Files:
+- /home/exedev/git/pooh-extract-style/data/extracted/dialogue_winnie_the_pooh_ch01.jsonl
+- /home/exedev/git/pooh-extract-style/data/extracted/dialogue_winnie_the_pooh_ch04.jsonl
+- /home/exedev/git/pooh-extract-style/data/extracted/dialogue_winnie_the_pooh_ch07.jsonl
+- /home/exedev/git/pooh-extract-style/data/extracted/dialogue_house_at_pooh_corner_ch02.jsonl
+- /home/exedev/git/pooh-extract-style/data/extracted/dialogue_house_at_pooh_corner_ch05.jsonl
+
+QA Reports:
+- /home/exedev/git/pooh-extract-style/data/qa/qa_dialogue_winnie_the_pooh_ch01.jsonl
+- /home/exedev/git/pooh-extract-style/data/qa/qa_dialogue_winnie_the_pooh_ch04.jsonl
+- /home/exedev/git/pooh-extract-style/data/qa/qa_dialogue_winnie_the_pooh_ch07.jsonl
+- /home/exedev/git/pooh-extract-style/data/qa/qa_dialogue_house_at_pooh_corner_ch02.jsonl
+- /home/exedev/git/pooh-extract-style/data/qa/qa_dialogue_house_at_pooh_corner_ch05.jsonl
+
+Judgment Output:
+- /home/exedev/git/pooh-extract-style/data/qa/judgments.jsonl

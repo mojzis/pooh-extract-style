@@ -1,0 +1,61 @@
+QA Verification Summary
+=======================
+
+File: characters_house_at_pooh_corner_ch09.jsonl
+Source: house_at_pooh_corner_ch09.txt
+Date: 2025-12-20
+
+Sampling:
+- Total entries: 21
+- Sample size: 6 (30%)
+- Sampled indices: [0, 3, 7, 8, 16, 20]
+
+Results:
+- Verified: 6
+- Flagged: 0
+- Disputed: 0
+
+Status: ALL VERIFIED ✓
+
+Details:
+--------
+
+Entry 0: Pooh - action
+  Status: verified
+  Confidence: high
+  Passage: "Pooh followed slowly. He had something better to d..."
+  
+Entry 3: Eeyore - habit  
+  Status: verified
+  Confidence: high
+  Passage: "Nobody tells me. Nobody keeps me Informed. I make ..."
+  Note: Found after normalizing attribution markers ("said Eeyore")
+  
+Entry 7: Eeyore - thought
+  Status: verified
+  Confidence: high
+  Passage: "Thank-you, Rabbit. And if anybody says in a Loud V..."
+  
+Entry 8: Piglet - description
+  Status: verified
+  Confidence: high
+  Passage: "Piglet, getting a little pink round the nose."
+  
+Entry 16: Eeyore - action
+  Status: verified
+  Confidence: high
+  Passage: "Eeyore waved them back. Christopher Robin and I ar..."
+  
+Entry 20: Piglet - action
+  Status: verified
+  Confidence: high
+  Passage: "Piglet squeezed his paw."
+
+Notes:
+------
+- Extracted passages correctly remove quotation marks and attribution markers
+- Character names consistently appear in passage or nearby context
+- No disputed or flagged entries requiring @extraction-judge review
+- Extraction quality is high
+
+Recommendation: APPROVED

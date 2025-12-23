@@ -1,0 +1,4 @@
+{"entry_index": 0, "status": "verified", "technique": "direct_address", "passage": "Here is Edward Bear, coming downstairs now, bump, bump, bump, on the back of his...", "confidence": "high"}
+{"entry_index": 15, "status": "verified", "technique": "playful_language", "passage": "In a moment I heard Winnie-the-Pooh--bump, bump, bump--going up the stairs behin...", "confidence": "high"}
+{"entry_index": 14, "status": "verified", "technique": "philosophical_aside", "passage": "Because then it's a real story and not just a remembering.", "confidence": "high"}
+{"entry_index": 10, "status": "verified", "technique": "conspiratorial_voice", "passage": "Well, you laughed to yourself, 'Silly old Bear!' but you didn't say it aloud bec...", "confidence": "medium", "issue": "Minor punctuation differences"}
