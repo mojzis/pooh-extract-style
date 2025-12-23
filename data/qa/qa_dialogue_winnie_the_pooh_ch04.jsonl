@@ -1,0 +1,15 @@
+{"entry_index": 0, "status": "disputed", "character": "Eeyore", "dialogue": "How do you do?", "issue": "Dialogue text not found in source", "confidence": "low"}
+{"entry_index": 5, "status": "disputed", "character": "Eeyore", "dialogue": "What has happened to it?", "issue": "Dialogue text not found in source", "confidence": "low"}
+{"entry_index": 11, "status": "verified", "character": "Eeyore", "dialogue": "Let's have a look.", "confidence": "high"}
+{"entry_index": 13, "status": "verified", "character": "Pooh", "dialogue": "Of course I'm right.", "confidence": "high"}
+{"entry_index": 14, "status": "verified", "character": "Eeyore", "dialogue": "That Accounts for a Good Deal. It Explains Everyth...", "confidence": "high"}
+{"entry_index": 16, "status": "verified", "character": "Eeyore", "dialogue": "Somebody must have taken it. How Like Them.", "confidence": "high"}
+{"entry_index": 19, "status": "verified", "character": "Pooh", "dialogue": "And if anyone knows anything about anything, it's ...", "confidence": "high"}
+{"entry_index": 21, "status": "disputed", "character": "Owl", "dialogue": "Hallo, Pooh. How's things?", "issue": "Dialogue text not found in source", "confidence": "low"}
+{"entry_index": 24, "status": "verified", "character": "Pooh", "dialogue": "What does Crustimoney Proseedcake mean? For I am a...", "confidence": "high"}
+{"entry_index": 33, "status": "disputed", "character": "Owl", "dialogue": "What I said was, 'First Issue a Reward'.", "issue": "Dialogue text not found in source", "confidence": "low"}
+{"entry_index": 35, "status": "verified", "character": "Owl", "dialogue": "A Reward! We write a notice to say that we will gi...", "confidence": "high"}
+{"entry_index": 40, "status": "disputed", "character": "Pooh", "dialogue": "No, not at all.", "confidence": "low", "issue": "Text contains 'said owl'", "suggested_character": "Owl"}
+{"entry_index": 41, "status": "verified", "character": "Owl", "dialogue": "Didn't you see them? Come and look at them now.", "confidence": "high"}
+{"entry_index": 43, "status": "verified", "character": "Pooh", "dialogue": "It reminds me of something, but I can't think what...", "confidence": "high"}
+{"entry_index": 44, "status": "verified", "character": "Owl", "dialogue": "I just came across it in the Forest. It was hangin...", "confidence": "high"}

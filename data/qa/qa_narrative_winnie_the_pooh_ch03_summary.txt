@@ -1,0 +1,54 @@
+QA Complete: narrative_winnie_the_pooh_ch03.jsonl
+================================================================================
+
+SAMPLE DETAILS:
+- Total entries: 20
+- Sampled: 6 entries (30%)
+- Sample indices: [0, 2, 3, 7, 8, 16]
+
+RESULTS:
+- Verified: 6
+- Flagged: 0
+- Disputed: 0
+
+VERIFICATION DETAILS:
+
+Entry 0 (playful_language):
+  "When Christopher Robin asked the Piglet what it meant, he said it was his grandf..."
+  Status: VERIFIED (high confidence)
+  Note: Minor formatting differences (line breaks, italics)
+
+Entry 2 (understatement):
+  "Pooh was walking round and round in a circle, thinking of something else, and wh..."
+  Status: VERIFIED (high confidence)
+  Note: Minor formatting differences (quotes/whitespace)
+
+Entry 3 (understatement):
+  "With these few words he went on tracking, and Piglet, after watching him for a m..."
+  Status: VERIFIED (high confidence)
+  Note: Minor formatting differences (quotes/whitespace)
+
+Entry 7 (conspiratorial_voice):
+  "And then, to show that he hadn't been frightened, he jumped up and down once or ..."
+  Status: VERIFIED (high confidence)
+  Note: Minor formatting differences (quotes/whitespace)
+
+Entry 8 (playful_language):
+  "It is either Two Woozles and one, as it might be, Wizzle, or Two, as it might be..."
+  Status: VERIFIED (high confidence)
+  Note: Minor formatting differences (quotes/whitespace)
+
+Entry 16 (playful_language):
+  "He sat down and thought, in the most thoughtful way he could think."
+  Status: VERIFIED (high confidence)
+  Note: Exact match
+
+CONCLUSION:
+All 6 sampled entries (100%) were verified against the source text. 
+All passages are authentic excerpts from the source material.
+Minor formatting differences (quotes, line breaks, italics markers) are expected
+and do not affect content accuracy.
+
+No entries require escalation to @extraction-judge.
+
+QA PASSED ✓

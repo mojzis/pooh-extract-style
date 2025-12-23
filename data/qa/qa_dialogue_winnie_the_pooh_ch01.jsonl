@@ -1,0 +1,28 @@
+{"entry_index": 0, "status": "flagged", "character": "Christopher Robin", "dialogue": "So did I.", "confidence": "low", "issue": "Could not locate dialogue in source text"}
+{"entry_index": 3, "status": "verified", "character": "Christopher Robin", "dialogue": "He's Winnie-ther-Pooh. Don't you know what 'ther' ...", "confidence": "high"}
+{"entry_index": 4, "status": "verified", "character": "Christopher Robin", "dialogue": "What about a story?", "confidence": "high"}
+{"entry_index": 11, "status": "flagged", "character": "Narrator", "dialogue": "I'll try.", "confidence": "low", "issue": "Could not locate dialogue in source text"}
+{"entry_index": 13, "status": "verified", "character": "Narrator", "dialogue": "It means he had the name over the door in gold let...", "confidence": "high"}
+{"entry_index": 14, "status": "verified", "character": "Christopher Robin", "dialogue": "Winnie-the-Pooh wasn't quite sure.", "confidence": "high"}
+{"entry_index": 17, "status": "verified", "character": "Pooh", "dialogue": "That buzzing-noise means something. You don't get ...", "confidence": "high"}
+{"entry_index": 25, "status": "verified", "character": "Christopher Robin", "dialogue": "Was that me?", "confidence": "high"}
+{"entry_index": 27, "status": "disputed", "character": "Pooh", "dialogue": "Good morning, Christopher Robin.", "confidence": "high", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 28, "status": "flagged", "character": "Christopher Robin", "dialogue": "Good morning, Winnie-ther-Pooh.", "confidence": "low", "issue": "Could not locate dialogue in source text"}
+{"entry_index": 29, "status": "disputed", "character": "Pooh", "dialogue": "I wonder if you've got such a thing as a balloon a...", "confidence": "high", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 31, "status": "verified", "character": "Pooh", "dialogue": "Yes, I just said to myself coming along: 'I wonder...", "confidence": "high"}
+{"entry_index": 35, "status": "flagged", "character": "Pooh", "dialogue": "I do.", "confidence": "low", "issue": "Could not locate dialogue in source text"}
+{"entry_index": 53, "status": "flagged", "character": "Christopher Robin", "dialogue": "Perhaps they think that you're after their honey.", "confidence": "medium", "issue": "Dialogue found but no clear attribution marker (may be alternating conversation)"}
+{"entry_index": 54, "status": "flagged", "character": "Pooh", "dialogue": "It may be that. You never can tell with bees.", "confidence": "medium", "issue": "Dialogue found but no clear attribution marker (may be alternating conversation)"}
+{"entry_index": 57, "status": "flagged", "character": "Pooh", "dialogue": "Have you an umbrella in your house?", "confidence": "medium", "issue": "Dialogue found but no clear attribution marker (may be alternating conversation)"}
+{"entry_index": 64, "status": "disputed", "character": "Pooh", "dialogue": "A pity. Well, now, if you walk up and down with yo...", "confidence": "high", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 69, "status": "disputed", "character": "Pooh", "dialogue": "Quite the wrong sort. So I should think they would...", "confidence": "high", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 71, "status": "disputed", "character": "Pooh", "dialogue": "Yes. So I think I shall come down.", "confidence": "high", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 75, "status": "verified", "character": "Pooh", "dialogue": "But if you don't, I shall have to let go, and that...", "confidence": "high"}
+{"entry_index": 81, "status": "disputed", "character": "Narrator", "dialogue": "That's the end of that one. There are others.", "confidence": "medium", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 85, "status": "verified", "character": "Narrator", "dialogue": "That day when Pooh and Piglet tried to catch the H...", "confidence": "high"}
+{"entry_index": 86, "status": "verified", "character": "Christopher Robin", "dialogue": "They didn't catch it, did they?", "confidence": "high"}
+{"entry_index": 87, "status": "disputed", "character": "Narrator", "dialogue": "No.", "confidence": "medium", "issue": "Context shows Christopher Robin attribution", "suggested_character": "Christopher Robin"}
+{"entry_index": 90, "status": "verified", "character": "Christopher Robin", "dialogue": "I do remember, only Pooh doesn't very well, so tha...", "confidence": "high"}
+{"entry_index": 92, "status": "disputed", "character": "Christopher Robin", "dialogue": "Coming to see me have my bath?", "confidence": "high", "issue": "Context shows narrator attribution ('I said')", "suggested_character": "Narrator"}
+{"entry_index": 93, "status": "flagged", "character": "Narrator", "dialogue": "I might.", "confidence": "low", "issue": "Could not locate dialogue in source text"}
+{"entry_index": 95, "status": "verified", "character": "Narrator", "dialogue": "Not a bit.", "confidence": "high"}

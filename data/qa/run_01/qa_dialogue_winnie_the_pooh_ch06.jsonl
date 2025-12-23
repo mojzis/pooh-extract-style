@@ -1,0 +1,38 @@
+{"entry_index": 0, "status": "flagged", "character": "Eeyore", "dialogue": "Pathetic. That's what it is. Pathetic.", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 3, "status": "verified", "character": "Eeyore", "dialogue": "Good morning, Pooh Bear. If it is a good morning. ...", "confidence": "high"}
+{"entry_index": 4, "status": "disputed", "character": "Pooh", "dialogue": "Why, what's the matter?", "issue": "Context suggests 'Eeyore' instead", "suggested_character": "Eeyore", "confidence": "low"}
+{"entry_index": 6, "status": "verified", "character": "Pooh", "dialogue": "Can't all what?", "confidence": "high"}
+{"entry_index": 11, "status": "verified", "character": "Pooh", "dialogue": "I am.", "confidence": "high"}
+{"entry_index": 13, "status": "disputed", "character": "Pooh", "dialogue": "Why, what's the matter?", "issue": "Context suggests 'Eeyore' instead", "suggested_character": "Eeyore", "confidence": "low"}
+{"entry_index": 17, "status": "verified", "character": "Pooh", "dialogue": "Your birthday?", "confidence": "high"}
+{"entry_index": 20, "status": "disputed", "character": "Eeyore", "dialogue": "Can't you see them?", "issue": "Context suggests 'Pooh' instead", "suggested_character": "Pooh", "confidence": "low"}
+{"entry_index": 25, "status": "flagged", "character": "Pooh", "dialogue": "Oh! Well, Many happy returns of the day, Eeyore.", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 27, "status": "flagged", "character": "Pooh", "dialogue": "But it isn't my birthday.", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 28, "status": "flagged", "character": "Eeyore", "dialogue": "No, it's mine.", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 29, "status": "flagged", "character": "Pooh", "dialogue": "But you said 'Many happy returns'----", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 31, "status": "verified", "character": "Pooh", "dialogue": "Oh, I see.", "confidence": "high"}
+{"entry_index": 35, "status": "verified", "character": "Piglet", "dialogue": "Hallo, Pooh.", "confidence": "high"}
+{"entry_index": 53, "status": "disputed", "character": "Owl", "dialogue": "What are you giving him, Pooh?", "issue": "Context suggests 'Piglet' instead", "suggested_character": "Piglet", "confidence": "low"}
+{"entry_index": 54, "status": "verified", "character": "Pooh", "dialogue": "I'm giving him a Useful Pot to Keep Things In, and...", "confidence": "high"}
+{"entry_index": 57, "status": "verified", "character": "Owl", "dialogue": "Somebody has been keeping honey in it.", "confidence": "high"}
+{"entry_index": 64, "status": "flagged", "character": "Pooh", "dialogue": "Christopher Robin told me what it said, and then I...", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 69, "status": "verified", "character": "Pooh", "dialogue": "Oh, I see.", "confidence": "high"}
+{"entry_index": 71, "status": "verified", "character": "Piglet", "dialogue": "Good morning, Eeyore.", "confidence": "high"}
+{"entry_index": 75, "status": "flagged", "character": "Piglet", "dialogue": "Many hap----", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 77, "status": "disputed", "character": "Eeyore", "dialogue": "I did this yesterday. It's quite easy. It's so as ...", "issue": "Context suggests 'Pooh' instead", "suggested_character": "Pooh", "confidence": "low"}
+{"entry_index": 83, "status": "flagged", "character": "Eeyore", "dialogue": "Me having a real birthday?", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 86, "status": "verified", "character": "Piglet", "dialogue": "A present.", "confidence": "high"}
+{"entry_index": 89, "status": "flagged", "character": "Eeyore", "dialogue": "My birthday still?", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 91, "status": "flagged", "character": "Eeyore", "dialogue": "Me going on having a real birthday?", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 94, "status": "flagged", "character": "Piglet", "dialogue": "Yes, but I'm afraid--I'm very sorry, Eeyore--but w...", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 100, "status": "verified", "character": "Eeyore", "dialogue": "Is this it?", "confidence": "high"}
+{"entry_index": 111, "status": "verified", "character": "Pooh", "dialogue": "I've brought you a little present.", "confidence": "high"}
+{"entry_index": 114, "status": "flagged", "character": "Eeyore", "dialogue": "Why! I believe my Balloon will just go into that P...", "issue": "Dialogue not found in source", "confidence": "low"}
+{"entry_index": 115, "status": "verified", "character": "Pooh", "dialogue": "Oh, no, Eeyore. Balloons are much too big to go in...", "confidence": "high"}
+{"entry_index": 116, "status": "verified", "character": "Eeyore", "dialogue": "Not mine. Look, Piglet!", "confidence": "high"}
+{"entry_index": 117, "status": "flagged", "character": "Pooh", "dialogue": "So it does! It goes in!", "issue": "Dialogue not found in source", "confidence": "low"}
+{"entry_index": 121, "status": "flagged", "character": "Piglet", "dialogue": "I'm very glad that I thought of giving you Somethi...", "issue": "Dialogue not found in source", "confidence": "low"}
+{"entry_index": 123, "status": "flagged", "character": "Narrator", "dialogue": "Of course you did. You gave him--don't you remembe...", "issue": "Narrator text not found", "confidence": "low"}
+{"entry_index": 125, "status": "verified", "character": "Narrator", "dialogue": "That was it.", "confidence": "medium", "note": "Narrator framing device"}
+{"entry_index": 126, "status": "flagged", "character": "Christopher Robin", "dialogue": "Why didn't I give it to him in the morning?", "issue": "No clear attribution found in context", "confidence": "medium"}
+{"entry_index": 128, "status": "verified", "character": "Christopher Robin", "dialogue": "Yes, I remember.", "confidence": "high"}

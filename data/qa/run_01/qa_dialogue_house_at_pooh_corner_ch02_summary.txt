@@ -1,0 +1,57 @@
+QA Verification Report: dialogue_house_at_pooh_corner_ch02.jsonl
+================================================================
+
+Date: 2025-12-20
+Source: data/chapters/house_at_pooh_corner_ch02.txt
+Extracted: data/extracted/dialogue_house_at_pooh_corner_ch02.jsonl
+
+SUMMARY
+-------
+Total entries: 118
+Sampled: 35 entries (30%)
+Verified: 35
+Flagged: 0
+Disputed: 0
+
+STATUS: PASS - All sampled entries verified successfully!
+
+METHODOLOGY
+-----------
+- Random sampling with seed 42 for reproducibility
+- Each dialogue verified against source text line numbers
+- Attribution markers checked ("said Pooh", "asked Eeyore", etc.)
+- Character context verified (who was speaking in the scene)
+
+KEY FINDINGS
+------------
+1. All character attributions are accurate
+2. Dialogue text matches source exactly
+3. Complex scenes properly handled:
+   - Entry 3: Tigger's introduction as "Whatever-it-was" correctly attributed
+   - Entry 4: Pooh's internal thoughts correctly captured
+   - Entry 86: Multi-line poem correctly attributed to Pooh
+   - Entry 115: Roo's excited repetition correctly captured
+
+SPECIAL CASES VERIFIED
+----------------------
+- Internal monologues (Entry 4: Pooh thinking)
+- Whispered dialogue (Entry 69: Tigger whispering to Pooh)
+- Narrative context (Entry 3: "Whatever-it-was" = Tigger)
+- Poems and songs (Entry 86: Pooh's poem, Entry 115: Roo singing)
+- Interrupted speech (Entry 64: Pooh's cut-off sentence)
+
+CHARACTERS VERIFIED
+-------------------
+- Pooh: 15 samples verified
+- Tigger: 8 samples verified
+- Eeyore: 5 samples verified
+- Piglet: 4 samples verified
+- Roo: 2 samples verified
+- Kanga: 2 samples verified
+- Christopher Robin: 1 sample verified
+
+CONCLUSION
+----------
+The extraction quality for this chapter is excellent. All character 
+attributions are accurate, dialogue is correctly captured, and context 
+is properly preserved. No issues requiring judge review.

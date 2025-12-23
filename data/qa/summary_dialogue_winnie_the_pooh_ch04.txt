@@ -1,0 +1,63 @@
+QA Verification Summary: dialogue_winnie_the_pooh_ch04.jsonl
+=============================================================
+
+Source File: data/extracted/dialogue_winnie_the_pooh_ch04.jsonl
+Source Text: data/chapters/winnie_the_pooh_ch04.txt
+QA Report: data/qa/qa_dialogue_winnie_the_pooh_ch04.jsonl
+
+SAMPLING
+--------
+Total Entries: 51
+Sampled: 15 entries (30%)
+
+RESULTS
+-------
+Verified: 10 (67%)
+Flagged: 0 (0%)
+Disputed: 5 (33%)
+
+STATUS BREAKDOWN
+----------------
+
+VERIFIED (10 entries) - Character attribution confirmed in source
+- Entry 11: Eeyore - "Let's have a look."
+- Entry 13: Pooh - "Of course I'm right."
+- Entry 14: Eeyore - "That Accounts for a Good Deal..."
+- Entry 16: Eeyore - "Somebody must have taken it..."
+- Entry 19: Pooh - "And if anyone knows anything..."
+- Entry 24: Pooh - "What does Crustimoney Proseedcake mean?..."
+- Entry 35: Owl - "A Reward! We write a notice..."
+- Entry 41: Owl - "Didn't you see them?..."
+- Entry 43: Pooh - "It reminds me of something..."
+- Entry 44: Owl - "I just came across it in the Forest..."
+
+DISPUTED (5 entries) - Require manual review by @extraction-judge
+- Entry 0: Eeyore - "How do you do?"
+  Issue: Dialogue text not found in source (likely split or merged)
+  
+- Entry 5: Eeyore - "What has happened to it?"
+  Issue: Dialogue text not found in source (likely split or merged)
+  
+- Entry 21: Owl - "Hallo, Pooh. How's things?"
+  Issue: Dialogue text not found in source (extraction separated combined dialogue)
+  
+- Entry 33: Owl - "What I said was, 'First Issue a Reward'."
+  Issue: Dialogue text not found in source (quote formatting differences)
+  
+- Entry 40: Pooh - "No, not at all."
+  Issue: Text contains 'said Owl' nearby
+  Suggested: Owl
+  Context: Pooh was responding while Owl was talking, needs manual verification
+
+ASSESSMENT
+----------
+Quality: GOOD (67% verified)
+- Attribution accuracy is strong for verified entries
+- Most disputed entries appear to be extraction formatting issues (dialogue merging/splitting)
+- One entry (#40) has genuine ambiguity requiring judge review
+
+RECOMMENDATION
+--------------
+Disputed entries should be reviewed by @extraction-judge to determine:
+1. Whether entries 0, 5, 21, 33 are acceptable despite formatting differences
+2. Whether entry 40 attribution is correct (appears to be Pooh based on source context)

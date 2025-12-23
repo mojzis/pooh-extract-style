@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(llm-text-extractor)",
+      "Bash(marimo edit:*)",
+      "Bash(uv add:*)",
+      "Bash(cat:*)"
+    ]
+  }
+}

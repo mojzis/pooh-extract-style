@@ -1,0 +1,50 @@
+QA VERIFICATION REPORT
+======================
+
+File: characters_winnie_the_pooh_ch08.jsonl
+Source: winnie_the_pooh_ch08.txt
+Date: 2025-12-20
+
+SUMMARY
+-------
+Total entries: 47
+Sampled: 14 entries (30%)
+- Verified: 14 (100%)
+- Flagged: 0 (0%)
+- Disputed: 0 (0%)
+
+CONFIDENCE BREAKDOWN
+--------------------
+- High confidence: 12 entries (86%)
+- Medium confidence: 2 entries (14%)
+- Low confidence: 0 entries (0%)
+
+FINDINGS
+--------
+All sampled character moments were successfully verified against the source text.
+Character attributions are accurate and well-supported by the source material.
+
+The extraction process sometimes adds contextual information (e.g., "when Pooh said 
+he had a message" or "when praised for finding the North Pole") that enriches the 
+entries beyond the literal source text. This added context was verified to be 
+accurate and helpful for understanding the character moments.
+
+SAMPLE COVERAGE
+---------------
+Characters verified in sample:
+- Pooh: 6 entries (all verified)
+- Rabbit: 2 entries (all verified)
+- Piglet: 2 entries (all verified)
+- Owl: 2 entries (all verified)
+- Eeyore: 1 entry (verified)
+- Alexander Beetle: 1 entry (verified)
+
+CONCLUSION
+----------
+The extraction quality is EXCELLENT. No disputed entries or attribution errors found.
+The character moments accurately reflect the source text with appropriate contextual 
+enrichment. No review by @extraction-judge is required.
+
+RECOMMENDATION
+--------------
+This extraction file is approved for inclusion in the final training dataset.

@@ -1,0 +1,144 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "0f098755567c9651cea9de19819b6483",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "3a3e3be585beb7ee8c3d000ac6d5873e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "bc4b6dd55b8bb3bdce108bedeca04d3f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "dd2a3979e822f302c777b4995fc63bad",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "d660d6e1446ad708721aad354e7e98bf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "10ecf0b2d8078f95d9f34cb120d7c2a2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 1rem'><marimo-ui-element object-id='vblA-0' random-id='3d65956c-7e6f-f1ef-4b32-2fc7cc013937'><marimo-dropdown data-initial-value='[&quot;characters&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Type&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;characters&quot;,&quot;dialogue&quot;,&quot;narrative&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='vblA-1' random-id='48cd7ed0-4517-dfc2-745d-fd586b27f5db'><marimo-dropdown data-initial-value='[&quot;house_at_pooh_corner&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Book&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;house_at_pooh_corner&quot;,&quot;winnie_the_pooh&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='lEQa-0' random-id='d6cf7767-aebc-8147-3adf-e1d4037f57e4'><marimo-dropdown data-initial-value='[&quot;intro&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Chapter&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;intro&quot;,&quot;ch01&quot;,&quot;ch02&quot;,&quot;ch03&quot;,&quot;ch04&quot;,&quot;ch05&quot;,&quot;ch06&quot;,&quot;ch07&quot;,&quot;ch08&quot;,&quot;ch09&quot;,&quot;ch10&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "d612dc6b5549bd9f47d1a5d1e0427363",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "fe06a15aebadc58f7be0e16476a16625",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "a83e58ad5735dc1aa4c4ebcea861d294",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"extractions\">Extractions</h3></span><marimo-ui-element object-id='SFPL-0' random-id='87becec4-8e6e-d845-6836-09ed78cbc103'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;_marimo_row_id&#92;&quot;:0,&#92;&quot;character&#92;&quot;:&#92;&quot;Pooh&#92;&quot;,&#92;&quot;thought&#92;&quot;:&#92;&quot;When asked what the opposite of an Introduction was, he said...&#92;&quot;,&#92;&quot;context&#92;&quot;:&#92;&quot;Being asked a conceptual question about opposites&#92;&quot;,&#92;&quot;chapter&#92;&quot;:&#92;&quot;intro&#92;&quot;,&#92;&quot;book&#92;&quot;:&#92;&quot;The House at Pooh Corner&#92;&quot;,&#92;&quot;_idx&#92;&quot;:0,&#92;&quot;action&#92;&quot;:NaN,&#92;&quot;habit&#92;&quot;:NaN},{&#92;&quot;_marimo_row_id&#92;&quot;:1,&#92;&quot;character&#92;&quot;:&#92;&quot;Owl&#92;&quot;,&#92;&quot;thought&#92;&quot;:NaN,&#92;&quot;context&#92;&quot;:&#92;&quot;Explaining vocabulary when Pooh cannot&#92;&quot;,&#92;&quot;chapter&#92;&quot;:&#92;&quot;intro&#92;&quot;,&#92;&quot;book&#92;&quot;:&#92;&quot;The House at Pooh Corner&#92;&quot;,&#92;&quot;_idx&#92;&quot;:1,&#92;&quot;action&#92;&quot;:&#92;&quot;Owl kept his head and told us that the opposite of an Introd...&#92;&quot;,&#92;&quot;habit&#92;&quot;:&#92;&quot;Being very good at long words and maintaining composure when...&#92;&quot;},{&#92;&quot;_marimo_row_id&#92;&quot;:2,&#92;&quot;character&#92;&quot;:&#92;&quot;Pooh&#92;&quot;,&#92;&quot;thought&#92;&quot;:NaN,&#92;&quot;context&#92;&quot;:&#92;&quot;Evening time before following Christopher Robin into the For...&#92;&quot;,&#92;&quot;chapter&#92;&quot;:&#92;&quot;intro&#92;&quot;,&#92;&quot;book&#92;&quot;:&#92;&quot;The House at Pooh Corner&#92;&quot;,&#92;&quot;_idx&#92;&quot;:2,&#92;&quot;action&#92;&quot;:NaN,&#92;&quot;habit&#92;&quot;:&#92;&quot;Pooh, sitting wakeful a little longer on his chair by our pi...&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='15' data-field-types='[[&quot;character&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;thought&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;context&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;chapter&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;book&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;_idx&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;action&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;habit&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-selection='&quot;single&quot;' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='true' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "7dbeff708e173c7a2b52fa12e135509c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>character:</strong> Owl</span>\n<span class=\"paragraph\"><strong>thought:</strong> nan</span>\n<span class=\"paragraph\"><strong>context:</strong> Explaining vocabulary when Pooh cannot</span>\n<span class=\"paragraph\"><strong>chapter:</strong> intro</span>\n<span class=\"paragraph\"><strong>book:</strong> The House at Pooh Corner</span>\n<span class=\"paragraph\"><strong>action:</strong> Owl kept his head and told us that the opposite of an Introduction was a Contradiction</span>\n<span class=\"paragraph\"><strong>habit:</strong> Being very good at long words and maintaining composure when others are confused</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CLBj",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

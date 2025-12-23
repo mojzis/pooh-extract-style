@@ -1,0 +1,100 @@
+QA REPORT: narrative_winnie_the_pooh_ch05.jsonl
+Generated: 2025-12-20
+================================================================
+
+OVERVIEW
+--------
+File: data/extracted/narrative_winnie_the_pooh_ch05.jsonl
+Source: data/chapters/winnie_the_pooh_ch05.txt
+Total entries: 31
+Sample size: 9 (30%)
+Sampled indices: [0, 3, 4, 7, 8, 20, 23, 25, 29]
+
+RESULTS SUMMARY
+---------------
+✓ Verified: 9/9 (100%)
+⚠ Flagged: 0/9 (0%)
+✗ Disputed: 0/9 (0%)
+
+DETAILED FINDINGS
+-----------------
+
+All 9 sampled entries were successfully verified against the source text.
+
+Key findings:
+1. All passages exist in the source text with minor formatting differences
+   (line breaks and italic markers removed for readability)
+
+2. Technique classifications are accurate:
+   - playful_language (5 entries): Captures wordplay, absurd logic, 
+     escalating emotions, and whimsical observations
+   - conspiratorial_voice (2 entries): Reveals private thoughts and 
+     internal debates
+   - understatement (1 entry): Deadpan delivery of circular logic
+   - philosophical_aside (1 entry): Universal truth about fear vs curiosity
+
+3. Voice descriptions are precise and evocative:
+   - "warm, gently mocking"
+   - "deadpan rationalization"
+   - "breathlessly self-deceiving"
+   - "escalating panic"
+   - "following thought process"
+   - "universal human truth"
+
+TECHNIQUE VERIFICATION EXAMPLES
+--------------------------------
+
+Entry 0 (playful_language):
+Shows characters conversing with apparent significance while saying 
+absolutely nothing - perfectly captures how children mimic adult 
+conversation patterns.
+
+Entry 7-8 (playful_language):
+Extended sequence showing Pooh's elaborate self-justification for 
+eating honey he's supposed to donate. The progression from "just to 
+make sure" to increasingly transparent excuses is masterfully observed.
+
+Entry 20 (playful_language):
+Piglet's questions accelerate from general ("What was a Heffalump like?") 
+to desperately specific ("would it make any difference if the Pig had a 
+grandfather called TRESPASSERS WILLIAM?") - captures spiraling childhood 
+anxiety perfectly.
+
+Entry 23 (conspiratorial_voice):
+Narrator walks through Piglet's internal debate about pretending to have 
+a headache, allowing reader to experience the back-and-forth reasoning 
+in real-time.
+
+Entry 25 (philosophical_aside):
+Captures fundamental human tension between fear and curiosity that 
+drives children (and adults) forward despite terror - a rare moment 
+of broader observation.
+
+QUALITY ASSESSMENT
+------------------
+
+Extraction Quality: EXCELLENT
+- All sampled passages verified in source
+- Technique classifications are accurate and nuanced
+- Voice descriptions are precise and evocative
+- "Why distinctive" explanations demonstrate deep understanding
+  of Milne's narrative techniques
+
+No disputed entries requiring judge review.
+
+RECOMMENDATION
+--------------
+
+This extraction meets quality standards for training data.
+The narrative style analysis successfully identifies and categorizes
+Milne's distinctive techniques:
+- Playful language and wordplay
+- Conspiratorial narrator voice
+- Deliberate understatement
+- Philosophical asides
+
+All entries show clear understanding of what makes each passage
+distinctive and worthy of inclusion in style training data.
+
+================================================================
+QA performed by: @extraction-qa agent

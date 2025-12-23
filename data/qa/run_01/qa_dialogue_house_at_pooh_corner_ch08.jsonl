@@ -1,0 +1,25 @@
+{"entry_index": 3, "status": "verified", "character": "Pooh", "dialogue": "We'll go because it's Thursday, and we'll go to wish everybody a Very Happy Thur...", "confidence": "medium", "note": "Character mentioned nearby"}
+{"entry_index": 4, "status": "verified", "character": "Pooh", "dialogue": "We've come to wish you a Very Happy Thursday.", "confidence": "high"}
+{"entry_index": 11, "status": "verified", "character": "Pooh", "dialogue": "Hallo, Eeyore.", "confidence": "medium", "note": "Character mentioned nearby"}
+{"entry_index": 13, "status": "verified", "character": "Eeyore", "dialogue": "Ah! Lost your way?", "confidence": "high"}
+{"entry_index": 14, "status": "verified", "character": "Piglet", "dialogue": "We just came to see you. And to see how your house was. Look, Pooh, it's still s...", "confidence": "high"}
+{"entry_index": 17, "status": "verified", "character": "Eeyore", "dialogue": "Ah, that's why nobody's bothered, I suppose. I thought perhaps they'd forgotten.", "confidence": "high"}
+{"entry_index": 25, "status": "verified", "character": "Pooh", "dialogue": "Supposing it didn't.", "confidence": "high"}
+{"entry_index": 27, "status": "verified", "character": "Owl", "dialogue": "Sit down, Pooh, sit down, Piglet. Make yourselves comfortable.", "confidence": "high"}
+{"entry_index": 28, "status": "verified", "character": "Pooh", "dialogue": "Because, you see, Owl, we've been hurrying, so as to be in time for--so as to se...", "confidence": "high"}
+{"entry_index": 29, "status": "verified", "character": "Owl", "dialogue": "Correct me if I am wrong, but am I right in supposing that it is a very Blustero...", "confidence": "high"}
+{"entry_index": 31, "status": "flagged", "character": "Owl", "dialogue": "I thought so. It was on just such a blusterous day as this that my Uncle Robert,...", "issue": "No explicit attribution found", "confidence": "low"}
+{"entry_index": 35, "status": "verified", "character": "Pooh", "dialogue": "Yes?", "confidence": "medium", "note": "Character mentioned nearby"}
+{"entry_index": 37, "status": "verified", "character": "Pooh", "dialogue": "I'm not quite sure.", "confidence": "medium", "note": "Character mentioned nearby"}
+{"entry_index": 53, "status": "flagged", "character": "Pooh", "dialogue": "No.", "issue": "No explicit attribution found", "confidence": "low"}
+{"entry_index": 54, "status": "verified", "character": "Owl", "dialogue": "If it was the wind, then it wasn't Pooh's fault. No blame can be attached to him...", "confidence": "high"}
+{"entry_index": 57, "status": "flagged", "character": "Pooh", "dialogue": "What did he say was attached to me?", "issue": "Could not locate dialogue in source", "confidence": "low"}
+{"entry_index": 64, "status": "verified", "character": "Pooh", "dialogue": "I lay on my chest And I thought it best To pretend I was having an evening rest;...", "confidence": "high"}
+{"entry_index": 69, "status": "flagged", "character": "Pooh", "dialogue": "Could you fly up to the letter-box with Piglet on your back?", "issue": "No explicit attribution found", "confidence": "low"}
+{"entry_index": 72, "status": "verified", "character": "Piglet", "dialogue": "But you said the necessary you-know-whats wouldn't.", "confidence": "high"}
+{"entry_index": 75, "status": "flagged", "character": "Pooh", "dialogue": "Owl, I have thought of something.", "issue": "Could not locate dialogue in source", "confidence": "low"}
+{"entry_index": 76, "status": "verified", "character": "Owl", "dialogue": "Astute and Helpful Bear.", "confidence": "high"}
+{"entry_index": 79, "status": "verified", "character": "Owl", "dialogue": "Then we try another piece of string.", "confidence": "high"}
+{"entry_index": 80, "status": "flagged", "character": "Piglet", "dialogue": "A Very Clever pup-pup-pup Clever pup-pup Plan.", "issue": "Could not locate dialogue in source", "confidence": "low"}
+{"entry_index": 81, "status": "verified", "character": "Pooh", "dialogue": "It won't break, because you're a Small Animal, and I'll stand underneath, and if...", "confidence": "high"}
+{"entry_index": 83, "status": "verified", "character": "Owl", "dialogue": "The ascent is proceeding as expected.", "confidence": "high"}

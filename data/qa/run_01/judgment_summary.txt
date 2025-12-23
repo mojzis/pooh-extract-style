@@ -1,0 +1,73 @@
+Judgments Complete: 49 disputes reviewed
+
+═══════════════════════════════════════════════════════════════════
+
+RESULTS BREAKDOWN:
+
+- Extractor correct: 46
+- QA correct: 3
+- Ambiguous: 0
+- Both wrong: 0
+
+═══════════════════════════════════════════════════════════════════
+
+ACTIONS TAKEN:
+
+- Accept: 46
+- Flag for correction: 3
+- Flag for human: 0
+- Note prompt issue: 0
+
+═══════════════════════════════════════════════════════════════════
+
+DETAILED FINDINGS:
+
+QA Correct Cases (3):
+1. Entry 57 (dialogue_house_at_pooh_corner_ch08) - Could not locate exact dialogue match
+2. Entry 28 (characters_winnie_the_pooh_ch07) - Wrong chapter reference (ch6 content in ch7 file)
+3. Entry 30 (characters_winnie_the_pooh_ch07) - Wrong chapter reference (ch5 content in ch7 file)
+
+═══════════════════════════════════════════════════════════════════
+
+PATTERN ANALYSIS:
+
+QA Over-Flagging Issues:
+The QA process flagged many entries as "Dialogue not found in source text" or "No clear attribution found" when the text was actually present with clear attribution. Common issues:
+
+1. Confusion about narrator voice: QA struggled to recognize when "I said" or "you said" represented narrator and Christopher Robin dialogue
+2. Pronoun reference: QA couldn't track when "he said" or "he asked" clearly referred to the established speaker
+3. Dialogue continuation: QA missed that unattributed dialogue often continues from the previous speaker
+4. Exact matching: QA sometimes couldn't find text that used italics or slight formatting differences
+
+These appear to be limitations in the QA agent's context tracking rather than actual errors by the extractor.
+
+═══════════════════════════════════════════════════════════════════
+
+PROMPT IMPROVEMENT SUGGESTIONS:
+
+For Extraction Prompt:
+- Already performing well. The 3 errors were chapter contamination (data preparation issue) and one possible formatting mismatch
+- Consider adding chapter boundary validation to prevent cross-chapter contamination
+
+For QA Prompt:
+- Improve pronoun resolution: When seeing "he said," look at previous context to identify the referent
+- Better handle narrative voice: Recognize that "I" = Narrator and "you" often = Christopher Robin in framing scenes
+- Allow for formatting variations: Italics, capitalization shouldn't cause "not found" flags
+- Understand dialogue flow: Unattributed lines often continue from previous speaker
+- Reduce false positive rate: Current prompt is too aggressive in flagging potential issues
+
+═══════════════════════════════════════════════════════════════════
+
+CONFIDENCE LEVELS:
+
+High confidence rulings: 48
+Medium confidence rulings: 1 (Entry 53 - context description could be clearer but attribution is correct)
+
+═══════════════════════════════════════════════════════════════════
+
+NEXT STEPS:
+
+1. Review the 3 flagged entries and correct them in the extracted files
+2. Investigate chapter boundary handling in the extraction pipeline
+3. Consider refining QA prompt to reduce false positives
+4. The extractor is performing extremely well (94% accuracy on disputed items)

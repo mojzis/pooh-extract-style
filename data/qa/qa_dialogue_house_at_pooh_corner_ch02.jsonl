@@ -1,0 +1,35 @@
+{"entry_index": 3, "status": "flagged", "character": "Tigger", "dialogue": "Worraworraworraworraworra,", "confidence": "low", "issue": "Only pronoun attribution found - cannot verify character"}
+{"entry_index": 4, "status": "flagged", "character": "Pooh", "dialogue": "What can it be? There are lots of noises in the Fo...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 11, "status": "verified", "character": "Pooh", "dialogue": "Who is it?", "confidence": "high"}
+{"entry_index": 13, "status": "flagged", "character": "Pooh", "dialogue": "Oh! Well, come here.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 14, "status": "verified", "character": "Pooh", "dialogue": "I'm Pooh,", "confidence": "high"}
+{"entry_index": 17, "status": "verified", "character": "Tigger", "dialogue": "Of course he does,", "confidence": "high"}
+{"entry_index": 25, "status": "verified", "character": "Pooh", "dialogue": "That's my tablecloth,", "confidence": "high"}
+{"entry_index": 27, "status": "verified", "character": "Pooh", "dialogue": "It goes on the table and you put things on it.", "confidence": "high"}
+{"entry_index": 28, "status": "verified", "character": "Tigger", "dialogue": "Then why did it try to bite me when I wasn't looki...", "confidence": "high"}
+{"entry_index": 29, "status": "verified", "character": "Pooh", "dialogue": "I don't think it did,", "confidence": "high"}
+{"entry_index": 31, "status": "verified", "character": "Tigger", "dialogue": "Tiggers don't like honey.", "confidence": "high"}
+{"entry_index": 35, "status": "verified", "character": "Piglet", "dialogue": "Hallo, Pooh,", "confidence": "high"}
+{"entry_index": 53, "status": "flagged", "character": "Pooh", "dialogue": "Hallo, Eeyore! This is Tigger.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 54, "status": "verified", "character": "Eeyore", "dialogue": "What is?", "confidence": "high"}
+{"entry_index": 57, "status": "verified", "character": "Eeyore", "dialogue": "What did you say it was?", "confidence": "high"}
+{"entry_index": 64, "status": "verified", "character": "Pooh", "dialogue": "Oh, Eeyore, I didn't mean that I didn't want to se...", "confidence": "high"}
+{"entry_index": 69, "status": "verified", "character": "Tigger", "dialogue": "Are these really thistles?", "confidence": "high"}
+{"entry_index": 71, "status": "verified", "character": "Tigger", "dialogue": "What Tiggers like best?", "confidence": "high"}
+{"entry_index": 75, "status": "verified", "character": "Pooh", "dialogue": "What's the matter?", "confidence": "high"}
+{"entry_index": 77, "status": "flagged", "character": "Eeyore", "dialogue": "Your friend appears to have bitten on a bee.", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 81, "status": "disputed", "character": "Pooh", "dialogue": "What are we going to do?", "confidence": "high", "issue": "Text shows 'piglet' attribution nearby", "suggested_character": "Piglet"}
+{"entry_index": 83, "status": "verified", "character": "Eeyore", "dialogue": "Could you ask your friend to do his exercises some...", "confidence": "high"}
+{"entry_index": 86, "status": "verified", "character": "Pooh", "dialogue": "What shall we do about poor little Tigger? If he n...", "confidence": "high"}
+{"entry_index": 89, "status": "verified", "character": "Piglet", "dialogue": "Well, he seems so.", "confidence": "high"}
+{"entry_index": 91, "status": "verified", "character": "Pooh", "dialogue": "And that's the whole poem. Do you like it, Piglet?", "confidence": "high"}
+{"entry_index": 94, "status": "verified", "character": "Piglet", "dialogue": "Oh, I didn't know,", "confidence": "high"}
+{"entry_index": 100, "status": "flagged", "character": "Tigger", "dialogue": "I do. Everything there is in the world except hone...", "confidence": "low", "issue": "Dialogue not found in source text"}
+{"entry_index": 103, "status": "verified", "character": "Christopher Robin", "dialogue": "Oh, well then, Kanga can give you some breakfast.", "confidence": "high"}
+{"entry_index": 104, "status": "flagged", "character": "Roo", "dialogue": "Hallo, Pooh,", "confidence": "low", "issue": "No attribution marker found in context"}
+{"entry_index": 105, "status": "flagged", "character": "Roo", "dialogue": "Hallo, Piglet", "confidence": "low", "issue": "No attribution marker found in context"}
+{"entry_index": 109, "status": "verified", "character": "Tigger", "dialogue": "What happens now?", "confidence": "high"}
+{"entry_index": 111, "status": "verified", "character": "Kanga", "dialogue": "Now, Roo dear, you remember what you promised.", "confidence": "high"}
+{"entry_index": 113, "status": "verified", "character": "Piglet", "dialogue": "His Strengthening Medicine. He hates it.", "confidence": "high"}
+{"entry_index": 114, "status": "verified", "character": "Kanga", "dialogue": "Tigger dear!", "confidence": "high"}
+{"entry_index": 115, "status": "verified", "character": "Roo", "dialogue": "He's taken my medicine, he's taken my medicine, he...", "confidence": "high"}

@@ -1,0 +1,42 @@
+QA VERIFICATION REPORT
+======================
+
+File: narrative_winnie_the_pooh_ch06.jsonl
+Source: winnie_the_pooh_ch06.txt
+Date: 2025-12-20
+
+SAMPLING
+--------
+Total entries: 18
+Sampled: 5 entries (30%)
+
+RESULTS
+-------
+Verified: 5 (100%)
+Flagged: 0 (0%)
+Disputed: 0 (0%)
+
+VERIFICATION DETAILS
+--------------------
+
+High Confidence (3 entries):
+- Entry 0: understatement - "Pooh scratched his head..."
+- Entry 3: understatement - "And he knocked again. 'But Pooh,' said Piglet..."
+- Entry 17: conspiratorial_voice - "'You gave him--don't you remember..."
+
+Medium Confidence (2 entries):
+- Entry 8: philosophical_aside - "At first he thought that the whole world had blown up..."
+  Issue: Partial match found (15 words)
+- Entry 14: conspiratorial_voice - "He was still opening his mouth to begin something..."
+  Issue: Partial match found (15 words)
+
+CONCLUSION
+----------
+All sampled entries were successfully verified against the source text.
+Some entries required partial matching due to quote style differences between 
+extracted data (single quotes) and source text (double quotes), but all 
+passages were located in the source material.
+
+No entries require escalation to @extraction-judge.
+
+STATUS: PASSED

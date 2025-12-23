@@ -1,0 +1,48 @@
+QA VERIFICATION SUMMARY
+=======================
+
+File: narrative_winnie_the_pooh_ch09.jsonl
+Source: winnie_the_pooh_ch09.txt
+Date: 2025-12-20
+
+SAMPLING
+--------
+Total entries: 13
+Sampled: 3 entries (30%)
+Sample indices: 0, 1, 10
+
+RESULTS
+-------
+Verified: 3
+Flagged: 0
+Disputed: 0
+
+DETAILED FINDINGS
+-----------------
+
+Entry 0 (direct_address):
+- Status: VERIFIED
+- Confidence: High
+- Passage: "It rained and it rained and it rained. Piglet told himself..."
+- Issue: Whitespace normalization needed
+- Finding: Exact match found in source text (lines 7-9)
+
+Entry 1 (philosophical_aside):
+- Status: VERIFIED
+- Confidence: High
+- Passage: "It would have been jolly to talk like this, and really, it wasn't much good..."
+- Issue: Whitespace normalization needed
+- Finding: Exact match found in source text (lines 19-21)
+
+Entry 10 (playful_language):
+- Status: VERIFIED
+- Confidence: High
+- Passage: "We might go in your umbrella, said Pooh. ? We might go in your umbrella, said Pooh. ? ? We might go in your umbrella, said Pooh. !!!!!! For suddenly Christopher Robin saw that they might."
+- Issue: Narrative summary of technique with verified elements
+- Finding: This is a narrative description/summary of Milne's distinctive technique. The key dialogue "We might go in your umbrella" appears three times in source (lines 298, 302, 306), separated by punctuation marks ("?", "? ?", "!!!!!!") exactly as described. This captures Milne's innovative use of pure punctuation to show dawning comprehension.
+
+CONCLUSION
+----------
+All sampled entries verified successfully. The extractions accurately capture narrative techniques from the source text, including both direct quotations and analytical summaries of distinctive stylistic patterns.
+
+No entries require escalation to @extraction-judge.

@@ -1,0 +1,138 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "d876510ce8946c890e6cd16f13112c34",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "5f456ca45e5663564c84aeb354586902",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;Loaded 221 QA entries&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "ed162b7ebbb94aa453b1db9d7a4d739b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-between;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='vblA-0' random-id='c01cdd87-3e10-efc5-251b-7f7a49d4800c'><marimo-dropdown data-initial-value='[&quot;flagged&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Status&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;all&quot;,&quot;verified&quot;,&quot;flagged&quot;,&quot;disputed&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='vblA-1' random-id='2fbaf9ec-5138-cac5-adc7-e08034f5a42b'><marimo-dropdown data-initial-value='[&quot;all&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Type&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;all&quot;,&quot;dialogue&quot;,&quot;narrative&quot;,&quot;characters&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='vblA-2' random-id='23a2bde7-2ca3-304c-ec64-02001b535f20'><marimo-dropdown data-initial-value='[&quot;all&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Issue&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;all&quot;,&quot;Context says &#x27;Realizing the situation with Pooh in chapter 5&#x27; - wrong chapter reference&quot;,&quot;Context says &#x27;miserable about burst balloon earlier&#x27; which references ch5, not ch7&quot;,&quot;Context suggests &#x27;Eeyore&#x27; instead&quot;,&quot;Context suggests &#x27;Piglet&#x27; instead&quot;,&quot;Context suggests &#x27;Pooh&#x27; instead&quot;,&quot;Could not locate dialogue in source&quot;,&quot;Dialogue not found in source&quot;,&quot;Dialogue not found in source text&quot;,&quot;Minor formatting differences (line breaks/italics)&quot;,&quot;Narrator text not found&quot;,&quot;No clear attribution found in context&quot;,&quot;No clear attribution found in nearby context&quot;,&quot;No explicit attribution found&quot;,&quot;Text attributes to &#x27;Christopher Robin&#x27; (as &#x27;you&#x27;)&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "18fe37e0db218b4151ee9a301402b776",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;Showing 3 entries&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "ad2b379308e24c4b2be7695acde982b5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='9cd00abf-ac90-3232-1c04-1e2f89978010'><marimo-dropdown data-initial-value='[]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Select entry&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;qa_dialogue_winnie_the_pooh_ch06.jsonl:30 [flagged] Eeyore&quot;,&quot;qa_dialogue_winnie_the_pooh_ch06.jsonl:33 [flagged] Pooh&quot;,&quot;qa_dialogue_winnie_the_pooh_ch06.jsonl:34 [flagged] Piglet&quot;]' data-allow-select-none='true' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "dc487e9357ac102e23b807c57fa9ae58",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"entry-details\">Entry Details</h3>\n<div class=\"language-json codehilite\"><pre><span></span><code><span class=\"p\">{</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;entry_index&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"mi\">117</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;status&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;flagged&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;character&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;Pooh&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;dialogue&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;So it does! It goes in!&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;issue&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;Dialogue not found in source&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;confidence&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;low&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;_qa_file&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;qa_dialogue_winnie_the_pooh_ch06.jsonl&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;_type&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;dialogue&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;_line&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"mi\">33</span>\n<span class=\"p\">}</span>\n</code></pre></div></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "08a275735f31a2e955879e3ad5615692",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"original-extracted-entry-line-117-in-dialogue_winnie_the_pooh_ch06jsonl\">Original Extracted Entry (line 117 in dialogue_winnie_the_pooh_ch06.jsonl)</h3>\n<div class=\"language-json codehilite\"><pre><span></span><code><span class=\"p\">{</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;character&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;Pooh&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;dialogue&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;So it does! It goes in!&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;context&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;Amazed by the discovery&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;emotion&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"s2\">&quot;amazed&quot;</span><span class=\"p\">,</span>\n<span class=\"w\">  </span><span class=\"nt\">&quot;characteristic&quot;</span><span class=\"p\">:</span><span class=\"w\"> </span><span class=\"kc\">true</span>\n<span class=\"p\">}</span>\n</code></pre></div></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "1b34402741e832e9d8ff2967474400e0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='SFPL-0' random-id='0294bcc7-edff-5f65-4e8f-67b0c297785d'><marimo-text data-initial-value='&quot;So it does! It goes in!&quot;' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Search&lt;/span&gt;&lt;/span&gt;&quot;' data-placeholder='&quot;Search in source...&quot;' data-kind='&quot;text&quot;' data-full-width='true' data-disabled='false' data-debounce='true'></marimo-text></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "6c5eb2415f49dc708fc55576e89c2c35",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"found-2-matches-in-winnie_the_pooh_ch06txt\">Found 2 match(es) in winnie_the_pooh_ch06.txt</h3>\n<span class=\"paragraph\"><strong>Line 436:</strong>\n<div class=\"language-teratermmacro codehilite\"><pre><span></span><code><span class=\"nv\">and</span><span class=\"w\"> </span><span class=\"k\">then</span><span class=\"w\"> </span><span class=\"nv\">picked</span><span class=\"w\"> </span><span class=\"nv\">it</span><span class=\"w\"> </span><span class=\"nv\">up</span><span class=\"w\"> </span><span class=\"nv\">again</span><span class=\"w\"> </span><span class=\"nv\">and</span><span class=\"w\"> </span><span class=\"nv\">put</span><span class=\"w\"> </span><span class=\"nv\">it</span><span class=\"w\"> </span><span class=\"nv\">carefully</span><span class=\"w\"> </span><span class=\"nv\">back</span>.\n\n<span class=\"s2\">&quot;So it does!&quot;</span><span class=\"w\"> </span><span class=\"nv\">said</span><span class=\"w\"> </span><span class=\"nv\">Pooh</span>.<span class=\"w\"> </span><span class=\"s2\">&quot;It goes in!&quot;</span>\n\n<span class=\"s2\">&quot;So it does!&quot;</span><span class=\"w\"> </span><span class=\"nv\">said</span><span class=\"w\"> </span><span class=\"nv\">Piglet</span>.<span class=\"w\"> </span><span class=\"s2\">&quot;And it comes out!&quot;</span>\n</code></pre></div></span>\n<span class=\"paragraph\"><strong>Line 438:</strong>\n<div class=\"language-text codehilite\"><pre><span></span><code>&quot;So it does!&quot; said Pooh. &quot;It goes in!&quot;\n\n&quot;So it does!&quot; said Piglet. &quot;And it comes out!&quot;\n\n&quot;Doesn&#39;t it?&quot; said Eeyore. &quot;It goes in and out like anything.&quot;\n</code></pre></div></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "31141a40e235b665c0ac5ffe5eb9ca34",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"qa-summary\">QA Summary</h3>\n<table>\n<thead>\n<tr>\n<th>Status</th>\n<th>Count</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Verified</td>\n<td>172</td>\n</tr>\n<tr>\n<td>Flagged</td>\n<td>40</td>\n</tr>\n<tr>\n<td>Disputed</td>\n<td>9</td>\n</tr>\n</tbody>\n</table>\n<h3 id=\"by-type\">By Type</h3>\n<table>\n<thead>\n<tr>\n<th>Type</th>\n<th>Count</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dialogue</td>\n<td>177</td>\n</tr>\n<tr>\n<td>Narrative</td>\n<td>26</td>\n</tr>\n<tr>\n<td>Characters</td>\n<td>18</td>\n</tr>\n</tbody>\n</table>\n<h3 id=\"top-issues\">Top Issues</h3>\n<ul>\n<li>No clear attribution found in context: 12</li>\n<li>Dialogue not found in source text: 11</li>\n<li>Minor formatting differences (line breaks/italics): 9</li>\n<li>No clear attribution found in nearby context: 7</li>\n<li>No explicit attribution found: 3</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

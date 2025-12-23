@@ -1,0 +1,98 @@
+================================================================================
+QA VERIFICATION SUMMARY
+================================================================================
+
+File: dialogue_winnie_the_pooh_ch07.jsonl
+Source: data/chapters/winnie_the_pooh_ch07.txt
+Date: 2025-12-20
+
+================================================================================
+SAMPLING
+================================================================================
+
+Total entries in file: 115
+Sample size: 34 entries (30%)
+Random seed: 42
+
+================================================================================
+RESULTS
+================================================================================
+
+Verified: 23 (67.6%)
+  - High confidence character attributions found in source text
+  - Dialogue text matches source (with formatting normalization)
+
+Flagged: 0 (0.0%)
+  - Uncertain attribution but no counter-evidence
+
+Disputed: 11 (32.4%)
+  - Cannot verify attribution or dialogue text differs from source
+  - Requires manual review by @extraction-judge
+
+Overall Accuracy: 67.6%
+
+================================================================================
+DISPUTED ENTRIES (11)
+================================================================================
+
+All disputed entries have issue: "Dialogue not found in source"
+This likely indicates:
+  - Punctuation differences (period vs comma)
+  - Paraphrasing or dialogue consolidation during extraction
+  - Formatting differences (quotes, dashes, etc.)
+
+Entry #3: Pooh
+  Dialogue: "And Eeyore."
+
+Entry #27: Rabbit
+  Dialogue: "Piglet, you haven't any pluck."
+
+Entry #31: Piglet
+  Dialogue: "Never mind, Pooh. Another time perhaps."
+
+Entry #64: Kanga
+  Dialogue: "Fancy! Now Roo, dear----"
+
+Entry #69: Kanga
+  Dialogue: "Oh, yes."
+
+Entry #75: Kanga
+  Dialogue: "No. Now jump in, Roo, dear, and we'll go home."
+
+Entry #94: Kanga
+  Dialogue: "Funny little Roo."
+
+Entry #97: Piglet
+  Dialogue: "Can't you see? Haven't you got eyes! Look at me!"
+
+Entry #106: Kanga
+  Dialogue: "Come in."
+
+Entry #108: Christopher Robin
+  Dialogue: "You can't be Roo, because I've just seen Roo playing..."
+
+Entry #110: Piglet
+  Dialogue: "There you are! I told you so. I'm Piglet."
+
+================================================================================
+NOTES
+================================================================================
+
+Manual spot-checking revealed that several "disputed" entries DO exist in the
+source but with minor formatting differences:
+
+- Entry #3: Source has "And Eeyore," (comma) vs extracted "And Eeyore." (period)
+- Many entries may have different punctuation or quote formatting
+
+These formatting differences are typical in LLM extraction and may not
+represent actual attribution errors.
+
+RECOMMENDATION: @extraction-judge should focus on verifying CHARACTER
+attribution rather than exact punctuation matching for these disputed entries.
+
+================================================================================
+OUTPUT FILES
+================================================================================
+
+Detailed results: data/qa/qa_dialogue_winnie_the_pooh_ch07.jsonl
+Summary: data/qa/qa_summary_dialogue_winnie_the_pooh_ch07.txt

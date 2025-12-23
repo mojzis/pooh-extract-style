@@ -1,0 +1,47 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "ed9f4b8f879ddbb59fda1057ea3a2810",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bYpZ",
+      "code_hash": "abc5183dec45ee01c2546e494b5229ad",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[\"narrative_house_at_pooh_corner_ch09.jsonl\", \"dialogue_house_at_pooh_corner_ch08.jsonl\", \"dialogue_house_at_pooh_corner_intro.jsonl\", \"characters_house_at_pooh_corner_ch05.jsonl\", \"characters_house_at_pooh_corner_ch07.jsonl\", \"narrative_winnie_the_pooh_ch08.jsonl\", \"dialogue_house_at_pooh_corner_ch01.jsonl\", \"narrative_winnie_the_pooh_ch09.jsonl\", \"narrative_winnie_the_pooh_ch07.jsonl\", \"narrative_house_at_pooh_corner_ch01.jsonl\", \"characters_winnie_the_pooh_ch03.jsonl\", \"characters_winnie_the_pooh_ch02.jsonl\", \"narrative_house_at_pooh_corner_intro.jsonl\", \"dialogue_winnie_the_pooh_ch06.jsonl\", \"characters_house_at_pooh_corner_ch02.jsonl\", \"narrative_house_at_pooh_corner_ch10.jsonl\", \"characters_winnie_the_pooh_ch10.jsonl\", \"dialogue_house_at_pooh_corner_ch07.jsonl\", \"dialogue_house_at_pooh_corner_ch09.jsonl\", \"narrative_winnie_the_pooh_ch04.jsonl\", \"dialogue_winnie_the_pooh_ch02.jsonl\", \"narrative_house_at_pooh_corner_ch08.jsonl\", \"narrative_house_at_pooh_corner_ch06.jsonl\", \"dialogue_winnie_the_pooh_ch05.jsonl\", \"narrative_winnie_the_pooh_ch02.jsonl\", \"dialogue_winnie_the_pooh_ch09.jsonl\", \"characters_winnie_the_pooh_ch09.jsonl\", \"characters_house_at_pooh_corner_ch06.jsonl\", \"characters_winnie_the_pooh_ch06.jsonl\", \"characters_house_at_pooh_corner_ch09.jsonl\", \"dialogue_house_at_pooh_corner_ch10.jsonl\", \"characters_house_at_pooh_corner_ch03.jsonl\", \"characters_winnie_the_pooh_ch05.jsonl\", \"characters_winnie_the_pooh_intro.jsonl\", \"dialogue_house_at_pooh_corner_ch05.jsonl\", \"dialogue_house_at_pooh_corner_ch06.jsonl\", \"characters_house_at_pooh_corner_ch01.jsonl\", \"narrative_winnie_the_pooh_ch10.jsonl\", \"dialogue_winnie_the_pooh_ch03.jsonl\", \"characters_house_at_pooh_corner_intro.jsonl\", \"characters_house_at_pooh_corner_ch08.jsonl\", \"narrative_house_at_pooh_corner_ch05.jsonl\", \"characters_house_at_pooh_corner_ch04.jsonl\", \"dialogue_house_at_pooh_corner_ch02.jsonl\", \"characters_winnie_the_pooh_ch08.jsonl\", \"dialogue_house_at_pooh_corner_ch04.jsonl\", \"characters_house_at_pooh_corner_ch10.jsonl\", \"narrative_winnie_the_pooh_intro.jsonl\", \"narrative_house_at_pooh_corner_ch07.jsonl\", \"narrative_winnie_the_pooh_ch05.jsonl\", \"dialogue_winnie_the_pooh_ch01.jsonl\", \"characters_winnie_the_pooh_ch07.jsonl\", \"narrative_house_at_pooh_corner_ch04.jsonl\", \"dialogue_winnie_the_pooh_ch10.jsonl\", \"dialogue_winnie_the_pooh_ch08.jsonl\", \"characters_winnie_the_pooh_ch04.jsonl\", \"characters_winnie_the_pooh_ch01.jsonl\", \"narrative_house_at_pooh_corner_ch03.jsonl\", \"dialogue_winnie_the_pooh_ch07.jsonl\", \"dialogue_house_at_pooh_corner_ch03.jsonl\", \"dialogue_winnie_the_pooh_ch04.jsonl\", \"narrative_house_at_pooh_corner_ch02.jsonl\", \"narrative_winnie_the_pooh_ch03.jsonl\", \"dialogue_winnie_the_pooh_intro.jsonl\", \"narrative_winnie_the_pooh_ch01.jsonl\", \"narrative_winnie_the_pooh_ch06.jsonl\"]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jfUf",
+      "code_hash": "14bdda734204b644e17cfecd27a2c730",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[\"dialogue_house_at_pooh_corner_ch08.jsonl\", \"dialogue_house_at_pooh_corner_intro.jsonl\", \"dialogue_house_at_pooh_corner_ch01.jsonl\", \"dialogue_winnie_the_pooh_ch06.jsonl\", \"dialogue_house_at_pooh_corner_ch07.jsonl\", \"dialogue_house_at_pooh_corner_ch09.jsonl\", \"dialogue_winnie_the_pooh_ch02.jsonl\", \"dialogue_winnie_the_pooh_ch05.jsonl\", \"dialogue_winnie_the_pooh_ch09.jsonl\", \"dialogue_house_at_pooh_corner_ch10.jsonl\", \"dialogue_house_at_pooh_corner_ch05.jsonl\", \"dialogue_house_at_pooh_corner_ch06.jsonl\", \"dialogue_winnie_the_pooh_ch03.jsonl\", \"dialogue_house_at_pooh_corner_ch02.jsonl\", \"dialogue_house_at_pooh_corner_ch04.jsonl\", \"dialogue_winnie_the_pooh_ch01.jsonl\", \"dialogue_winnie_the_pooh_ch10.jsonl\", \"dialogue_winnie_the_pooh_ch08.jsonl\", \"dialogue_winnie_the_pooh_ch07.jsonl\", \"dialogue_house_at_pooh_corner_ch03.jsonl\", \"dialogue_winnie_the_pooh_ch04.jsonl\", \"dialogue_winnie_the_pooh_intro.jsonl\"]"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
